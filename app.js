@@ -15,7 +15,7 @@ const clock = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStar
 
 let watched = [];
 try { watched = JSON.parse(localStorage.getItem(KEY)) || []; } catch {}
-let saved = new Set(), saving = false, stop = false, message = '', shown = VIDEOS, track;
+let saved = new Set(), saving = false, stop = false, message = '', shown = VIDEOS, track, abort;
 
 function setWatched(v, on) {
   watched = watched.filter(x => x !== id(v));
@@ -29,6 +29,27 @@ async function readSaved() {
   for (const { url: u } of await cache.keys()) current.has(u) ? saved.add(u) : await cache.delete(u);
 }
 
+// Reads the video itself instead of handing the response to the cache, because a dropped connection can go silent without an error.
+async function download(v) {
+  for (let attempt = 1; ; attempt++) {
+    abort = new AbortController();
+    let timer;
+    const alive = () => { clearTimeout(timer); timer = setTimeout(() => abort.abort(), 10000); };
+    try {
+      alive();
+      const r = await fetch(url(v), { cache: 'no-store', signal: abort.signal });
+      if (r.status !== 200) throw new Error('HTTP ' + r.status);
+      const parts = [], reader = r.body.getReader();
+      for (let x; !(x = await reader.read()).done;) { parts.push(x.value); alive(); }
+      const blob = new Blob(parts, { type: 'video/mp4' });
+      if (blob.size !== v.bytes) throw new Error('incomplete');
+      return blob;
+    } catch (e) {
+      if (stop || attempt === 4) throw e;
+    } finally { clearTimeout(timer); }
+  }
+}
+
 async function save(vs) {
   saving = true; stop = false; message = '';
   navigator.storage?.persist?.().catch(() => {});
@@ -38,13 +59,12 @@ async function save(vs) {
       if (stop) break;
       if (saved.has(url(v))) continue;
       status();
-      const r = await fetch(url(v), { cache: 'no-store' });
-      if (r.status !== 200) throw new Error('HTTP ' + r.status);
-      await cache.put(url(v), r);
+      const blob = await download(v);
+      await cache.put(url(v), new Response(blob, { headers: { 'Content-Type': 'video/mp4', 'Content-Length': blob.size } }));
       saved.add(url(v));
     }
   } catch (e) {
-    message = e.name === 'QuotaExceededError' ? 'There is no room left for more videos. Free some space, or remove a subject here.'
+    if (!stop) message = e.name === 'QuotaExceededError' ? 'There is no room left for more videos. Free some space, or remove a subject here.'
       : 'Saving stopped. Check your internet connection, then tap Save again to carry on.';
   }
   saving = false; status();
@@ -69,7 +89,7 @@ function status() {
   main.hidden = !left.length;
   main.textContent = saving ? 'Stop saving' : `Save ${done ? 'the rest' : 'all'} for offline (${mb(left)})`;
   del.hidden = !done || saving;
-  box.querySelector('[role=status]').textContent = (saving && stop ? 'Stopping after this video. ' : saving ? 'Saving, keep this page open. ' : '') + `${done} of ${shown.length} saved on this device.`;
+  box.querySelector('[role=status]').textContent = (saving ? 'Saving, keep this page open. ' : '') + `${done} of ${shown.length} saved on this device.`;
   box.querySelector('[role=alert]').textContent = message;
 }
 
@@ -130,7 +150,7 @@ app.addEventListener('change', e => { if (e.target.dataset.watched) setWatched(V
 app.addEventListener('click', e => {
   if (!e.target.matches('#save button')) return;
   if (e.target.matches('.plain')) remove(shown);
-  else if (saving) { stop = true; status(); }
+  else if (saving) { stop = true; abort?.abort(); }
   else save(shown);
 });
 addEventListener('hashchange', show);
