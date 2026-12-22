@@ -1,6 +1,6 @@
 // Keeps the app on the device. Videos are saved separately by app.js, so an app update never deletes them.
 // build.py writes the version.
-const CACHE = 'prebac-videos-3a430e5a1c';
+const CACHE = 'prebac-videos-3cc424a281';
 const MEDIA = 'prebac-videos-media';
 const FILES = ['./', 'index.html', 'app.js', 'videos.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
