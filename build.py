@@ -18,8 +18,8 @@ for s in SUBJECTS:
             errors.append(f'{s}/{v["file"]} is missing')
             continue
         probe = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries',
-            'format=duration:stream=codec_name,pix_fmt', '-of', 'json', str(mp4)]))
-        codecs = {x['codec_name'] for x in probe['streams']}
+            'format=duration:stream=codec_name,codec_type', '-of', 'json', str(mp4)]))
+        codecs = {x['codec_name'] for x in probe['streams'] if x['codec_type'] in ('video', 'audio')}
         if not codecs <= {'h264', 'aac'} or 'h264' not in codecs:
             errors.append(f'{s}/{v["file"]} has {codecs}, and iPhones need h264 with aac')
         size = mp4.stat().st_size
