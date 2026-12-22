@@ -1,0 +1,194 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:09.815
+Change one letter in three billion, and it may do nothing at all, or it may cause a
+disease. In this video, you will learn to predict which, and how cells switch genes
+
+2
+00:00:09.815 --> 00:00:10.422
+on and off.
+
+3
+00:00:11.377 --> 00:00:18.012
+A gene mutation is a change in the base sequence of DNA. Here is a normal message,
+and its amino acids.
+
+4
+00:00:18.412 --> 00:00:29.185
+Swap one base. If the new codon gives the same amino acid, nothing changes. This is
+a silent, or same-sense, mutation. It is possible because the code is degenerate.
+
+5
+00:00:29.585 --> 00:00:38.865
+If the new codon gives a different amino acid, it is a mis-sense mutation. The
+effect can be small or severe. It depends on where the amino acid sits.
+
+6
+00:00:39.265 --> 00:00:46.092
+If the new codon is a stop codon, it is a non-sense mutation. The protein is cut
+short, and usually does not work.
+
+7
+00:00:46.492 --> 00:00:53.062
+The mutation is in the DNA. But we compare the mRNA codons, because that is what the
+ribosome reads.
+
+8
+00:00:53.962 --> 00:00:57.866
+Now add one base. Watch what happens to every codon after it.
+
+9
+00:00:58.266 --> 00:01:04.453
+The ribosome still reads in threes. So all the groups after the insertion are
+shifted. This is a frameshift.
+
+10
+00:01:04.853 --> 00:01:12.213
+That is why adding or removing one or two bases is usually worse than swapping one.
+A stop codon often appears early as well.
+
+11
+00:01:12.613 --> 00:01:18.906
+But add or remove exactly three bases, and the frame is kept. Only one amino acid is
+gained or lost.
+
+12
+00:01:19.306 --> 00:01:26.880
+Two special cases. Lose the start codon, and translation does not begin. Lose the
+stop codon, and the chain becomes too long.
+
+13
+00:01:27.780 --> 00:01:34.222
+In sickle cell anaemia, one base changes in the gene for beta globin. GAG becomes
+GTG.
+
+14
+00:01:34.622 --> 00:01:42.110
+In the mRNA, GAG becomes GUG. So valine replaces glutamic acid. This is a mis-sense
+mutation.
+
+15
+00:01:42.510 --> 00:01:49.209
+Glutamic acid is charged, and valine is not. So haemoglobin molecules stick together
+when oxygen is low.
+
+16
+00:01:49.609 --> 00:01:56.372
+The red blood cells become sickle shaped, block small vessels, and break early. One
+base, and the whole body is affected.
+
+17
+00:01:56.772 --> 00:02:04.985
+In an exam, always write that whole chain. DNA, mRNA, amino acid, protein shape,
+cell, body. Each link can be a mark.
+
+18
+00:02:05.885 --> 00:02:16.253
+Mutations happen by chance, mostly as copying errors. Mutagens make them more
+frequent. Examples are ultraviolet light, X-rays, and chemicals in tobacco smoke.
+
+19
+00:02:16.653 --> 00:02:25.784
+Only mutations in the germ line, the cells that make gametes, are passed to
+children. A mutation in a skin cell can cause cancer, but it is not inherited.
+
+20
+00:02:26.184 --> 00:02:35.848
+Whole chromosomes can change too. A piece can move, flip, or two can fuse. Or
+meiosis fails, and gametes get an extra chromosome, or a complete extra set.
+
+21
+00:02:36.748 --> 00:02:43.617
+Every cell in your body has the same genes. But a neurone and a liver cell are very
+different, because different genes are switched on.
+
+22
+00:02:44.017 --> 00:02:49.372
+Most control happens at the promoter. If RNA polymerase can bind, the gene is on.
+
+23
+00:02:49.772 --> 00:02:55.702
+Transcription factors are proteins that help it bind, or block it. Many genes code
+for these switches.
+
+24
+00:02:56.102 --> 00:03:04.337
+Methyl groups on the promoter also block it. The gene is silent, but the base
+sequence has not changed. This is an epigenetic change.
+
+25
+00:03:04.737 --> 00:03:11.969
+Diet, stress and other surroundings can change these marks. That is one reason
+identical twins slowly become different.
+
+26
+00:03:12.369 --> 00:03:22.408
+Bacteria use operons. In the lac operon, a repressor sits on the DNA. When lactose
+is present, it pulls the repressor off, and the genes for digesting lactose switch
+
+27
+00:03:22.408 --> 00:03:22.591
+on.
+
+28
+00:03:23.052 --> 00:03:30.070
+The trp operon is the reverse. When there is plenty of tryptophan, it activates the
+repressor, and the genes switch off.
+
+29
+00:03:30.970 --> 00:03:38.586
+Having a mutation does not always mean having the disease. Penetrance is the
+percentage of people with a genotype who show the phenotype.
+
+30
+00:03:38.986 --> 00:03:48.800
+BRCA mutations are the classic case. They raise the risk of breast cancer a lot, but
+not to one hundred percent. So a positive test gives a risk, not a certainty.
+
+31
+00:03:49.200 --> 00:03:56.197
+Heritability is different. It is the share of the variation in a population that is
+explained by genetic differences.
+
+32
+00:03:56.597 --> 00:04:02.741
+So a phenotype is the result of genes, gene control, development, environment, and
+chance, all together.
+
+33
+00:04:03.641 --> 00:04:09.913
+We can now change DNA on purpose. In CRISPR, a guide RNA is written to match the
+target gene.
+
+34
+00:04:10.313 --> 00:04:15.540
+It leads the enzyme Cas9 to exactly that place, and Cas9 cuts both strands.
+
+35
+00:04:15.940 --> 00:04:20.654
+When the cell repairs the cut, a gene can be switched off, or a new sequence can be
+put in.
+
+36
+00:04:21.054 --> 00:04:30.403
+It could cure genetic diseases and improve crops. But there are risks and ethical
+questions, such as cuts in the wrong place, and changes to embryos that would be
+
+37
+00:04:30.403 --> 00:04:30.980
+inherited.
+
+38
+00:04:31.938 --> 00:04:37.890
+Your turn. A gene loses one base near its start. Explain why the protein probably
+will not work.
+
+39
+00:04:46.290 --> 00:04:55.863
+The deletion causes a frameshift. Every codon after it is read differently, so
+nearly all the amino acids change, and an early stop codon may appear. The protein
+
+40
+00:04:55.863 --> 00:04:59.073
+folds into a different shape, so it cannot do its job.

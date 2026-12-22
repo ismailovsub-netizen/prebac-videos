@@ -1,0 +1,195 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.903
+One hair at a crime scene holds a tiny amount of DNA. PCR copies it millions of
+times, and a gel lets us see it. In this video, you learn how both work, and how to
+
+2
+00:00:10.903 --> 00:00:12.483
+read any gel in the exam.
+
+3
+00:00:13.446 --> 00:00:20.828
+PCR is DNA replication in a test tube. You need five things. First, the template,
+the DNA you want to copy.
+
+4
+00:00:21.228 --> 00:00:30.358
+Second, two primers. These are short single strands of DNA. Each one is
+complementary to one end of the target. They mark the section to copy, and give the
+
+5
+00:00:30.358 --> 00:00:31.771
+enzyme a place to start.
+
+6
+00:00:32.230 --> 00:00:41.233
+Third, free DNA nucleotides. Fourth, Taq polymerase, an enzyme from a hot spring
+bacterium. It is not denatured at 95 °C.
+
+7
+00:00:41.633 --> 00:00:44.150
+Fifth, a buffer, which keeps the pH right.
+
+8
+00:00:44.550 --> 00:00:48.156
+The machine that changes the temperature is called a thermal cycler.
+
+9
+00:00:49.056 --> 00:00:56.586
+Step one, denaturation. At 95 °C, heat breaks the hydrogen bonds between the bases.
+The two strands separate.
+
+10
+00:00:56.986 --> 00:01:05.456
+Step two, annealing. Cool to about 55 °C, and the primers bind to their
+complementary sequences, at the 3′ end of each strand.
+
+11
+00:01:05.856 --> 00:01:17.119
+Step three, extension. At 72 °C, the best temperature for Taq, the enzyme adds
+nucleotides to the 3′ end of each primer. The new strand grows 5′ to 3′.
+
+12
+00:01:17.520 --> 00:01:22.874
+Now there are two copies of the target instead of one. And we heat again, to start
+the next cycle.
+
+13
+00:01:23.774 --> 00:01:26.996
+Every cycle doubles the number. One, two, four, eight.
+
+14
+00:01:27.396 --> 00:01:32.345
+So the number of copies is the starting number, times two to the power of the number
+of cycles.
+
+15
+00:01:32.745 --> 00:01:41.982
+Start with five molecules and run twenty cycles. Two to the power of twenty is about
+one million. Times five gives about five point two million copies.
+
+16
+00:01:42.382 --> 00:01:48.185
+In reality it slows down after about thirty cycles, because primers and nucleotides
+run out.
+
+17
+00:01:48.585 --> 00:01:59.870
+PCR also works for viruses made of RNA. An enzyme called reverse transcriptase first
+turns the RNA into DNA. That is RT-PCR, the test used for COVID.
+
+18
+00:02:00.770 --> 00:02:06.829
+Now separate the fragments. Load DNA into wells at one end of a gel, and switch on
+an electric current.
+
+19
+00:02:07.229 --> 00:02:13.352
+DNA is negatively charged, because of its phosphate groups. So it moves towards the
+positive electrode.
+
+20
+00:02:13.752 --> 00:02:20.621
+The gel is like a net. Small fragments slip through the pores easily, so they travel
+further. Large ones lag behind.
+
+21
+00:02:21.021 --> 00:02:27.272
+One lane holds a ladder, fragments of known size. Compare your band with the ladder
+to estimate its length.
+
+22
+00:02:27.672 --> 00:02:34.029
+Thicker bands mean more DNA. And two bands at the same height have the same length,
+but not always the same sequence.
+
+23
+00:02:34.929 --> 00:02:43.185
+Now the exam skill. Take sickle cell anaemia. A restriction enzyme cuts the normal
+allele at one place, but the mutation destroys that site.
+
+24
+00:02:43.585 --> 00:02:49.260
+So the normal allele gives two short bands. The sickle allele gives one long band.
+Look at the gel.
+
+25
+00:02:49.660 --> 00:02:57.212
+Person one has only the normal bands, so homozygous normal. Person three has only
+the long band, so homozygous for sickle cell.
+
+26
+00:02:57.612 --> 00:03:03.308
+Person two has all three bands. Both alleles are present, so this person is
+heterozygous, a carrier.
+
+27
+00:03:03.708 --> 00:03:10.598
+The method never changes. Work out the bands of each allele. One set means
+homozygous, both sets mean heterozygous.
+
+28
+00:03:11.498 --> 00:03:19.413
+For DNA profiling, we use short repeats, called STRs. People have different numbers
+of repeats, so their fragments have different lengths.
+
+29
+00:03:19.813 --> 00:03:25.168
+In a paternity test, start with the child. Every band must come from the mother or
+the father.
+
+30
+00:03:25.568 --> 00:03:33.333
+Mark the bands that match the mother. The band left over must come from the father.
+Man two has it. Man one does not, so he is excluded.
+
+31
+00:03:33.733 --> 00:03:43.406
+Proteins can be separated as well. A shorter protein, from a non-sense mutation,
+travels further. And a change of charge moves the band too. Sickle haemoglobin is
+
+32
+00:03:43.406 --> 00:03:45.556
+less negative, so it moves less far.
+
+33
+00:03:46.016 --> 00:03:51.605
+When you describe a gel, name the lane, the band, and its size or intensity, then
+say what it means.
+
+34
+00:03:52.505 --> 00:03:58.244
+Your turn. Why does a small DNA fragment travel further than a large one, and why
+does it move at all?
+
+35
+00:04:04.644 --> 00:04:14.427
+DNA has negative phosphate groups, so it is attracted to the positive electrode. The
+gel is a mesh with pores. Small fragments pass through more easily, so in the same
+
+36
+00:04:14.427 --> 00:04:15.892
+time they travel further.
+
+37
+00:04:16.850 --> 00:04:23.677
+Here is PCR for full marks. The mixture has template DNA, primers, nucleotides, and
+Taq polymerase.
+
+38
+00:04:24.077 --> 00:04:27.960
+At 95 °C the hydrogen bonds break and the strands separate.
+
+39
+00:04:28.360 --> 00:04:32.520
+At about 55 °C the primers anneal to complementary sequences.
+
+40
+00:04:32.920 --> 00:04:37.528
+At 72 °C, Taq builds the new strands, 5′ to 3′.
+
+41
+00:04:37.928 --> 00:04:42.664
+Each cycle doubles the DNA. After thirty cycles there are millions of copies.

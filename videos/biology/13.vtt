@@ -1,0 +1,156 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.464
+One person with measles can infect fifteen others. One person with flu infects one
+or two. That single number decides how an epidemic grows, and how many people we
+
+2
+00:00:10.464 --> 00:00:12.038
+must vaccinate to stop it.
+
+3
+00:00:12.998 --> 00:00:23.261
+Epidemiology studies how often a disease occurs, in whom, where, when and why.
+First, four words. Endemic means always present in a region, at a steady level. For
+
+4
+00:00:23.261 --> 00:00:25.479
+example malaria in parts of Africa.
+
+5
+00:00:25.942 --> 00:00:30.294
+An outbreak is a sudden rise above the expected level, in a small area.
+
+6
+00:00:30.694 --> 00:00:36.326
+An epidemic spreads over a larger region. And a pandemic is an epidemic on several
+continents.
+
+7
+00:00:37.226 --> 00:00:43.669
+Now the numbers. Incidence counts only new cases in a period of time. Think of water
+flowing into a bath.
+
+8
+00:00:44.069 --> 00:00:49.104
+Prevalence counts all the existing cases at one moment. That is the water in the
+bath.
+
+9
+00:00:49.504 --> 00:00:57.440
+People leave the bath when they recover, or when they die. So a long disease, such
+as diabetes, can have a low incidence, but a high prevalence.
+
+10
+00:00:57.840 --> 00:01:06.522
+The case fatality rate tells you how deadly a disease is. Deaths from the disease,
+divided by the diagnosed cases, times one hundred percent.
+
+11
+00:01:07.422 --> 00:01:15.614
+Here is the star of the topic. R₀ is the average number of people infected by one
+infected person, when everybody is susceptible.
+
+12
+00:01:16.014 --> 00:01:24.292
+Take R₀ equals 3. One person infects three. Each of those infects three. After three
+generations, twenty-seven new cases.
+
+13
+00:01:24.692 --> 00:01:30.409
+That is exponential growth. The number of new cases in generation n is R₀ to the
+power n.
+
+14
+00:01:30.809 --> 00:01:35.630
+Below one, the disease dies out. At one, it stays stable. Above one, it grows.
+
+15
+00:01:36.030 --> 00:01:40.340
+One trap. R₀ says how contagious a disease is, not how deadly it is.
+
+16
+00:01:41.240 --> 00:01:48.664
+Three things decide R₀. How many contacts you have, how likely it is that one
+contact infects, and how long you are infectious.
+
+17
+00:01:49.064 --> 00:01:58.252
+Some factors belong to the pathogen. Its mode of transmission, with airborne
+spreading best. The length of the infection. Its survival outside the body. And its
+
+18
+00:01:58.252 --> 00:02:01.870
+virulence, because very ill people stay in bed and meet nobody.
+
+19
+00:02:02.328 --> 00:02:10.221
+Others are human. Population density, travel, hygiene, behaviour such as masks, and
+immunity from vaccines or past infections.
+
+20
+00:02:10.621 --> 00:02:22.327
+Once some people are immune, we use the effective number, Rₑ. It is R₀ times the
+susceptible fraction. If R₀ is 4, and sixty percent are immune, then 4 times 0.4 is
+
+21
+00:02:22.327 --> 00:02:23.755
+1.6. It still grows.
+
+22
+00:02:24.726 --> 00:02:29.313
+Now watch a population with no immunity. The infection reaches everybody.
+
+23
+00:02:29.713 --> 00:02:36.369
+Now most people are immune, in green. The infected person meets almost nobody
+susceptible. The chain breaks.
+
+24
+00:02:36.769 --> 00:02:45.628
+And look at the grey people. They are not immune, but they are protected by the
+others. That is herd immunity. It protects newborns, and people who cannot be
+
+25
+00:02:45.628 --> 00:02:46.248
+vaccinated.
+
+26
+00:02:47.205 --> 00:02:53.498
+How many must be immune? The herd immunity threshold is one minus one over R₀, times
+one hundred percent.
+
+27
+00:02:53.898 --> 00:03:05.568
+For R₀ equals 8, one eighth is 0.125. One minus that is 0.875. So 87.5 percent.
+Always show this line, because it earns a mark.
+
+28
+00:03:05.968 --> 00:03:14.330
+Here is the curve. It rises fast, then flattens. Flu needs about one third, polio
+over eighty percent, and measles about ninety-three percent.
+
+29
+00:03:14.730 --> 00:03:27.746
+Vaccines are not perfect, so divide by the efficacy. For measles, 0.933 divided by
+0.97 gives about 96 percent. That is why measles comes back as soon as vaccination
+
+30
+00:03:27.746 --> 00:03:28.219
+falls.
+
+31
+00:03:29.198 --> 00:03:37.753
+Your turn. A disease has an R₀ of 5. Calculate the herd immunity threshold, and
+explain why a higher R₀ needs more people to be immune.
+
+32
+00:03:50.153 --> 00:04:00.059
+One minus one fifth is 0.8, so eighty percent. With a higher R₀, each case infects
+more people. So more contacts must be immune, to bring the effective number below
+
+33
+00:04:00.059 --> 00:04:06.946
+one and break the chain. Finish with an example: measles needs about ninety-three
+percent, flu only about a third.

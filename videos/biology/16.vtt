@@ -1,0 +1,148 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:09.133
+Evolution does not always choose the best. Sometimes it is pure luck. In small
+populations, chance can remove a good allele, or spread a harmful one.
+
+2
+00:00:10.033 --> 00:00:19.993
+Genetic drift is a random change in allele frequencies. Imagine ten beetles. By
+chance, a foot steps on two brown ones. The green alleles become more common, but
+
+3
+00:00:19.993 --> 00:00:21.726
+not because green is better.
+
+4
+00:00:22.188 --> 00:00:27.286
+In a big population, luck averages out. In a small one, one accident matters a lot.
+
+5
+00:00:27.686 --> 00:00:35.836
+Look at a simulation. No selection at all, and the allele starts at 0.5. With five
+hundred individuals, the frequency hardly moves.
+
+6
+00:00:36.236 --> 00:00:43.894
+With only ten individuals, it jumps. Some lines reach one. The allele is fixed.
+Others reach zero. The allele is lost for ever.
+
+7
+00:00:44.794 --> 00:00:52.197
+Drift has two famous forms. First, the founder effect. A few individuals leave, and
+start a new, isolated population.
+
+8
+00:00:52.597 --> 00:01:01.651
+The founders carry only a small, random sample of the alleles. The new population
+grows from them. So its allele frequencies are different, and its diversity is
+
+9
+00:01:01.651 --> 00:01:01.991
+lower.
+
+10
+00:01:02.448 --> 00:01:11.971
+Example: the Amish in Pennsylvania come from about two hundred founders. One of them
+carried a rare allele for dwarfism with extra fingers. There, it is now much more
+
+11
+00:01:11.971 --> 00:01:13.462
+common than anywhere else.
+
+12
+00:01:14.420 --> 00:01:21.310
+Second, the bottleneck. A disaster kills most of a population, at random. Only a few
+get through the neck of the bottle.
+
+13
+00:01:21.710 --> 00:01:28.878
+The survivors were lucky, not better. Look, two colours are gone. When the
+population grows again, those alleles do not come back.
+
+14
+00:01:29.278 --> 00:01:37.396
+Cheetahs went through a bottleneck about twelve thousand years ago. They are now so
+similar that skin can be moved from one cheetah to another, almost without
+
+15
+00:01:37.396 --> 00:01:37.909
+rejection.
+
+16
+00:01:38.361 --> 00:01:45.742
+Northern elephant seals were hunted down to about twenty. Today there are more than
+one hundred thousand, but they are almost uniform.
+
+17
+00:01:46.142 --> 00:01:55.230
+In the exam, never say that the fittest survived a bottleneck. Say, by chance, the
+alleles of the survivors are not representative of the original gene pool.
+
+18
+00:01:56.130 --> 00:02:01.144
+So compare the two. Selection has a cause, an advantage. Drift has none, only
+chance.
+
+19
+00:02:01.544 --> 00:02:11.634
+Selection leads to better adaptation. Drift goes in any direction, and is strongest
+in small populations. And both change allele frequencies, so both are evolution.
+
+20
+00:02:12.534 --> 00:02:20.406
+Now you can explain why rare species are in danger. A small population has more
+drift, and relatives must mate. That is inbreeding.
+
+21
+00:02:20.806 --> 00:02:25.521
+Diversity falls, and harmful recessive alleles meet in homozygous individuals.
+
+22
+00:02:25.921 --> 00:02:33.473
+Fewer survive a new disease or a changing climate. So the population becomes even
+smaller. This is the extinction vortex.
+
+23
+00:02:33.873 --> 00:02:44.049
+Conservation fights this. Corridors reconnect habitats. New animals are brought in
+from other populations. Zoos pair unrelated animals, and seed banks store alleles.
+
+24
+00:02:44.949 --> 00:02:54.442
+The syllabus also asks for models in words. One. In a finite population without
+selection, one allele is finally fixed, sooner if the population is small.
+
+25
+00:02:54.842 --> 00:03:04.086
+Two. Why do worker bees have no young? Males have only one set of chromosomes, so
+sisters share three quarters of their alleles, but only half with their own young.
+
+26
+00:03:04.086 --> 00:03:07.074
+Helping sisters passes on more of a worker's alleles.
+
+27
+00:03:07.530 --> 00:03:17.018
+Three. Why are there as many males as females? If males are rare, each male has more
+young than each female. So parents that produce sons pass on more alleles, and the
+
+28
+00:03:17.018 --> 00:03:18.609
+ratio returns to one to one.
+
+29
+00:03:19.566 --> 00:03:27.908
+Your turn. A storm kills all but twenty birds on an island. The population recovers.
+Explain why its genetic diversity is still low.
+
+30
+00:03:37.308 --> 00:03:47.016
+This is a bottleneck. The twenty survivors were left by chance, and carry only some
+of the alleles of the original gene pool. While the population was small, drift and
+
+31
+00:03:47.016 --> 00:03:54.167
+inbreeding removed even more. All the new birds descend from these twenty, and
+mutation makes new alleles only very slowly.

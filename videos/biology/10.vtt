@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:09.803
+How can a drop of blood tell you that someone met a virus two years ago? With
+antibodies. In this video, we build an ELISA test step by step, and learn to explain
+
+2
+00:00:09.803 --> 00:00:10.825
+every single step.
+
+3
+00:00:11.782 --> 00:00:18.246
+Every test in this video rests on one fact. An antibody binds only to an antigen
+with a complementary shape.
+
+4
+00:00:18.646 --> 00:00:23.766
+Complementary, not the same. Like a key and a lock. A different antigen does not
+bind.
+
+5
+00:00:24.166 --> 00:00:32.380
+So if we can see where antibodies stick, we can detect one molecule among thousands.
+In an ELISA, we make them visible with an enzyme and a colour.
+
+6
+00:00:33.280 --> 00:00:41.237
+The question is, does the patient have antibodies against HIV? Step one. A known HIV
+antigen is stuck to the bottom of the well.
+
+7
+00:00:41.637 --> 00:00:48.357
+Step two. Add the patient's blood serum. If it contains the right antibodies, they
+bind to the antigen. Then wash.
+
+8
+00:00:48.757 --> 00:00:54.986
+Step three. Add a second antibody, which binds to any human antibody. It carries an
+enzyme. Wash again.
+
+9
+00:00:55.386 --> 00:01:00.954
+Step four. Add the substrate. If the enzyme is there, it turns the substrate into a
+coloured product.
+
+10
+00:01:01.354 --> 00:01:07.797
+So colour means the patient has the antibodies. No colour means the enzyme was
+washed away, because nothing held it.
+
+11
+00:01:08.197 --> 00:01:13.445
+And notice. The antibody does not change colour. The enzyme makes the colour, from
+the substrate.
+
+12
+00:01:14.345 --> 00:01:23.732
+Why wash after each step? Without washing, free enzyme-linked antibodies stay in the
+well. They would give colour even in a healthy person. That is a false positive.
+
+13
+00:01:24.131 --> 00:01:30.958
+The positive control is a sample that surely contains the target. It must turn
+coloured. It shows that the test works.
+
+14
+00:01:31.358 --> 00:01:37.268
+The negative control has no target. It must stay clear. It shows that nothing sticks
+where it should not.
+
+15
+00:01:37.667 --> 00:01:42.318
+Every sample is tested two or three times. That makes the result more reliable.
+
+16
+00:01:42.718 --> 00:01:49.481
+Here is a plate. Read it like an examiner. The controls worked. Patient one is
+positive, patient two is negative.
+
+17
+00:01:50.381 --> 00:01:57.208
+In the indirect ELISA, we look for the patient's antibodies. They show a past or
+present infection, or a vaccination.
+
+18
+00:01:57.608 --> 00:02:07.714
+In the sandwich ELISA, an antibody is fixed to the well. It catches the antigen, and
+a second antibody with an enzyme covers it, like a sandwich. This finds the virus
+
+19
+00:02:07.714 --> 00:02:10.453
+itself, or a hormone, as in a pregnancy test.
+
+20
+00:02:10.914 --> 00:02:17.186
+In the direct ELISA, the antigen from the sample is fixed, and one enzyme-linked
+antibody binds to it.
+
+21
+00:02:17.586 --> 00:02:22.749
+To choose, ask one question. Am I looking for the invader, or for the body's memory
+of it?
+
+22
+00:02:23.649 --> 00:02:28.257
+The darker the colour, the more target there was. A machine measures it as
+absorbance.
+
+23
+00:02:28.657 --> 00:02:34.332
+First, test samples of known concentration, and draw a line through them. This is
+the standard curve.
+
+24
+00:02:34.732 --> 00:02:43.222
+Then find your unknown. Its absorbance is 0.65. Go across to the line, then down to
+the axis. The concentration is thirty.
+
+25
+00:02:43.622 --> 00:02:47.398
+Only read between the known points. Never guess beyond the last one.
+
+26
+00:02:48.298 --> 00:02:53.269
+Tests fail when they are used at the wrong time. After an infection, the virus
+appears first.
+
+27
+00:02:53.669 --> 00:03:01.818
+Antibodies take days to weeks. This gap is the window period. An antibody test then
+can be negative, even though the person is infected.
+
+28
+00:03:02.218 --> 00:03:10.794
+So PCR and antigen tests show a current infection. Antibody tests show a past one as
+well, and tell us how many people have been infected.
+
+29
+00:03:11.194 --> 00:03:17.957
+One trap. A baby may have antibodies from its mother. So for a newborn, use PCR to
+look for the virus itself.
+
+30
+00:03:18.857 --> 00:03:23.785
+In the Ouchterlony test, serum and antigens are placed in wells in a gel, and spread
+out.
+
+31
+00:03:24.185 --> 00:03:34.254
+Where an antibody meets its antigen, a white line forms. A line means that the serum
+contains antibodies against that antigen. Here, against antigen one only.
+
+32
+00:03:34.654 --> 00:03:42.910
+In haemagglutination, antibodies link red blood cells together, so they clump. An
+antibody can do this because it has two binding sites.
+
+33
+00:03:43.310 --> 00:03:47.982
+That is how blood groups are tested. Blood that clumps with anti-A has antigen A.
+
+34
+00:03:48.882 --> 00:03:57.266
+Your turn. A tired technician forgets the washing step after adding the
+enzyme-linked antibody. What result will a healthy person get, and why?
+
+35
+00:04:03.666 --> 00:04:12.743
+A false positive. The enzyme-linked antibodies did not bind to anything, but they
+are still in the well. When the substrate is added, the enzyme changes it, and
+
+36
+00:04:12.743 --> 00:04:13.593
+colour appears.

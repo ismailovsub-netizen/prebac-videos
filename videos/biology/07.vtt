@@ -1,0 +1,175 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:09.902
+The message has left the nucleus. Now a ribosome reads it, three letters at a time,
+and builds a protein. Let's follow it from the first codon to the outside of the
+
+2
+00:00:09.902 --> 00:00:10.185
+cell.
+
+3
+00:00:11.142 --> 00:00:17.180
+There are only four bases, but twenty amino acids. So how many bases must stand for
+one amino acid?
+
+4
+00:00:17.580 --> 00:00:26.753
+One base gives four codes. Two give sixteen, still too few. Three give sixty-four,
+which is enough. So the code is read in threes. Each group of three is a codon.
+
+5
+00:00:27.153 --> 00:00:33.724
+The code has properties you should know by name. It is degenerate. Most amino acids
+have more than one codon.
+
+6
+00:00:34.124 --> 00:00:37.921
+It is non-overlapping. Each base belongs to one codon only.
+
+7
+00:00:38.321 --> 00:00:45.958
+And it is universal. Nearly all living things use the same code. That is why
+bacteria can make human insulin from a human gene.
+
+8
+00:00:46.358 --> 00:00:53.057
+The start codon is AUG, which codes for methionine. Three codons mean stop, UAA, UAG
+and UGA.
+
+9
+00:00:53.957 --> 00:01:01.658
+In the exam you get a codon wheel. Always start in the centre, and read outwards.
+Centre is 5′, the outside is 3′.
+
+10
+00:01:02.058 --> 00:01:05.408
+Take the codon U U A. First base, U, in the centre.
+
+11
+00:01:05.808 --> 00:01:10.928
+Second base, U, in the next ring. Third base, A, in the outer ring. It codes for
+leucine.
+
+12
+00:01:11.328 --> 00:01:18.922
+Always use the mRNA codon in the wheel. Not the DNA, and not the anticodon. That
+mistake loses the mark every year.
+
+13
+00:01:19.822 --> 00:01:27.161
+Here is a ribosome on the mRNA. Its small subunit binds the mRNA and finds the start
+codon, AUG.
+
+14
+00:01:27.561 --> 00:01:37.801
+Transfer RNA brings the amino acids. Each tRNA has an anticodon, three bases
+complementary to one codon, and it carries the matching amino acid.
+
+15
+00:01:38.201 --> 00:01:44.494
+Initiation. The first tRNA, with methionine, pairs with AUG. Then the large subunit
+joins.
+
+16
+00:01:45.394 --> 00:01:49.063
+Elongation. The next tRNA pairs with the second codon.
+
+17
+00:01:49.463 --> 00:01:55.949
+A peptide bond forms between the two amino acids. It is a condensation reaction, so
+water is released.
+
+18
+00:01:56.349 --> 00:02:03.090
+The ribosome moves along one codon. The empty tRNA leaves, and goes to fetch another
+amino acid.
+
+19
+00:02:03.490 --> 00:02:12.727
+The next tRNA arrives, and another bond forms. Codon by codon, the chain grows, in
+the 5′ to 3′ direction of the mRNA.
+
+20
+00:02:13.128 --> 00:02:21.725
+Termination. The ribosome reaches a stop codon. No tRNA fits it. A release factor
+binds instead, and the finished chain is set free.
+
+21
+00:02:22.125 --> 00:02:28.866
+Many ribosomes can read one mRNA at the same time. So one message gives many copies
+of the protein quickly.
+
+22
+00:02:29.766 --> 00:02:38.385
+Nirenberg and Matthaei made an artificial mRNA of only U. The cell extract made a
+chain of only phenylalanine. So UUU means Phe.
+
+23
+00:02:38.785 --> 00:02:45.462
+Khorana used a repeated pair, U C U C U C. The chain had two amino acids in turn,
+serine and leucine.
+
+24
+00:02:45.862 --> 00:02:54.012
+That only works if codons have three bases. U C U, then C U C, then U C U again. It
+proves a triplet code that does not overlap.
+
+25
+00:02:54.411 --> 00:03:02.411
+And one more comparison question. A coding sequence always has at least three times
+as many bases as the protein has amino acids.
+
+26
+00:03:03.311 --> 00:03:07.898
+Some proteins leave the cell, such as antibodies or insulin. Follow the route.
+
+27
+00:03:08.298 --> 00:03:15.552
+The mRNA leaves the nucleus and is translated on the rough endoplasmic reticulum.
+The chain enters it and folds.
+
+28
+00:03:15.952 --> 00:03:22.842
+A vesicle carries it to the Golgi apparatus. There it is modified, for example by
+adding sugars, sorted, and packed.
+
+29
+00:03:23.242 --> 00:03:31.434
+Another vesicle moves along the cytoskeleton to the cell membrane, fuses with it,
+and releases the protein. That is exocytosis.
+
+30
+00:03:31.834 --> 00:03:40.880
+Scientists proved this order with a pulse-chase experiment. They gave cells a short
+pulse of radioactive amino acids, then watched where the label went.
+
+31
+00:03:41.780 --> 00:03:52.574
+Your turn. The mRNA reads 5′ AUG CUU GAC UAA 3′. Give the anticodon for the second
+codon, and say how many amino acids are in the chain.
+
+32
+00:03:58.974 --> 00:04:07.124
+The anticodon for C U U is G A A. The chain has three amino acids, because UAA is a
+stop codon and brings no amino acid.
+
+33
+00:04:08.024 --> 00:04:17.389
+Now the full answer. One. The small subunit binds the mRNA, and the start codon AUG
+pairs with the first tRNA, carrying methionine.
+
+34
+00:04:17.789 --> 00:04:24.061
+Two. Each tRNA has an anticodon complementary to a codon, and brings a specific
+amino acid.
+
+35
+00:04:24.461 --> 00:04:29.645
+Three. Peptide bonds join the amino acids, and the ribosome moves one codon along.
+
+36
+00:04:30.045 --> 00:04:35.442
+Four. At a stop codon, a release factor binds, and the polypeptide is released and
+folds.

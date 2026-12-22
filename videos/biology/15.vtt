@@ -1,0 +1,152 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.034
+One baby in two thousand five hundred is born with cystic fibrosis. From that one
+number, you can calculate how many people carry the allele without knowing it. That
+
+2
+00:00:10.034 --> 00:00:11.806
+is the power of Hardy–Weinberg.
+
+3
+00:00:12.764 --> 00:00:18.886
+Forget individuals for a moment. Put all the alleles of a population into one bag.
+That is the gene pool.
+
+4
+00:00:19.286 --> 00:00:28.396
+Here are twenty alleles from ten people. Sixteen are A, and four are a. So the
+frequency of A is 0.8, and the frequency of a is 0.2.
+
+5
+00:00:28.796 --> 00:00:34.748
+We call the dominant one p, and the recessive one q. There are only two alleles, so
+together they make one.
+
+6
+00:00:35.147 --> 00:00:40.737
+And evolution has a very short definition. A change in allele frequencies, over
+generations.
+
+7
+00:00:41.637 --> 00:00:49.509
+Now make the next generation. Each egg and each sperm carries one allele, drawn at
+random. A with a chance of p, a with a chance of q.
+
+8
+00:00:49.909 --> 00:00:55.263
+Two A alleles meet with a chance of p times p. That is p squared, 0.64.
+
+9
+00:00:55.663 --> 00:00:58.800
+Two a alleles: q squared, 0.04.
+
+10
+00:00:59.199 --> 00:01:06.453
+And the heterozygote appears twice. Once with A from the mother, once with A from
+the father. So it is two p q, 0.32.
+
+11
+00:01:06.853 --> 00:01:11.247
+Everybody together is one. p squared, plus two p q, plus q squared.
+
+12
+00:01:11.648 --> 00:01:16.597
+Remember which is which. The first equation counts alleles. The second counts
+people.
+
+13
+00:01:17.497 --> 00:01:23.897
+This prediction is only true if nothing disturbs the gene pool. There are five
+conditions, and each one is worth a mark.
+
+14
+00:01:24.297 --> 00:01:30.100
+Large population. Random mating. No mutation. No migration. No natural selection.
+
+15
+00:01:30.500 --> 00:01:40.205
+So Hardy–Weinberg describes a population that does not evolve. If the real numbers
+do not fit, at least one condition is broken. Something is happening, and that is
+
+16
+00:01:40.205 --> 00:01:41.448
+the interesting part.
+
+17
+00:01:42.408 --> 00:01:50.536
+Now the method. The affected person with a recessive condition is the only one whose
+genotype you can see. So always start from q squared.
+
+18
+00:01:50.936 --> 00:01:57.805
+Step one, define your symbols. Let p be the frequency of the dominant allele, and q
+the frequency of the recessive one.
+
+19
+00:01:58.205 --> 00:02:04.328
+Step two. q squared is one over two thousand five hundred. That is 0.0004.
+
+20
+00:02:04.728 --> 00:02:08.376
+Step three. Take the square root. q is 0.02.
+
+21
+00:02:08.776 --> 00:02:12.232
+Step four. p is one minus q. 0.98.
+
+22
+00:02:12.632 --> 00:02:23.981
+Step five. Carriers are two p q. Two, times 0.98, times 0.02, is 0.0392. So about
+3.9 percent of people are carriers.
+
+23
+00:02:24.381 --> 00:02:32.658
+That is about one person in twenty-five. Almost one hundred times more than the
+number of affected people. Rare recessive alleles hide in carriers.
+
+24
+00:02:33.558 --> 00:02:41.516
+If they give you the dominant phenotype, do not call it p squared. It is p squared
+plus two p q. Subtract it from one, to get q squared.
+
+25
+00:02:41.916 --> 00:02:49.169
+If they give you counts of all three genotypes, simply count the alleles. Each A A
+person has two, each heterozygote has one.
+
+26
+00:02:49.569 --> 00:03:05.974
+Example. In a blood group sample of 6129 people, there are 1787 M M, 3039 M N, and
+1303 N N. Counting gives p equals 0.5395.
+
+27
+00:03:06.374 --> 00:03:13.478
+Then calculate the expected numbers, and compare. They almost match. So for this
+gene, the population is in equilibrium.
+
+28
+00:03:14.378 --> 00:03:23.232
+Trap one. Calling the healthy people p squared. Trap two. Forgetting the square
+root. If q squared is 0.09, then q is 0.3.
+
+29
+00:03:23.632 --> 00:03:32.400
+Trap three. Rounding too early. Keep four decimals until the last line. Trap four.
+Stopping at the number. Finish with a sentence that answers the question.
+
+30
+00:03:32.800 --> 00:03:38.709
+The graph shows one more idea. Heterozygotes are most common when p and q are both
+0.5.
+
+31
+00:03:39.609 --> 00:03:47.524
+Your turn. In a population, 16 percent of people have a recessive condition.
+Calculate the percentage of carriers. Show every step.
+
+32
+00:04:01.924 --> 00:04:15.769
+q squared is 0.16, so q is 0.4. p is 0.6. Two p q is two, times 0.6, times 0.4,
+which is 0.48. So 48 percent of the population are carriers.
