@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00.000 --> 00:02.629
+The exam also uses functions in other ways.
+
+00:02.629 --> 00:09.109
+One function inside another, a function in reverse, the size of a function, and two pieces glued together.
+
+00:09.109 --> 00:10.944
+Each one has a simple picture.
+
+00:12.333 --> 00:14.549
+f of g of x is a factory line.
+
+00:14.549 --> 00:16.027
+x goes into g first.
+
+00:16.027 --> 00:18.392
+Then f works on whatever g made.
+
+00:18.666 --> 00:22.735
+Take g of x equals x squared, and f of x equals x plus one.
+
+00:22.735 --> 00:25.493
+Three goes in, nine comes out, then ten.
+
+00:25.766 --> 00:28.057
+In the other order you get something else.
+
+00:28.057 --> 00:30.893
+Three plus one is four, and four squared is sixteen.
+
+00:30.893 --> 00:32.038
+So the order matters.
+
+00:33.433 --> 00:35.732
+The inverse reverses the function.
+
+00:35.732 --> 00:40.601
+To find it, write y equals f of x, swap x and y, and make y the subject.
+
+00:40.900 --> 00:42.295
+Make y the subject.
+
+00:42.295 --> 00:44.057
+Get every y on one side.
+
+00:49.833 --> 00:50.707
+Multiply out.
+
+00:50.707 --> 00:53.196
+Collect the terms with y on one side.
+
+00:53.196 --> 00:55.550
+Take y out as a factor, and divide.
+
+00:55.833 --> 00:58.620
+On a graph, swapping x and y is a mirror.
+
+00:58.620 --> 01:00.931
+The mirror is the line y equals x.
+
+01:00.931 --> 01:03.854
+Here are e to the x, and its inverse, ln x.
+
+01:04.533 --> 01:07.245
+So the domain of the inverse is the range of f.
+
+01:07.245 --> 01:09.092
+Here the inverse can't take two.
+
+01:09.092 --> 01:11.573
+That tells you f never gives the value two.
+
+01:11.866 --> 01:14.338
+Only a one to one function has an inverse.
+
+01:14.338 --> 01:18.693
+x squared sends two and minus two to the same place, so you can't go back.
+
+01:20.066 --> 01:23.430
+The modulus is the size of a number, so it is never negative.
+
+01:23.430 --> 01:26.573
+On a graph, take the part below the axis, and fold it up.
+
+01:26.866 --> 01:28.430
+Now solve an inequality.
+
+01:28.430 --> 01:31.624
+Where is this below the line y equals one half x?
+
+01:31.900 --> 01:34.834
+There are two meeting points, one on each arm.
+
+01:34.834 --> 01:38.025
+On the right arm, x minus three equals one half x.
+
+01:38.025 --> 01:38.790
+So x is six.
+
+01:39.066 --> 01:41.627
+On the left arm, use the folded piece.
+
+01:41.627 --> 01:43.783
+Three minus x equals one half x.
+
+01:43.783 --> 01:44.592
+So x is two.
+
+01:44.866 --> 01:47.490
+The v is below the line between those two points.
+
+01:47.766 --> 01:48.697
+Two shortcuts.
+
+01:48.697 --> 01:52.021
+The size equals k when the inside is k or minus k.
+
+01:52.021 --> 01:55.745
+The size is less than k when the inside is between them.
+
+01:57.133 --> 02:01.037
+This function has one rule on the left of nought, and another on the right.
+
+02:01.333 --> 02:05.044
+Continuous means that you can draw the join without lifting your pen.
+
+02:05.044 --> 02:07.626
+Check that both sides arrive at the same height.
+
+02:07.900 --> 02:10.620
+Differentiable means there is also no corner.
+
+02:10.620 --> 02:11.949
+So compare the slopes.
+
+02:11.949 --> 02:14.065
+On the left the slope is minus one.
+
+02:14.333 --> 02:17.156
+On the right, the derivative is two e to the two x.
+
+02:17.156 --> 02:18.429
+At nought, that is two.
+
+02:18.700 --> 02:19.985
+Minus one is not two.
+
+02:19.985 --> 02:21.087
+There is a corner.
+
+02:21.087 --> 02:24.332
+So g is continuous at nought, but not differentiable.
+
+02:25.700 --> 02:28.732
+In Part A you may have to match formulas to graphs.
+
+02:28.732 --> 02:29.802
+Don't plot points.
+
+02:29.802 --> 02:32.121
+Look for one clear fact for each graph.
+
+02:32.400 --> 02:34.302
+ln x lives only on the right.
+
+02:34.302 --> 02:36.993
+e to the minus x starts at one and falls.
+
+02:36.993 --> 02:40.208
+An even function is a mirror image in the y axis.
+
+02:40.208 --> 02:42.768
+And this one passes through the origin.
+
+02:43.066 --> 02:47.077
+Check the domain, the value at nought, the asymptotes, and the symmetry.
+
+02:47.077 --> 02:49.473
+Then write that one fact beside each match.
+
+02:49.473 --> 02:50.810
+It is the justification.
+
+02:52.200 --> 02:52.809
+To sum up.
+
+02:52.809 --> 02:54.820
+In f of g, the inside goes first.
+
+02:54.820 --> 02:56.710
+For an inverse, swap and solve.
+
+02:56.710 --> 02:59.514
+For a modulus, fold it up, and use both signs.
+
+02:59.514 --> 03:02.440
+For joined pieces, compare heights, then slopes.

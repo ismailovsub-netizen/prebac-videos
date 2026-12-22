@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00.000 --> 00:03.724
+Question B two has twenty marks, and planes are in it every year.
+
+00:03.724 --> 00:05.214
+They all rest on one idea.
+
+00:05.214 --> 00:08.938
+A plane is known by the vector that stands straight up out of it.
+
+00:10.333 --> 00:12.778
+A plane is a flat sheet that goes on for ever.
+
+00:12.778 --> 00:14.478
+Push a nail straight through it.
+
+00:14.478 --> 00:16.498
+That nail is called the normal vector.
+
+00:16.766 --> 00:19.216
+Turn the nail, and the whole sheet turns with it.
+
+00:19.216 --> 00:21.716
+So the normal tells you everything about the tilt.
+
+00:22.000 --> 00:25.484
+The best part is that you can read it straight from the equation.
+
+00:25.484 --> 00:28.165
+The numbers in front of x, y and z are the normal.
+
+00:28.433 --> 00:29.882
+Is a point in the plane?
+
+00:29.882 --> 00:31.271
+Put in its coordinates.
+
+00:31.271 --> 00:33.928
+One, one, two gives two minus one plus four.
+
+00:33.928 --> 00:35.196
+That is five, so yes.
+
+00:36.566 --> 00:39.677
+Three points fix a plane, like the three legs of a stool.
+
+00:39.677 --> 00:41.260
+How do you find its equation?
+
+00:41.533 --> 00:43.919
+You need a vector perpendicular to the sheet.
+
+00:43.919 --> 00:45.245
+Which tool gives you one?
+
+00:51.033 --> 00:52.769
+Make two vectors in the plane.
+
+00:52.769 --> 00:53.695
+Then cross them.
+
+00:53.695 --> 00:57.284
+The cross product is perpendicular to both, so it is a normal.
+
+00:57.566 --> 01:00.161
+Any multiple works too, so make it simple.
+
+01:00.161 --> 01:01.150
+Divide by three.
+
+01:01.433 --> 01:02.684
+One number is missing.
+
+01:02.684 --> 01:04.107
+Put in one of the points.
+
+01:04.107 --> 01:06.212
+A gives one plus two, which is three.
+
+01:06.500 --> 01:07.593
+Check with B and C.
+
+01:07.593 --> 01:08.975
+Both give three as well.
+
+01:08.975 --> 01:10.126
+Now you can be sure.
+
+01:10.500 --> 01:13.810
+If the plane is written with two parameters, do the same thing.
+
+01:13.810 --> 01:16.857
+The two direction vectors lie in the plane, so cross them.
+
+01:18.233 --> 01:20.366
+Where does this line go through this plane?
+
+01:20.666 --> 01:22.869
+Think of a point walking along the line.
+
+01:22.869 --> 01:24.961
+It is in the plane at only one moment.
+
+01:24.961 --> 01:28.816
+So take the general point, and make it obey the equation of the plane.
+
+01:29.100 --> 01:31.126
+Substitute, and solve for lambda.
+
+01:31.400 --> 01:33.810
+Put two back into the line, and you have the point.
+
+01:35.200 --> 01:37.874
+Compare the direction of the line with the nail.
+
+01:37.874 --> 01:41.664
+If their dot product is nought, the line runs parallel to the sheet.
+
+01:41.933 --> 01:46.306
+If one point of the line is also in the plane, the whole line lies inside it.
+
+01:46.600 --> 01:51.400
+If the direction is a multiple of the normal, the line goes straight through, at a right angle.
+
+01:51.700 --> 01:52.235
+Take care.
+
+01:52.235 --> 01:56.627
+Dot product nought with the normal means parallel to the plane, not perpendicular.
+
+01:56.627 --> 01:59.145
+The nail points out of the sheet, not along it.
+
+02:00.533 --> 02:03.764
+For the angle between a line and a plane, look from the side.
+
+02:03.764 --> 02:06.200
+The dot product gives the angle with the nail.
+
+02:06.200 --> 02:08.213
+But you want the angle with the sheet.
+
+02:08.500 --> 02:10.398
+The two add up to ninety degrees.
+
+02:10.398 --> 02:13.044
+That is why the formula has sine, and not cos.
+
+02:13.333 --> 02:17.098
+For our line and plane, that is three over root fourteen root six.
+
+02:17.098 --> 02:18.410
+About nineteen degrees.
+
+02:19.200 --> 02:21.248
+Two planes meet like an open book.
+
+02:21.248 --> 02:23.960
+Their angle is the angle between their nails.
+
+02:23.960 --> 02:25.045
+So here it is cos.
+
+02:25.333 --> 02:27.692
+For these two, the cosine is one third.
+
+02:27.692 --> 02:30.474
+The angle is about seventy point five degrees.
+
+02:30.766 --> 02:33.551
+If the normals are multiples, the planes are parallel.
+
+02:33.551 --> 02:36.697
+If their dot product is nought, the planes are perpendicular.
+
+02:38.066 --> 02:40.541
+The shortest way to a plane goes along the nail.
+
+02:40.833 --> 02:43.393
+Put the point into the equation of the plane.
+
+02:43.393 --> 02:44.189
+Take the size.
+
+02:44.189 --> 02:46.465
+Then divide by the length of the normal.
+
+02:46.733 --> 02:50.872
+From four, one, two, to this plane, the distance is six over three, which is two.
+
+02:51.166 --> 02:52.432
+Learn this formula too.
+
+02:52.432 --> 02:56.393
+But practise meeting points and angles first, because they come up more.
+
+02:57.766 --> 02:59.646
+Everything comes from the normal.
+
+02:59.646 --> 03:01.127
+Read it from the equation.
+
+03:01.127 --> 03:03.006
+Or build it with a cross product.
+
+03:03.006 --> 03:06.310
+For a meeting point, put the general point into the plane.
+
+03:06.310 --> 03:07.734
+Line and plane, use sine.
+
+03:07.734 --> 03:09.158
+Plane and plane, use cos.

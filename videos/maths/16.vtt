@@ -1,0 +1,184 @@
+WEBVTT
+
+00:00.000 --> 00:03.010
+Question B one is nearly always a family of functions.
+
+00:03.010 --> 00:06.635
+There is an extra letter in the formula, and it frightens people.
+
+00:06.635 --> 00:07.360
+It shouldn't.
+
+00:07.360 --> 00:09.813
+Let's move that letter and see what it does.
+
+00:11.200 --> 00:12.180
+Here is a family.
+
+00:12.180 --> 00:14.890
+For each value of a, you get a different curve.
+
+00:21.166 --> 00:23.368
+Treat a as a number you don't know yet.
+
+00:23.368 --> 00:27.545
+You differentiate as usual, and a just waits there like a five or a seven.
+
+00:27.833 --> 00:30.048
+Differentiate with respect to x only.
+
+00:30.048 --> 00:33.401
+The letter a is a constant, so its derivative is nought.
+
+00:34.800 --> 00:36.476
+Look at several of them together.
+
+00:36.476 --> 00:39.066
+There is one point that every curve passes through.
+
+00:39.366 --> 00:41.585
+How could you find that point without a graph?
+
+00:47.366 --> 00:49.376
+Make the letter a disappear.
+
+00:49.376 --> 00:51.171
+It is multiplied by ln x.
+
+00:51.171 --> 00:54.115
+So choose x to make ln x equal to nought.
+
+00:54.115 --> 00:55.622
+That is x equals one.
+
+00:55.900 --> 00:57.870
+Then the value is one, for every a.
+
+00:57.870 --> 00:59.164
+Write those last words.
+
+00:59.164 --> 01:00.572
+They are the reason mark.
+
+01:01.966 --> 01:04.779
+Each condition in the question is one equation.
+
+01:04.779 --> 01:08.132
+Here, find a so that there is a minimum at x equals two.
+
+01:08.400 --> 01:10.850
+A minimum means the slope is nought there.
+
+01:10.850 --> 01:12.425
+So f dash of two is nought.
+
+01:12.425 --> 01:16.101
+That gives four minus a over two equals nought, and a is eight.
+
+01:16.400 --> 01:17.970
+One more mark is waiting.
+
+01:17.970 --> 01:20.043
+Show that it really is a minimum.
+
+01:20.043 --> 01:23.184
+f dash is negative before two, and positive after.
+
+01:24.566 --> 01:26.974
+With two parameters, you need two clues.
+
+01:26.974 --> 01:29.622
+Here f of one is two, and f of four is five.
+
+01:29.900 --> 01:32.118
+Put one into the formula, and then four.
+
+01:32.118 --> 01:34.337
+So the clues become two short equations.
+
+01:34.633 --> 01:37.311
+The first gives a equals two b plus two.
+
+01:37.311 --> 01:38.985
+Put that into the second.
+
+01:38.985 --> 01:41.998
+Eight b plus eight equals five b plus twenty.
+
+01:41.998 --> 01:43.806
+So b is four, and a is ten.
+
+01:45.200 --> 01:45.914
+Now a proof.
+
+01:45.914 --> 01:51.152
+Show that no curve in this family has a maximum or a minimum, when a and b are positive.
+
+01:51.433 --> 01:52.410
+Keep the letters.
+
+01:52.410 --> 01:54.077
+The quotient rule gives this.
+
+01:54.077 --> 01:56.894
+Two terms cancel, and very little is left on top.
+
+01:57.166 --> 01:58.473
+Now argue with signs.
+
+01:58.473 --> 02:01.648
+a and b are positive, so their product is positive.
+
+02:01.648 --> 02:03.702
+The square below is positive too.
+
+02:03.702 --> 02:05.320
+So f dash is never nought.
+
+02:05.320 --> 02:08.494
+The function always increases, and has no extremum.
+
+02:10.766 --> 02:12.286
+Four members of the family.
+
+02:12.286 --> 02:14.030
+All of them climb, all the way.
+
+02:15.400 --> 02:19.081
+Sometimes the answer has the letter in it, and that is fine.
+
+02:19.081 --> 02:23.436
+For this family, f dash goes from plus to minus at x equals one over a.
+
+02:23.436 --> 02:24.786
+So there is a maximum.
+
+02:25.066 --> 02:26.431
+Put one over a into f.
+
+02:26.431 --> 02:27.610
+The letter cancels.
+
+02:27.610 --> 02:29.781
+You get two over two, which is one.
+
+02:30.066 --> 02:34.864
+So when a changes, the point slides left and right, but its height never moves.
+
+02:34.864 --> 02:35.229
+Watch.
+
+02:39.600 --> 02:41.455
+When you see a family, stay calm.
+
+02:41.455 --> 02:43.029
+The letter is just a number.
+
+02:43.029 --> 02:44.827
+Turn each clue into an equation.
+
+02:44.827 --> 02:47.750
+To find the common point, make the letter disappear.
+
+02:47.750 --> 02:50.842
+And for a proof, keep the letters and argue with signs.

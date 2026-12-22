@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00.000 --> 00:01.674
+An integral can be negative.
+
+00:01.674 --> 00:02.511
+An area can't.
+
+00:02.511 --> 00:06.338
+That one sentence explains most of the marks lost in this topic.
+
+00:06.338 --> 00:07.893
+Let's look at it properly.
+
+00:09.266 --> 00:13.085
+Find the area between this curve and the x axis, from nought to three.
+
+00:13.366 --> 00:15.989
+Suppose you just integrate from nought to three.
+
+00:15.989 --> 00:17.410
+Something strange happens.
+
+00:17.410 --> 00:18.230
+You get nought.
+
+00:18.500 --> 00:19.054
+But look.
+
+00:19.054 --> 00:20.716
+There is clearly some area.
+
+00:20.716 --> 00:23.116
+The part above the axis counts as plus.
+
+00:23.116 --> 00:25.025
+The part below counts as minus.
+
+00:25.025 --> 00:26.564
+Here they cancel exactly.
+
+00:26.833 --> 00:29.528
+So first find where the curve crosses the axis.
+
+00:29.528 --> 00:31.249
+Then split the integral there.
+
+00:31.533 --> 00:34.285
+Work out the two pieces, then add their sizes.
+
+00:40.066 --> 00:41.868
+The first piece is four thirds.
+
+00:41.868 --> 00:43.727
+The second is minus four thirds.
+
+00:43.727 --> 00:45.122
+Drop the minus, and add.
+
+00:45.400 --> 00:46.473
+Read the question.
+
+00:46.473 --> 00:50.232
+If it says integral, a negative answer is correct, so leave it.
+
+00:50.232 --> 00:52.440
+If it says area, it must be positive.
+
+00:53.833 --> 00:57.161
+Now find the area trapped between a parabola and a line.
+
+00:57.161 --> 00:57.696
+Step one.
+
+00:57.696 --> 00:58.825
+Where do they meet?
+
+00:59.100 --> 01:00.531
+Set them equal and solve.
+
+01:00.531 --> 01:02.534
+They meet at minus one, and at two.
+
+01:02.833 --> 01:03.354
+Step two.
+
+01:03.354 --> 01:04.514
+Which one is on top?
+
+01:04.514 --> 01:08.512
+At x equals nought, the line is at two and the parabola is at nought.
+
+01:08.512 --> 01:09.788
+So the line is on top.
+
+01:10.066 --> 01:12.557
+Each thin strip has height top minus bottom.
+
+01:12.557 --> 01:15.784
+Slide the strip across, and it sweeps out the whole area.
+
+01:16.066 --> 01:20.120
+So integrate x plus two minus x squared, from minus one to two.
+
+01:20.400 --> 01:22.050
+Brackets round both parts.
+
+01:22.050 --> 01:24.399
+Ten thirds, minus minus seven sixths.
+
+01:24.399 --> 01:25.669
+That is nine halves.
+
+01:27.066 --> 01:28.738
+Here is one with ln in it.
+
+01:28.738 --> 01:31.632
+Find the exact area between these two curves.
+
+01:31.900 --> 01:33.244
+Find where they meet.
+
+01:33.244 --> 01:35.292
+Then integrate top minus bottom.
+
+01:42.066 --> 01:43.036
+Multiply by x.
+
+01:43.036 --> 01:46.015
+x squared minus seven x plus six is nought.
+
+01:46.015 --> 01:47.954
+So they meet at one and six.
+
+01:48.233 --> 01:51.871
+At x equals two, the line is at five and the curve is at three.
+
+01:51.871 --> 01:52.969
+The line is on top.
+
+01:53.666 --> 01:56.610
+The primitive of six over x is six ln x.
+
+01:56.900 --> 02:00.434
+Twenty four minus six ln six, minus thirteen halves.
+
+02:00.434 --> 02:03.628
+That gives thirty five halves minus six ln six.
+
+02:03.628 --> 02:04.580
+Keep it exact.
+
+02:05.966 --> 02:07.016
+One small extra.
+
+02:07.016 --> 02:09.115
+Imagine that this area is water.
+
+02:09.115 --> 02:10.361
+Let it settle flat.
+
+02:10.633 --> 02:13.000
+The level is the mean value of the function.
+
+02:13.000 --> 02:15.206
+It is the integral, divided by the width.
+
+02:15.206 --> 02:19.294
+For x squared from nought to three, that is nine over three, which is three.
+
+02:20.666 --> 02:22.396
+So, for every area question.
+
+02:22.396 --> 02:23.632
+Draw a quick sketch.
+
+02:23.632 --> 02:25.177
+Find the crossing points.
+
+02:25.177 --> 02:27.958
+Say which curve is on top, with a test value.
+
+02:27.958 --> 02:29.626
+Integrate top minus bottom.
+
+02:29.626 --> 02:33.210
+And finish with an exact, positive answer in square units.
