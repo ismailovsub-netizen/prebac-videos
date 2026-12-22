@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00.600 --> 00:07.319
+Lemon juice has about a hundred thousand times more hydronium than pure water. Writing that with zeros is painful.
+
+00:07.640 --> 00:11.181
+So we use pH. One short number, for a huge range.
+
+00:12.101 --> 00:15.706
+pH is minus the log of the hydronium concentration.
+
+00:16.026 --> 00:24.453
+Each step on the scale is a factor of ten. So pH three is ten times more acidic than pH four, and a hundred times more than pH five.
+
+00:24.773 --> 00:28.656
+And it runs backwards. A low pH means a lot of hydronium.
+
+00:29.576 --> 00:41.010
+Water always contains both ions. Multiply their concentrations, and at twenty five degrees you always get ten to the minus fourteen. This is Kw, the ionic product of water.
+
+00:41.330 --> 00:45.789
+It works like a seesaw. When hydronium goes up, hydroxide must go down.
+
+00:46.109 --> 00:51.549
+Take logs of both sides, and you get the shortcut. pH plus pOH equals fourteen.
+
+00:51.869 --> 00:56.093
+So for a base, find pOH first. Then subtract from fourteen.
+
+00:57.013 --> 01:02.901
+Neutral does not mean pH seven. Neutral means equal amounts of hydronium and hydroxide.
+
+01:03.221 --> 01:08.426
+At twenty five degrees, both are ten to the minus seven, so the pH happens to be seven.
+
+01:08.746 --> 01:19.967
+But self-ionisation is endothermic. Heat the water, and it shifts right. Kw rises, and both ions increase. At fifty degrees the neutral pH is about six point six.
+
+01:20.287 --> 01:25.343
+The hot water is still neutral, because the two ions are still equal. Exams love this one.
+
+01:26.263 --> 01:35.543
+The scale does not stop at nought or fourteen. Two molar sodium hydroxide has a pH of fourteen point three. Concentrated acids can even be negative.
+
+01:35.863 --> 01:44.866
+Dilute a strong acid ten times, and the pH rises by one. But it only ever creeps towards seven. You can never dilute an acid into a base.
+
+01:45.186 --> 01:52.269
+And give the right number of decimals. Two significant figures in the concentration means two decimal places in the pH.
+
+01:53.189 --> 02:00.421
+Your turn. A solution has a hydroxide concentration of nought point nought one. What is its pH at twenty five degrees?
+
+02:06.061 --> 02:09.879
+pOH is minus log of nought point nought one. That is two.
+
+02:10.199 --> 02:12.226
+Fourteen minus two is twelve.
+
+02:12.546 --> 02:15.170
+Above seven, so it is basic. That fits.
+
+02:16.090 --> 02:18.970
+Remember. One pH unit is a factor of ten.
+
+02:19.290 --> 02:23.258
+pH plus pOH is fourteen, at twenty five degrees only.
+
+02:23.578 --> 02:26.373
+Neutral means equal ions, not pH seven.

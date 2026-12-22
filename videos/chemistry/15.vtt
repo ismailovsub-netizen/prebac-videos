@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00.600 --> 00:04.952
+Every pH question looks different. But you only have to ask two things.
+
+00:05.272 --> 00:09.645
+Is it strong or weak? Is it an acid or a base? Then the method picks itself.
+
+00:10.565 --> 00:15.066
+Strong acid. Hydronium equals the concentration. Take minus the log.
+
+00:15.386 --> 00:26.053
+Strong base. Hydroxide equals the concentration. Find pOH, then subtract from fourteen. Calcium and barium hydroxide give two hydroxides each, so double it.
+
+00:26.373 --> 00:29.872
+Weak acid. Hydronium is the square root of Ka times c.
+
+00:30.192 --> 00:35.461
+Weak base. Hydroxide is the square root of Kb times c. Then go through pOH.
+
+00:36.381 --> 00:42.397
+Let's derive the weak acid formula, because you must state the assumptions. Set up the ICE table.
+
+00:42.717 --> 00:45.213
+Ka is x squared, over c minus x.
+
+00:45.533 --> 00:56.648
+Now two approximations. One. Hydronium from water is negligible, so hydronium equals A minus. Two. The acid is only slightly ionised, so c minus x is about c.
+
+00:56.968 --> 01:00.616
+So x squared equals Ka times c. Take the square root.
+
+01:01.536 --> 01:07.616
+Ethanoic acid, nought point two five molar. Ka is one point eight times ten to the minus five.
+
+01:07.936 --> 01:10.048
+Equation first. It earns a mark.
+
+01:10.368 --> 01:16.576
+The square root of four point five times ten to the minus six is two point one times ten to the minus three.
+
+01:16.896 --> 01:24.789
+So the pH is two point six seven. If you had wrongly used minus log c, you would get nought point six. That is the classic mistake.
+
+01:25.109 --> 01:29.333
+Check the approximation. Less than one percent, well below five. Fine.
+
+01:30.253 --> 01:37.464
+Sodium ethanoate, nought point two molar. First split it into ions. Sodium does nothing. Ethanoate is a weak base.
+
+01:37.784 --> 01:43.736
+The question gives Ka for ethanoic acid. We need Kb. So divide Kw by Ka.
+
+01:44.056 --> 01:48.536
+Square root for hydroxide. One point one times ten to the minus five.
+
+01:48.856 --> 01:54.829
+pOH is four point nine eight. So the pH is nine point nought two. Basic, as expected.
+
+01:55.749 --> 02:02.725
+Sometimes you measure the pH and want Ka. Turn the pH into hydronium. Ten to the minus two point nine.
+
+02:03.045 --> 02:08.485
+Square it, and divide by the concentration. Seven point nine times ten to the minus six.
+
+02:09.405 --> 02:17.106
+Hydrochloric acid at five times ten to the minus eight. Minus log gives seven point three. But an acid can never be basic!
+
+02:17.426 --> 02:24.018
+The mistake is forgetting the water. Water already gives about ten to the minus seven, which is more than the acid.
+
+02:24.338 --> 02:32.765
+So count both sources, using the charge balance. You get a quadratic, and a pH of six point eight nine. Just below seven, as it must be.
+
+02:33.685 --> 02:38.378
+Your turn. Barium hydroxide, nought point nought two nought molar. Find the pH.
+
+02:44.018 --> 02:48.712
+Strong base, and two hydroxides each. So hydroxide is nought point nought four.
+
+02:49.031 --> 02:51.293
+pOH is one point four nought.
+
+02:51.613 --> 02:54.023
+So the pH is twelve point six nought.
+
+02:54.944 --> 02:59.125
+Remember. Strong or weak? Acid or base? Decide before you calculate.
+
+02:59.445 --> 03:03.839
+State both approximations for a weak acid, and check the five percent rule.
+
+03:04.159 --> 03:06.357
+For any base, go through pOH.
+
+03:06.677 --> 03:09.471
+And sense check. An acid must be below seven.
