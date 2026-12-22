@@ -1,0 +1,169 @@
+WEBVTT
+
+00:00.000 --> 00:03.431
+Here is a question that most people get wrong, even doctors.
+
+00:03.431 --> 00:07.893
+We will answer it by counting, and the famous formula will come out by itself.
+
+00:09.266 --> 00:11.444
+Five percent of bikes have worn brakes.
+
+00:11.444 --> 00:14.291
+An alarm rings for ninety percent of the worn ones.
+
+00:14.291 --> 00:17.138
+But it also rings for ten percent of the good ones.
+
+00:17.433 --> 00:18.284
+The alarm rings.
+
+00:18.284 --> 00:20.517
+How likely is it that the brakes are worn?
+
+00:20.517 --> 00:21.209
+Make a guess.
+
+00:26.000 --> 00:27.732
+Most people say ninety percent.
+
+00:27.732 --> 00:28.402
+Let's count.
+
+00:28.402 --> 00:29.911
+Here are two hundred bikes.
+
+00:29.911 --> 00:31.085
+Ten of them are worn.
+
+00:31.085 --> 00:32.314
+They are the red ones.
+
+00:32.600 --> 00:35.211
+The alarm rings for nine of the ten worn bikes.
+
+00:35.211 --> 00:38.823
+And it rings for ten percent of the hundred and ninety good ones.
+
+00:38.823 --> 00:39.768
+That is nineteen.
+
+00:40.066 --> 00:41.198
+Now the alarm rings.
+
+00:41.198 --> 00:43.066
+So keep only the bikes that ring.
+
+00:43.066 --> 00:45.613
+Twenty eight of them, and just nine are worn.
+
+00:45.900 --> 00:47.422
+Only thirty two percent.
+
+00:47.422 --> 00:48.121
+Why so low?
+
+00:48.121 --> 00:50.215
+Because good bikes are so common.
+
+00:50.215 --> 00:53.388
+Even a small mistake rate gives many false alarms.
+
+00:54.766 --> 00:56.184
+Give the events letters.
+
+00:56.184 --> 00:57.839
+W for worn, and R for rings.
+
+00:57.839 --> 01:00.676
+Then draw the tree, with every branch filled in.
+
+01:00.966 --> 01:02.239
+Two roads end in R.
+
+01:02.239 --> 01:03.846
+Multiply along each one.
+
+01:04.133 --> 01:04.679
+Add them.
+
+01:04.679 --> 01:06.927
+That is the law of total probability.
+
+01:06.927 --> 01:09.296
+It counts every way the alarm can ring.
+
+01:09.566 --> 01:11.134
+Bayes is then one fraction.
+
+01:11.134 --> 01:14.153
+The road you want, over all the roads that end in R.
+
+01:15.533 --> 01:20.348
+Sami goes to school by bus on sixty percent of days, and by bike on the others.
+
+01:20.348 --> 01:21.933
+Here is the full question.
+
+01:22.233 --> 01:25.348
+Name the events, sketch the tree, and answer both parts.
+
+01:33.133 --> 01:34.458
+Name the events first.
+
+01:34.458 --> 01:36.866
+This one line makes everything readable.
+
+01:37.166 --> 01:37.519
+Part a.
+
+01:37.519 --> 01:40.089
+Write the formula in symbols, and then the numbers.
+
+01:40.366 --> 01:40.773
+Part b.
+
+01:40.773 --> 01:43.330
+Late is what we know, so it goes underneath.
+
+01:43.330 --> 01:44.782
+The bus road goes on top.
+
+01:45.066 --> 01:47.733
+Part b often finishes with an interpretation.
+
+01:47.733 --> 01:48.740
+Write a sentence.
+
+01:48.740 --> 01:53.066
+When Sami is late, it was a bus day about eighty two percent of the time.
+
+01:53.366 --> 01:55.671
+Don't answer with nought point one five.
+
+01:55.671 --> 01:56.996
+That is late given bus.
+
+01:56.996 --> 01:59.127
+The question asks for bus given late.
+
+01:59.127 --> 02:02.988
+Turn the words given that round, and you have a different question.
+
+02:04.366 --> 02:05.698
+The plan never changes.
+
+02:05.698 --> 02:06.624
+Name the events.
+
+02:06.624 --> 02:07.782
+Draw the whole tree.
+
+02:07.782 --> 02:10.271
+Multiply along, and add the roads you need.
+
+02:10.271 --> 02:14.613
+For Bayes, put the road you want over all the roads that fit what you know.
+
+02:14.613 --> 02:15.886
+Then write a sentence.

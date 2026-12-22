@@ -1,0 +1,226 @@
+WEBVTT
+
+00:00.000 --> 00:03.180
+This is the twenty mark question at the start of Part B.
+
+00:03.180 --> 00:06.134
+It looks long, but it always goes in the same order.
+
+00:06.134 --> 00:09.429
+First we get the tools, then we do a whole study together.
+
+00:10.800 --> 00:13.671
+Think of a product as the area of a rectangle.
+
+00:13.671 --> 00:15.045
+Its sides are u and v.
+
+00:15.333 --> 00:17.140
+Let both sides grow a little.
+
+00:17.140 --> 00:18.946
+The area grows by two strips.
+
+00:18.946 --> 00:21.438
+One strip comes from u growing, times v.
+
+00:21.438 --> 00:23.930
+The other comes from v growing, times u.
+
+00:24.200 --> 00:25.733
+That is the product rule.
+
+00:25.733 --> 00:27.144
+Each part takes a turn.
+
+00:27.433 --> 00:30.505
+The quotient rule has a minus, and the bottom squared.
+
+00:30.505 --> 00:32.894
+The order matters, so start with u dash v.
+
+00:33.166 --> 00:36.272
+The chain rule is for a function inside another one.
+
+00:36.272 --> 00:40.633
+Differentiate the outside, then multiply by the derivative of the inside.
+
+00:42.033 --> 00:44.271
+f dash is the slope under your feet.
+
+00:44.271 --> 00:44.956
+Let's walk.
+
+00:45.233 --> 00:47.665
+Where f dash is positive, you go uphill.
+
+00:48.733 --> 00:50.538
+At the top, the ground is flat.
+
+00:50.538 --> 00:51.528
+f dash is nought.
+
+00:51.800 --> 00:54.126
+Then downhill, where f dash is negative.
+
+00:54.126 --> 00:56.045
+Flat again at the bottom, and up.
+
+00:56.333 --> 00:58.979
+f dash equals nought does not prove a maximum.
+
+00:58.979 --> 01:01.739
+You need the sign to change, from plus to minus.
+
+01:01.739 --> 01:02.200
+Show it.
+
+01:03.600 --> 01:06.350
+f double dash tells you how the curve bends.
+
+01:06.350 --> 01:08.100
+Negative bends like a frown.
+
+01:08.100 --> 01:09.850
+Positive bends like a smile.
+
+01:10.133 --> 01:13.455
+Where the bending changes, you have a point of inflection.
+
+01:13.455 --> 01:16.490
+Again, you must show that f double dash changes sign.
+
+01:17.866 --> 01:18.970
+Now the real thing.
+
+01:18.970 --> 01:20.133
+Study this function.
+
+01:20.133 --> 01:22.922
+Pause at any moment and try the next step first.
+
+01:23.200 --> 01:24.485
+Start at the edges.
+
+01:24.485 --> 01:29.763
+On the left, x plus two goes to minus infinity, and e to the minus x explodes.
+
+01:29.763 --> 01:32.266
+Their product goes to minus infinity.
+
+01:32.566 --> 01:34.738
+On the right, write it as a fraction.
+
+01:34.738 --> 01:36.500
+The exponential wins the race.
+
+01:36.500 --> 01:39.905
+So f tends to nought, and y equals nought is an asymptote.
+
+01:41.300 --> 01:42.618
+Use the product rule.
+
+01:42.618 --> 01:45.758
+Remember that e to the minus x gives a minus sign.
+
+01:46.033 --> 01:47.730
+Take out e to the minus x.
+
+01:47.730 --> 01:50.930
+This is the step that makes everything else easy.
+
+01:50.930 --> 01:52.497
+Always factorise f dash.
+
+01:52.766 --> 01:53.622
+Now the sign.
+
+01:53.622 --> 01:57.508
+e to the minus x is always positive, so it changes nothing.
+
+01:57.508 --> 01:58.825
+Say that in writing.
+
+01:59.100 --> 02:00.255
+Put it in a table.
+
+02:00.255 --> 02:02.180
+Plus, then nought, then minus.
+
+02:02.180 --> 02:03.078
+Up, then down.
+
+02:03.078 --> 02:04.298
+So it is a maximum.
+
+02:04.298 --> 02:06.929
+Its height is f of minus one, which is e.
+
+02:07.200 --> 02:09.523
+The maximum is the point minus one, e.
+
+02:09.523 --> 02:11.296
+Give both coordinates, exact.
+
+02:12.666 --> 02:15.610
+Differentiate f dash, with the product rule again.
+
+02:15.900 --> 02:17.546
+Its sign is the sign of x.
+
+02:17.546 --> 02:20.648
+It is negative before nought, and positive after.
+
+02:20.648 --> 02:21.852
+So it changes sign.
+
+02:22.133 --> 02:24.245
+The point of inflection is nought, two.
+
+02:24.533 --> 02:27.067
+And now the sketch almost draws itself.
+
+02:27.067 --> 02:29.146
+It comes up from minus infinity.
+
+02:29.146 --> 02:30.706
+It crosses at minus two.
+
+02:30.706 --> 02:32.071
+Maximum at minus one.
+
+02:32.071 --> 02:34.020
+The bending changes at nought.
+
+02:34.020 --> 02:35.840
+Then it settles on the axis.
+
+02:36.133 --> 02:37.062
+One extra tool.
+
+02:37.062 --> 02:43.506
+If a curve is continuous and only goes down on an interval, it hits each height in between exactly once.
+
+02:43.506 --> 02:47.162
+That is how you prove an equation has exactly one solution.
+
+02:48.533 --> 02:50.055
+The order never changes.
+
+02:50.055 --> 02:50.499
+Domain.
+
+02:50.499 --> 02:51.895
+Limits and asymptotes.
+
+02:51.895 --> 02:53.100
+f dash, factorised.
+
+02:53.100 --> 02:53.734
+The table.
+
+02:53.734 --> 02:54.622
+f double dash.
+
+02:54.622 --> 02:55.637
+Then the sketch.

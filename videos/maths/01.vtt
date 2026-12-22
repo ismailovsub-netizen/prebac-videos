@@ -1,0 +1,256 @@
+WEBVTT
+
+00:00.000 --> 00:03.300
+Exponentials and logs turn up in almost every long question.
+
+00:03.300 --> 00:10.176
+By the end of this video you will know what ln really asks, and you will solve the three types of equation that Part A likes.
+
+00:11.566 --> 00:14.231
+e is just a number, about two point seven two.
+
+00:14.231 --> 00:17.070
+And e to the x is that number, raised to a power.
+
+00:17.366 --> 00:19.216
+To the right, the curve explodes.
+
+00:19.216 --> 00:21.403
+To the left, it shrinks towards nought.
+
+00:21.403 --> 00:22.748
+But it never gets there.
+
+00:22.748 --> 00:24.598
+So e to the x is always positive.
+
+00:24.866 --> 00:26.562
+Now turn the question round.
+
+00:26.562 --> 00:28.258
+Which power of e gives five?
+
+00:28.533 --> 00:29.840
+Start at height five.
+
+00:29.840 --> 00:31.956
+Go across to the curve, then down.
+
+00:31.956 --> 00:34.196
+You land at about one point six one.
+
+00:34.196 --> 00:36.064
+That number is called ln five.
+
+00:36.333 --> 00:38.966
+So ln reverses e, and e reverses ln.
+
+00:38.966 --> 00:41.892
+ln of one is nought, and ln of e is one.
+
+00:41.892 --> 00:45.549
+Learn those two, because Part A has no calculator.
+
+00:45.833 --> 00:47.101
+Notice one more thing.
+
+00:47.101 --> 00:48.945
+The heights are always positive.
+
+00:48.945 --> 00:52.404
+So you can never take ln of nought, or of a negative number.
+
+00:53.800 --> 00:56.872
+Draw ln two as a length, and ln three as a length.
+
+00:57.166 --> 00:58.546
+Put them end to end.
+
+00:58.546 --> 01:00.133
+You get exactly ln six.
+
+01:00.133 --> 01:02.478
+Logs turn multiplying into adding.
+
+01:02.766 --> 01:05.375
+In the same way, dividing becomes subtracting.
+
+01:05.375 --> 01:07.417
+And a power comes down to the front.
+
+01:07.700 --> 01:09.714
+Any other base works the same way.
+
+01:09.714 --> 01:13.565
+Log base two of eight asks for the power of two that gives eight.
+
+01:13.565 --> 01:14.394
+That is three.
+
+01:14.394 --> 01:17.001
+And you can always change to ln by dividing.
+
+01:17.300 --> 01:19.589
+There is no law for the ln of a sum.
+
+01:19.589 --> 01:21.497
+ln of a plus b does not split.
+
+01:21.497 --> 01:24.041
+This is one of the most common mistakes.
+
+01:25.433 --> 01:26.762
+Look at this equation.
+
+01:26.762 --> 01:27.607
+It seems hard.
+
+01:27.607 --> 01:30.446
+But e to the two x is just e to the x, squared.
+
+01:30.733 --> 01:33.225
+Give e to the x a nickname, capital X.
+
+01:33.225 --> 01:35.323
+Now it is an ordinary quadratic.
+
+01:35.323 --> 01:37.816
+Write down that capital X is positive.
+
+01:38.100 --> 01:40.746
+Solve it for capital X, then go back to x.
+
+01:40.746 --> 01:42.132
+Which answers survive?
+
+01:47.900 --> 01:48.873
+It factorises.
+
+01:48.873 --> 01:51.377
+Capital X is three, or minus a half.
+
+01:51.666 --> 01:52.695
+Look at the curve.
+
+01:52.695 --> 01:54.410
+It reaches height three, once.
+
+01:54.410 --> 01:56.125
+It never reaches minus a half.
+
+01:56.400 --> 01:58.901
+So reject minus a half, and say why.
+
+01:58.901 --> 02:00.499
+The answer is ln three.
+
+02:00.499 --> 02:01.541
+Leave it exact.
+
+02:02.933 --> 02:05.158
+The trick also works with ln.
+
+02:05.158 --> 02:06.922
+Here capital X is ln x.
+
+02:07.200 --> 02:09.466
+Capital X is three, or minus two.
+
+02:09.466 --> 02:10.840
+This time keep both.
+
+02:10.840 --> 02:12.969
+ln x is allowed to be negative.
+
+02:12.969 --> 02:15.648
+So x is e cubed, or e to the minus two.
+
+02:15.933 --> 02:16.913
+Compare the two.
+
+02:16.913 --> 02:18.814
+A power of e can't be negative.
+
+02:18.814 --> 02:19.794
+A logarithm can.
+
+02:21.166 --> 02:22.132
+Solve this one.
+
+02:22.132 --> 02:24.967
+Before any algebra, ask which x are allowed.
+
+02:24.967 --> 02:27.801
+Every bracket inside an ln must be positive.
+
+02:28.100 --> 02:30.396
+The first needs x above minus three.
+
+02:30.396 --> 02:32.246
+The second needs x above one.
+
+02:32.246 --> 02:34.862
+Both must hold, so x is greater than one.
+
+02:35.133 --> 02:39.016
+Now squeeze the left side into one ln, and compare the insides.
+
+02:39.300 --> 02:41.332
+The roots are minus five and three.
+
+02:41.332 --> 02:42.668
+Check them on the line.
+
+02:42.668 --> 02:44.585
+Minus five is outside the domain.
+
+02:44.585 --> 02:46.212
+So the only answer is three.
+
+02:47.600 --> 02:51.611
+When x is stuck in a power of some other number, take ln of both sides.
+
+02:51.611 --> 02:53.701
+The power comes down, and you divide.
+
+02:54.000 --> 02:55.459
+Inequalities hide a danger.
+
+02:55.459 --> 02:58.864
+When is nought point eight to the n less than nought point one?
+
+02:59.133 --> 03:00.138
+The powers shrink.
+
+03:00.138 --> 03:03.378
+They first fall below nought point one at n equals eleven.
+
+03:03.666 --> 03:06.911
+In the algebra, ln of nought point eight is negative.
+
+03:06.911 --> 03:09.298
+Divide by it, and the sign turns round.
+
+03:09.566 --> 03:14.056
+If you forget to turn the sign round, you get n less than ten, which is nonsense.
+
+03:14.056 --> 03:15.220
+Check with one value.
+
+03:16.600 --> 03:17.233
+To finish.
+
+03:17.233 --> 03:19.134
+e to the x is always positive.
+
+03:19.134 --> 03:20.655
+ln x needs a positive x.
+
+03:20.655 --> 03:25.027
+Quadratics in e to the x need a nickname, and a reason for rejecting.
+
+03:25.027 --> 03:28.131
+Write the domain before you solve a log equation.
+
+03:28.131 --> 03:31.426
+And watch the sign when you divide by a negative ln.

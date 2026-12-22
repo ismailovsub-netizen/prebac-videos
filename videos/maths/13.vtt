@@ -1,0 +1,196 @@
+WEBVTT
+
+00:00.000 --> 00:01.546
+Toss, guess, plant, test.
+
+00:01.546 --> 00:07.980
+Whenever you repeat the same yes or no experiment and count the yeses, you have a binomial distribution.
+
+00:07.980 --> 00:11.136
+First, a quick look at random variables in general.
+
+00:12.533 --> 00:15.534
+A random variable is a number that chance decides.
+
+00:15.534 --> 00:17.994
+List its values with their probabilities.
+
+00:18.266 --> 00:20.511
+The probabilities must add up to one.
+
+00:20.511 --> 00:22.149
+So k is nought point three.
+
+00:22.433 --> 00:25.165
+The expected value is the long run average.
+
+00:25.165 --> 00:28.214
+Multiply each value by its probability, and add.
+
+00:28.500 --> 00:29.974
+Picture weights on a beam.
+
+00:29.974 --> 00:33.150
+The expected value is the point where the beam balances.
+
+00:33.433 --> 00:35.185
+The variance measures the spread.
+
+00:35.185 --> 00:38.425
+Average the squares, then subtract the square of the average.
+
+00:38.700 --> 00:42.291
+In a game, let X be the gain, with the price already taken off.
+
+00:42.291 --> 00:45.142
+The game is fair when the expected gain is nought.
+
+00:46.533 --> 00:48.048
+Roll a die three times.
+
+00:48.048 --> 00:51.013
+What is the probability of exactly two sixes?
+
+00:51.300 --> 00:52.277
+Take one order.
+
+00:52.277 --> 00:53.449
+Six, six, not six.
+
+00:53.449 --> 00:57.422
+Its probability is a sixth, times a sixth, times five sixths.
+
+00:57.700 --> 01:00.185
+But the miss could come second, or first.
+
+01:00.185 --> 01:03.338
+Three orders, and each one has the same probability.
+
+01:03.338 --> 01:04.612
+So multiply by three.
+
+01:04.900 --> 01:06.316
+That is the whole formula.
+
+01:06.316 --> 01:09.422
+The number of orders, times the probability of one order.
+
+01:09.700 --> 01:11.667
+The number of orders is n choose k.
+
+01:11.667 --> 01:15.716
+For example, four choose two is four times three over two, which is six.
+
+01:17.100 --> 01:19.233
+Before you use it, write the model.
+
+01:19.233 --> 01:21.794
+It carries a mark, and so does the reason.
+
+01:21.794 --> 01:23.318
+A fixed number of trials.
+
+01:23.318 --> 01:24.111
+Two outcomes.
+
+01:24.111 --> 01:26.001
+The same probability each time.
+
+01:26.001 --> 01:27.404
+And independent trials.
+
+01:27.700 --> 01:33.310
+Taking cards or balls without replacement is not binomial, because the probability changes.
+
+01:34.700 --> 01:38.267
+Mia guesses fifteen questions, with four choices each.
+
+01:38.267 --> 01:39.919
+Here is the distribution.
+
+01:39.919 --> 01:41.505
+Exactly four is one bar.
+
+01:41.800 --> 01:45.424
+Your calculator can also add up all the bars from the left.
+
+01:45.424 --> 01:46.408
+That is at most.
+
+01:46.700 --> 01:48.406
+So how do you get at least six?
+
+01:54.200 --> 01:57.168
+At least six is everything except nought to five.
+
+01:57.168 --> 01:59.106
+So it is one minus at most five.
+
+01:59.400 --> 02:00.967
+Not one minus at most six.
+
+02:00.967 --> 02:02.836
+That would lose the bar at six.
+
+02:02.836 --> 02:05.970
+Write out the values you want, and see what is left.
+
+02:07.266 --> 02:10.744
+Between three and seven, take at most seven, and remove at most two.
+
+02:11.033 --> 02:12.921
+The mean is simply n times p.
+
+02:12.921 --> 02:16.959
+Fifteen questions at one quarter gives three point seven five.
+
+02:16.959 --> 02:20.932
+The standard deviation is the root of n p, times one minus p.
+
+02:22.300 --> 02:25.791
+Each raffle ticket wins with probability nought point nought eight.
+
+02:25.791 --> 02:29.126
+How many tickets give at least a ninety percent chance of a win?
+
+02:29.400 --> 02:31.956
+The only way to miss is to lose every time.
+
+02:31.956 --> 02:35.522
+So at least one is one minus nought point nine two to the n.
+
+02:36.400 --> 02:40.242
+So nought point nine two to the n is at most nought point one.
+
+02:40.242 --> 02:41.605
+Take ln of both sides.
+
+02:41.900 --> 02:45.964
+ln of nought point nine two is negative, so the sign turns round.
+
+02:45.964 --> 02:48.278
+n is at least twenty seven point six.
+
+02:48.566 --> 02:49.044
+Round up.
+
+02:49.044 --> 02:50.636
+You need twenty eight tickets.
+
+02:52.033 --> 02:52.230
+So.
+
+02:52.230 --> 02:54.073
+State the model and say why.
+
+02:54.073 --> 02:56.902
+Exactly uses p d f, and at most uses c d f.
+
+02:56.902 --> 02:59.469
+Turn every other question into at most.
+
+02:59.469 --> 03:00.522
+The mean is n p.
+
+03:00.522 --> 03:05.260
+And for how many tries, use one minus none, and take care with the sign.

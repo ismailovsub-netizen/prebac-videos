@@ -1,0 +1,77 @@
+[
+ {
+  "file": "01.mp4",
+  "title": "What e and ln mean",
+  "section": "Exponentials and logs"
+ },
+ {
+  "file": "02.mp4",
+  "title": "Slopes, races and growth",
+  "section": "Exponentials and logs"
+ },
+ {
+  "file": "03.mp4",
+  "title": "Limits and asymptotes",
+  "section": "Real functions"
+ },
+ {
+  "file": "04.mp4",
+  "title": "The full function study",
+  "section": "Real functions"
+ },
+ {
+  "file": "05.mp4",
+  "title": "Integration from zero",
+  "section": "Integration"
+ },
+ {
+  "file": "06.mp4",
+  "title": "Partial fractions, parts and infinity",
+  "section": "Integration"
+ },
+ {
+  "file": "07.mp4",
+  "title": "Vectors, dot and cross products",
+  "section": "Geometry"
+ },
+ {
+  "file": "08.mp4",
+  "title": "Lines in space",
+  "section": "Geometry"
+ },
+ {
+  "file": "09.mp4",
+  "title": "Staircases and multipliers",
+  "section": "Sequences"
+ },
+ {
+  "file": "10.mp4",
+  "title": "Endless sums, and the resting point",
+  "section": "Sequences"
+ },
+ {
+  "file": "11.mp4",
+  "title": "Given that",
+  "section": "Probability"
+ },
+ {
+  "file": "12.mp4",
+  "title": "Total probability and Bayes",
+  "section": "Probability"
+ },
+ {
+  "file": "13.mp4",
+  "title": "Counting successes",
+  "section": "Binomial distributions"
+ },
+ {
+  "file": "14.mp4",
+  "title": "Reading a cloud of points",
+  "section": "Bivariate statistics"
+ },
+ {
+  "file": "15.mp4",
+  "title": "Turning knowledge into marks",
+  "section": "Exam technique"
+ }
+]

@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00.000 --> 00:02.710
+On paper, two lines cross or they are parallel.
+
+00:02.710 --> 00:04.901
+In space there is a third possibility.
+
+00:04.901 --> 00:06.978
+They can miss each other completely.
+
+00:06.978 --> 00:10.496
+This video shows you how to tell, and how to measure the gap.
+
+00:11.866 --> 00:15.962
+To describe a line, you need a place to start, and a direction to walk in.
+
+00:16.233 --> 00:18.897
+The number lambda says how many steps you take.
+
+00:18.897 --> 00:19.917
+Two steps forward.
+
+00:19.917 --> 00:21.390
+One and a half steps back.
+
+00:21.390 --> 00:23.828
+Every point of the line has its own lambda.
+
+00:24.100 --> 00:26.426
+Read the rows, and you get a general point.
+
+00:26.426 --> 00:28.644
+You will use it in almost every question.
+
+00:28.933 --> 00:30.305
+Is a point on the line?
+
+00:30.305 --> 00:30.902
+Put it in.
+
+00:30.902 --> 00:33.050
+Every row must give the same lambda.
+
+00:33.333 --> 00:35.362
+Don't use the point as a direction.
+
+00:35.362 --> 00:38.666
+For the line through A and B, the direction is B minus A.
+
+00:40.066 --> 00:41.773
+Two lines can be parallel.
+
+00:42.066 --> 00:43.730
+They can meet at one point.
+
+00:44.066 --> 00:45.120
+Or they can be skew.
+
+00:45.120 --> 00:49.336
+Not parallel, and still never meeting, like two aeroplanes at different heights.
+
+00:50.733 --> 00:51.888
+Here is the method.
+
+00:51.888 --> 00:53.650
+First compare the directions.
+
+00:53.650 --> 00:57.358
+Two, two, minus one is not a multiple of minus one, two, one.
+
+00:57.358 --> 00:59.181
+So the lines are not parallel.
+
+00:59.466 --> 01:01.649
+Then set the two general points equal.
+
+01:01.649 --> 01:03.200
+That gives three equations.
+
+01:03.500 --> 01:04.530
+Solve two of them.
+
+01:04.530 --> 01:05.676
+Then test the third.
+
+01:11.466 --> 01:13.427
+The second says lambda equals mu.
+
+01:13.427 --> 01:16.041
+The first becomes three lambda equals three.
+
+01:16.041 --> 01:16.992
+So both are one.
+
+01:17.266 --> 01:18.115
+Test the third.
+
+01:18.115 --> 01:19.304
+Two minus one is one.
+
+01:19.304 --> 01:19.814
+It works.
+
+01:19.814 --> 01:21.682
+So they meet, at three, two, one.
+
+01:21.966 --> 01:24.766
+Always use lambda for one line and mu for the other.
+
+01:24.766 --> 01:28.857
+The same letter for both means the two walkers must arrive at the same time.
+
+01:30.233 --> 01:31.649
+Same method, other lines.
+
+01:31.649 --> 01:34.990
+The directions are not multiples, so they are not parallel.
+
+01:35.266 --> 01:38.125
+The first two equations give lambda nought, and mu one.
+
+01:38.400 --> 01:40.439
+Now the third says one equals three.
+
+01:40.439 --> 01:41.232
+That is false.
+
+01:41.232 --> 01:42.648
+There is no common point.
+
+01:42.648 --> 01:43.724
+Write both reasons.
+
+01:43.724 --> 01:45.650
+Not parallel, and no common point.
+
+01:45.650 --> 01:46.613
+So they are skew.
+
+01:46.900 --> 01:50.403
+The angle between them is the angle between their directions.
+
+01:50.403 --> 01:53.620
+Use the size of the dot product, to get the acute angle.
+
+01:55.000 --> 01:56.898
+How far apart are these two lines?
+
+01:56.898 --> 02:00.248
+The shortest bridge stands at a right angle to both of them.
+
+02:00.533 --> 02:02.728
+A vector that is perpendicular to both?
+
+02:02.728 --> 02:05.205
+That is the cross product of the directions.
+
+02:05.500 --> 02:07.968
+Take any vector from one line to the other.
+
+02:07.968 --> 02:10.150
+Measure how much of it points along n.
+
+02:10.433 --> 02:13.072
+Here that is minus one plus one minus six.
+
+02:13.072 --> 02:17.281
+So the distance is six over root eleven, about one point eight one.
+
+02:18.666 --> 02:21.157
+Now the distance from a point P to a line.
+
+02:21.157 --> 02:24.064
+A is a point on the line, and d is the direction.
+
+02:24.333 --> 02:27.511
+The cross product gives the area of this parallelogram.
+
+02:27.511 --> 02:29.534
+Its area is also base times height.
+
+02:29.534 --> 02:33.464
+The base is the length of d, and the height is the distance we want.
+
+02:33.733 --> 02:35.738
+So divide the area by the base.
+
+02:36.033 --> 02:41.558
+For example, with these numbers, the cross product has length root twenty nine, and d has length three.
+
+02:42.933 --> 02:44.243
+The plan for two lines.
+
+02:44.243 --> 02:45.553
+Compare the directions.
+
+02:45.553 --> 02:48.685
+If they are not parallel, set the general points equal.
+
+02:48.685 --> 02:50.963
+Solve two equations, and test the third.
+
+02:50.963 --> 02:52.273
+If it works, they meet.
+
+02:52.273 --> 02:53.811
+If it fails, they are skew.
+
+02:53.811 --> 02:55.349
+And finish with a sentence.

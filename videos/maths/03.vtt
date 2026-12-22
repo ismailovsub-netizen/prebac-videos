@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00.000 --> 00:01.849
+A limit asks one simple question.
+
+00:01.849 --> 00:03.362
+Where is the curve heading?
+
+00:03.362 --> 00:07.509
+Answer it at each edge of a function, and you know the shape of its graph.
+
+00:08.900 --> 00:09.834
+Take one over x.
+
+00:09.834 --> 00:11.588
+Follow the curve to the right.
+
+00:11.900 --> 00:14.589
+The height gets as close to nought as you like.
+
+00:14.589 --> 00:19.110
+So the limit is nought, and the line y equals nought is a horizontal asymptote.
+
+00:19.400 --> 00:22.126
+Now walk towards x equals nought from the right.
+
+00:22.126 --> 00:24.285
+The height shoots up to plus infinity.
+
+00:24.966 --> 00:27.616
+From the left, it falls to minus infinity.
+
+00:27.616 --> 00:30.897
+So the line x equals nought is a vertical asymptote.
+
+00:31.166 --> 00:33.652
+An asymptote is a line, so write an equation.
+
+00:33.652 --> 00:36.137
+The number nought alone doesn't get the mark.
+
+00:37.533 --> 00:40.031
+Far away, only the highest powers count.
+
+00:40.031 --> 00:41.842
+The rest is too small to see.
+
+00:42.133 --> 00:44.452
+Look at the top when x is a thousand.
+
+00:44.452 --> 00:48.087
+Three x squared is three million, and x adds one thousand.
+
+00:48.087 --> 00:49.216
+Nobody notices it.
+
+00:49.500 --> 00:50.905
+So there are three cases.
+
+00:50.905 --> 00:54.052
+If the bottom has the higher power, the limit is nought.
+
+00:54.052 --> 00:57.032
+If the powers are equal, divide the numbers in front.
+
+00:57.032 --> 00:59.505
+If the top is higher, the limit is infinite.
+
+01:00.900 --> 01:03.703
+Find the domain and the asymptotes of this function.
+
+01:03.703 --> 01:06.830
+With a fraction, the first thing to look at is the bottom.
+
+01:07.100 --> 01:09.852
+Find both asymptotes, and the limits that prove them.
+
+01:15.633 --> 01:19.089
+The bottom is nought at minus two, so minus two is not allowed.
+
+01:19.366 --> 01:21.669
+At infinity, keep the biggest powers.
+
+01:21.669 --> 01:23.163
+Three x over x is three.
+
+01:23.163 --> 01:25.404
+That gives the horizontal asymptote.
+
+01:26.100 --> 01:28.886
+Near minus two, the top tends to minus seven.
+
+01:28.886 --> 01:30.558
+The bottom tends to nought.
+
+01:30.558 --> 01:33.716
+On the right, the bottom is a tiny positive number.
+
+01:33.716 --> 01:35.636
+So the limit is minus infinity.
+
+01:35.933 --> 01:40.370
+On the left, the bottom is tiny and negative, so the limit is plus infinity.
+
+01:40.666 --> 01:43.525
+The vertical asymptote is x equals minus two.
+
+01:44.900 --> 01:50.041
+When the top is exactly one degree higher than the bottom, the curve settles along a sloping line.
+
+01:50.333 --> 01:51.733
+Divide the polynomials.
+
+01:51.733 --> 01:54.898
+You get two x plus one, and a small piece left over.
+
+01:55.166 --> 01:57.118
+Far away, the small piece dies.
+
+01:57.118 --> 01:59.826
+The curve and the line can't be told apart.
+
+01:59.826 --> 02:03.038
+So y equals two x plus one is an oblique asymptote.
+
+02:03.733 --> 02:06.522
+If the division is not given, use two limits.
+
+02:06.522 --> 02:09.001
+The slope is the limit of f of x over x.
+
+02:09.001 --> 02:11.605
+The number p is the limit of what is left.
+
+02:13.000 --> 02:15.168
+Put x equals nought into this fraction.
+
+02:15.168 --> 02:16.669
+You get nought over nought.
+
+02:16.966 --> 02:18.906
+That doesn't mean there is no answer.
+
+02:18.906 --> 02:20.373
+It means you can't tell yet.
+
+02:20.373 --> 02:21.317
+Look at the graph.
+
+02:21.317 --> 02:24.881
+There is a hole at nought, but the curve is clearly heading for one.
+
+02:25.166 --> 02:26.672
+L'Hôpital's rule finds it.
+
+02:26.672 --> 02:30.378
+Differentiate the top, and differentiate the bottom, separately.
+
+02:30.378 --> 02:31.246
+Then try again.
+
+02:31.533 --> 02:33.453
+Now x equals nought gives one.
+
+02:33.733 --> 02:34.490
+Two warnings.
+
+02:34.490 --> 02:39.848
+Use it only for nought over nought, or infinity over infinity, and write which one you have.
+
+02:39.848 --> 02:41.712
+And it is not the quotient rule.
+
+02:43.100 --> 02:45.682
+L'Hôpital is not always the fastest way.
+
+02:45.682 --> 02:47.232
+Often you can factorise.
+
+02:47.232 --> 02:50.332
+Here x minus two cancels, and the limit is four.
+
+02:51.000 --> 02:54.533
+With a square root, multiply top and bottom by the conjugate.
+
+02:54.533 --> 02:58.530
+The root disappears from the top, x cancels, and you get one quarter.
+
+02:59.900 --> 03:01.121
+So, substitute first.
+
+03:01.121 --> 03:03.332
+If you get a number, you are finished.
+
+03:03.332 --> 03:05.485
+At infinity, keep the biggest powers.
+
+03:05.485 --> 03:09.500
+A number over nought gives a vertical asymptote, so check both sides.
+
+03:09.500 --> 03:13.340
+And nought over nought means more work, with the form named first.

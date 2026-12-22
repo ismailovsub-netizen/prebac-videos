@@ -1,0 +1,253 @@
+WEBVTT
+
+00:00.000 --> 00:03.047
+This is the sequence question the Pre-Bac likes best.
+
+00:03.047 --> 00:06.266
+We will add up numbers for ever and get a finite answer.
+
+00:06.266 --> 00:11.498
+Then we will solve the exam favourite, by finding the place where a sequence comes to rest.
+
+00:12.866 --> 00:15.014
+Here is one square, with area one.
+
+00:15.014 --> 00:16.152
+Colour half of it.
+
+00:16.433 --> 00:18.285
+Then colour half of what is left.
+
+00:18.285 --> 00:20.081
+Then half of what is left again.
+
+00:20.366 --> 00:21.723
+You can do this for ever.
+
+00:21.723 --> 00:24.816
+You always add something, but you never leave the square.
+
+00:24.816 --> 00:27.150
+The total gets as close to one as you like.
+
+00:27.533 --> 00:30.017
+Each term is the one before, times a half.
+
+00:30.017 --> 00:36.642
+So this is a geometric sequence with ratio one half, and the ratio is small enough for the terms to shrink away.
+
+00:36.933 --> 00:43.696
+When the ratio is between minus one and one, the endless sum is the first term, divided by one minus the ratio.
+
+00:43.966 --> 00:45.422
+Check it with the square.
+
+00:45.422 --> 00:47.636
+A half, over one minus a half, is one.
+
+00:47.933 --> 00:50.449
+Write the condition before you use the formula.
+
+00:50.449 --> 00:52.002
+That sentence carries a mark.
+
+00:52.002 --> 00:56.018
+If the ratio is one or more, the terms don't shrink, and there is no total.
+
+00:57.400 --> 00:59.504
+A ball is dropped from three metres.
+
+00:59.504 --> 01:02.718
+Each bounce reaches sixty percent of the height before.
+
+01:02.718 --> 01:04.589
+How far does it travel in total?
+
+01:09.466 --> 01:11.224
+The drop is three metres, once.
+
+01:11.224 --> 01:14.457
+But every bounce after that goes up and comes down again.
+
+01:14.457 --> 01:16.613
+So each of those heights counts twice.
+
+01:16.900 --> 01:19.009
+The bracket is a geometric series.
+
+01:19.009 --> 01:23.289
+Its first term is one point eight, and its ratio is nought point six.
+
+01:23.289 --> 01:26.329
+That is less than one, so the endless sum exists.
+
+01:26.600 --> 01:29.913
+One point eight over nought point four is four point five.
+
+01:29.913 --> 01:33.170
+Double it, add three, and the ball travels twelve metres.
+
+01:34.566 --> 01:35.559
+Now the favourite.
+
+01:35.559 --> 01:36.387
+Start at three.
+
+01:36.387 --> 01:40.028
+To get the next term, take two thirds of the number, and add four.
+
+01:40.300 --> 01:42.520
+Three, six, eight, nine and a third.
+
+01:42.520 --> 01:44.801
+It climbs, but the steps get smaller.
+
+01:44.801 --> 01:47.638
+It is not arithmetic, and it is not geometric.
+
+01:48.633 --> 01:49.748
+It seems to settle.
+
+01:49.748 --> 01:50.101
+Where?
+
+01:50.101 --> 01:52.390
+At a number that the rule leaves alone.
+
+01:52.390 --> 01:53.095
+Call it ell.
+
+01:53.095 --> 01:55.972
+Then ell must equal two thirds of ell, plus four.
+
+01:56.266 --> 01:58.565
+A third of ell is four, so ell is twelve.
+
+01:58.565 --> 02:00.135
+Twelve is the resting point.
+
+02:00.135 --> 02:02.154
+Put twelve in, and twelve comes out.
+
+02:02.433 --> 02:06.525
+Now forget the terms, and look at their distance from the resting point.
+
+02:06.525 --> 02:08.458
+Minus nine, minus six, minus four.
+
+02:08.458 --> 02:11.073
+Each distance is two thirds of the one before.
+
+02:11.366 --> 02:12.814
+That is the whole idea.
+
+02:12.814 --> 02:14.639
+The sequence itself is messy.
+
+02:14.639 --> 02:17.724
+Its distance from the resting point is geometric.
+
+02:19.100 --> 02:21.038
+Here is how it looks on the paper.
+
+02:21.038 --> 02:25.030
+The question gives you v n, and asks you to show that it is geometric.
+
+02:25.300 --> 02:29.094
+Start with v n plus one, and try to reach a number times v n.
+
+02:29.094 --> 02:30.462
+Pause here and try it.
+
+02:36.233 --> 02:38.346
+Always start with v n plus one.
+
+02:38.346 --> 02:41.481
+Replace u n plus one by its rule, and tidy up.
+
+02:41.766 --> 02:44.190
+Now take two thirds out of everything.
+
+02:44.190 --> 02:46.614
+Eight divided by two thirds is twelve.
+
+02:46.614 --> 02:48.209
+The bracket is v n again.
+
+02:48.500 --> 02:49.992
+Finish with a sentence.
+
+02:49.992 --> 02:54.857
+Two thirds does not depend on n, so v n is geometric with ratio two thirds.
+
+02:55.533 --> 02:57.516
+For part b, find the first term.
+
+02:57.516 --> 03:00.739
+v nought is three minus twelve, which is minus nine.
+
+03:00.739 --> 03:02.722
+Write v n, then add twelve back.
+
+03:03.000 --> 03:07.559
+For part c, two thirds is between minus one and one, so its powers tend to nought.
+
+03:07.559 --> 03:10.061
+That leaves twelve, the resting point we saw.
+
+03:10.333 --> 03:12.384
+Do not just check the first three terms.
+
+03:12.384 --> 03:16.434
+Three terms prove nothing about all the others, and that answer scores nothing.
+
+03:17.833 --> 03:19.217
+One last question type.
+
+03:19.217 --> 03:22.526
+From which n is u n bigger than eleven point nine nine?
+
+03:22.800 --> 03:23.875
+Move things around.
+
+03:23.875 --> 03:28.005
+Nine times two thirds to the n must be less than nought point nought one.
+
+03:28.300 --> 03:29.728
+Take ln of both sides.
+
+03:29.728 --> 03:31.937
+The power comes down to the front.
+
+03:31.937 --> 03:33.755
+But look at the graph of ln.
+
+03:33.755 --> 03:37.068
+Two thirds is less than one, so its ln is negative.
+
+03:37.366 --> 03:40.453
+Dividing by a negative number turns the sign round.
+
+03:40.453 --> 03:42.934
+So n is greater than sixteen point eight.
+
+03:43.233 --> 03:46.774
+n is a whole number, so the first one that works is seventeen.
+
+03:48.166 --> 03:49.432
+Remember five things.
+
+03:49.432 --> 03:53.772
+Say that the ratio is between minus one and one before you add for ever.
+
+03:53.772 --> 03:57.268
+Find the resting point by solving ell equals a ell plus b.
+
+03:57.268 --> 03:59.318
+Start the proof from v n plus one.
+
+03:59.318 --> 04:00.765
+Add ell back to get u n.
+
+04:00.765 --> 04:05.105
+And turn the sign round when you divide by the ln of a number below one.

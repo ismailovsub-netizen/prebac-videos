@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00.000 --> 00:02.462
+Geometry in space comes down to two tools.
+
+00:02.462 --> 00:04.339
+The dot product measures angles.
+
+00:04.339 --> 00:07.798
+The cross product makes a perpendicular, and measures area.
+
+00:07.798 --> 00:10.026
+Let's see them, not just compute them.
+
+00:11.400 --> 00:12.578
+A point is a place.
+
+00:12.578 --> 00:13.757
+A vector is a move.
+
+00:13.757 --> 00:16.797
+To get from A to B, take the end minus the start.
+
+00:17.066 --> 00:21.674
+From one, nought, two, to three, three, three, the move is two along, three across, and one up.
+
+00:21.966 --> 00:24.441
+Its length is Pythagoras, with three squares.
+
+00:24.733 --> 00:28.138
+Two vectors are parallel when one is a multiple of the other.
+
+00:28.138 --> 00:31.544
+If they also share a point, the three points are on one line.
+
+00:31.544 --> 00:32.605
+Write both reasons.
+
+00:32.900 --> 00:34.884
+Some questions use i, j and k.
+
+00:34.884 --> 00:38.190
+Two i plus three j plus k is just the same column.
+
+00:39.566 --> 00:41.280
+The dot product is one number.
+
+00:41.280 --> 00:44.251
+It tells you how far two vectors point the same way.
+
+00:44.251 --> 00:46.137
+Watch it while one of them turns.
+
+00:49.433 --> 00:51.715
+At ninety degrees it is exactly nought.
+
+00:51.715 --> 00:53.764
+That is the test for perpendicular.
+
+00:56.033 --> 00:57.845
+Past ninety, it goes negative.
+
+00:57.845 --> 01:01.046
+To compute it, multiply matching components, and add.
+
+01:01.333 --> 01:04.533
+Divide by the two lengths, and you have the cosine of the angle.
+
+01:05.933 --> 01:09.205
+The cross product takes two vectors, and gives a new vector.
+
+01:09.205 --> 01:13.186
+It stands at a right angle to both, like a nail through a sheet of paper.
+
+01:13.466 --> 01:16.747
+Its length is the area of the parallelogram between them.
+
+01:16.747 --> 01:18.416
+Half of that is the triangle.
+
+01:18.700 --> 01:21.178
+To calculate it, cover one row at a time.
+
+01:21.178 --> 01:23.777
+Then take down, minus up, on the other two.
+
+01:24.066 --> 01:25.301
+Look at the middle row.
+
+01:25.301 --> 01:26.428
+The order is swapped.
+
+01:26.428 --> 01:29.058
+It starts with the third row, not with the first.
+
+01:30.433 --> 01:33.334
+Find the exact area of the triangle A B C.
+
+01:33.633 --> 01:35.980
+Find two sides, then their cross product.
+
+01:43.766 --> 01:45.665
+Two sides from the same corner.
+
+01:45.665 --> 01:47.136
+A B is two, one, nought.
+
+01:47.136 --> 01:48.545
+A C is one, two, three.
+
+01:48.833 --> 01:49.339
+Top row.
+
+01:49.339 --> 01:51.868
+One times three, minus nought times two.
+
+01:51.868 --> 01:52.247
+Three.
+
+01:52.247 --> 01:52.943
+Middle row.
+
+01:52.943 --> 01:55.472
+Nought times one, minus two times three.
+
+01:55.472 --> 01:56.105
+Minus six.
+
+01:56.105 --> 01:56.800
+Bottom row.
+
+01:56.800 --> 01:59.013
+Two times two, minus one times one.
+
+01:59.666 --> 02:00.156
+Check it.
+
+02:00.156 --> 02:02.657
+The dot product with each side must be nought.
+
+02:02.657 --> 02:05.810
+It takes ten seconds, and it catches almost every mistake.
+
+02:06.100 --> 02:09.326
+The length is root fifty four, which is three root six.
+
+02:09.326 --> 02:09.854
+Halve it.
+
+02:11.233 --> 02:13.140
+Three edges make a slanted box.
+
+02:13.140 --> 02:15.170
+Its volume is the triple product.
+
+02:15.170 --> 02:18.124
+Cross two of the edges, then dot with the third.
+
+02:18.400 --> 02:21.941
+The tetrahedron in the corner is exactly one sixth of the box.
+
+02:22.233 --> 02:25.484
+For these four points, the triple product is twenty five.
+
+02:25.484 --> 02:27.652
+So the volume is twenty five over six.
+
+02:27.933 --> 02:30.268
+If the volume is nought, the box is flat.
+
+02:30.268 --> 02:33.458
+That is how you prove that four points lie in one plane.
+
+02:34.833 --> 02:35.009
+So.
+
+02:35.009 --> 02:35.948
+End minus start.
+
+02:35.948 --> 02:38.237
+Dot product nought means perpendicular.
+
+02:38.237 --> 02:42.580
+The cross product gives a perpendicular vector, and its length is an area.
+
+02:42.580 --> 02:44.576
+The triple product gives a volume.
+
+02:44.576 --> 02:47.804
+And always check a cross product with two dot products.

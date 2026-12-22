@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00.000 --> 00:02.291
+Some integrals need a preparation step.
+
+00:02.291 --> 00:10.048
+In this video we break a fraction into easy pieces, check a primitive the way the Pre-Bac asks, and measure an area that never ends.
+
+00:11.433 --> 00:13.855
+You can't integrate this fraction directly.
+
+00:13.855 --> 00:17.065
+But it is the sum of two simple ones, and those are easy.
+
+00:17.333 --> 00:20.533
+To find A and B, multiply everything by the bottom.
+
+00:20.800 --> 00:22.203
+Now choose x cleverly.
+
+00:22.203 --> 00:26.543
+At minus one, the B term is multiplied by nought, and it disappears.
+
+00:26.543 --> 00:28.074
+So six is minus three A.
+
+00:28.366 --> 00:30.509
+At two, the A term disappears.
+
+00:30.509 --> 00:31.652
+Nine is three B.
+
+00:31.933 --> 00:33.981
+Each piece integrates to an ln.
+
+00:34.666 --> 00:36.293
+Often there are limits as well.
+
+00:36.293 --> 00:39.338
+Between three and four, put the numbers in, with brackets.
+
+00:39.633 --> 00:42.951
+ln one is nought, and ln four is two ln two.
+
+00:42.951 --> 00:47.249
+So three plus four gives seven ln two, minus two ln five.
+
+00:47.533 --> 00:52.312
+If a factor is squared, you need one more piece, with the single factor and the squared factor.
+
+00:53.700 --> 00:58.094
+The Pre-Bac often gives you F, and asks you to prove that it is a primitive of f.
+
+00:58.366 --> 00:59.881
+What is the quickest proof?
+
+01:05.666 --> 01:07.003
+Don't integrate anything.
+
+01:07.003 --> 01:07.859
+Differentiate F.
+
+01:07.859 --> 01:09.570
+If you get f, you have finished.
+
+01:09.866 --> 01:12.913
+The word hence means, use what you have just proved.
+
+01:12.913 --> 01:14.496
+F of one minus F of nought.
+
+01:14.766 --> 01:20.590
+Starting the integral from the beginning wastes time, and when the question says hence, it can cost the marks.
+
+01:21.966 --> 01:23.647
+What if nobody gives you F?
+
+01:23.647 --> 01:27.259
+For a product like x e to the x, use integration by parts.
+
+01:27.259 --> 01:29.625
+It is the product rule, run backwards.
+
+01:29.900 --> 01:33.421
+Let u be the part that gets simpler when you differentiate.
+
+01:33.421 --> 01:34.913
+x becomes one, so u is x.
+
+01:35.200 --> 01:37.549
+Now put the four boxes into the formula.
+
+01:37.549 --> 01:39.018
+The new integral is easy.
+
+01:39.300 --> 01:43.419
+Take out e to the x, and you get x minus one, times e to the x.
+
+01:43.419 --> 01:45.316
+That is the F we just proved.
+
+01:46.700 --> 01:50.327
+Take one over x squared, from one all the way to infinity.
+
+01:50.327 --> 01:51.704
+The region never ends.
+
+01:51.704 --> 01:53.142
+Can its area be finite?
+
+01:57.433 --> 01:59.645
+You can't put infinity into a formula.
+
+01:59.645 --> 02:02.382
+So stop at t, work it out, and then let t grow.
+
+02:02.666 --> 02:04.388
+One over t tends to nought.
+
+02:04.388 --> 02:05.981
+So the area tends to one.
+
+02:05.981 --> 02:08.213
+We say that the integral converges.
+
+02:08.500 --> 02:10.439
+Now compare it with one over x.
+
+02:10.439 --> 02:13.005
+That gives ln t, and ln t grows for ever.
+
+02:13.005 --> 02:16.948
+The area is infinite, although the curve looks almost the same.
+
+02:18.333 --> 02:19.101
+Four methods.
+
+02:19.101 --> 02:21.876
+For partial fractions, choose x to kill a term.
+
+02:21.876 --> 02:24.179
+To prove a primitive, differentiate it.
+
+02:24.179 --> 02:26.895
+By parts, let u be the part that gets simpler.
+
+02:26.895 --> 02:29.789
+And for infinity, stop at t, then take the limit.

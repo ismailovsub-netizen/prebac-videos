@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00.000 --> 00:02.001
+Why does e get so much attention?
+
+00:02.001 --> 00:03.275
+Because of its slope.
+
+00:03.275 --> 00:10.069
+In this video we differentiate e and ln, watch a race to infinity, and use e to model things that grow and cool.
+
+00:11.466 --> 00:14.370
+Here is e to the x, with a tangent sliding along it.
+
+00:14.370 --> 00:15.598
+Watch the two numbers.
+
+00:15.598 --> 00:18.613
+The height of the curve, and the slope of the tangent.
+
+00:23.900 --> 00:25.490
+They are always the same.
+
+00:25.490 --> 00:27.590
+e to the x is its own derivative.
+
+00:29.366 --> 00:33.240
+If there is something else in the power, multiply by its derivative.
+
+00:33.240 --> 00:34.550
+That is the chain rule.
+
+00:34.833 --> 00:38.844
+For ln, the inside goes underneath, and its derivative goes on top.
+
+00:39.133 --> 00:44.419
+The derivative of e to the three x is not three x times e to the three x minus one.
+
+00:44.419 --> 00:46.266
+That rule is for powers of x.
+
+00:46.266 --> 00:47.922
+Here x is in the exponent.
+
+00:49.300 --> 00:53.025
+Find the tangent to y equals x ln x, at x equals e.
+
+00:53.025 --> 00:54.997
+A tangent needs two things.
+
+00:54.997 --> 00:56.532
+A point, and a slope.
+
+00:56.800 --> 01:00.298
+Differentiate with the product rule, then find the slope at e.
+
+01:06.066 --> 01:10.106
+The product rule gives ln x, plus x times one over x.
+
+01:10.106 --> 01:11.784
+That is ln x plus one.
+
+01:12.066 --> 01:12.991
+ln of e is one.
+
+01:12.991 --> 01:15.949
+So the slope is two, and the point has height e.
+
+01:16.233 --> 01:18.836
+Put them into the tangent formula, and tidy up.
+
+01:19.233 --> 01:20.708
+Leave e in the answer.
+
+01:20.708 --> 01:23.457
+In Part A, a decimal loses the last mark.
+
+01:24.833 --> 01:25.793
+Three runners.
+
+01:25.793 --> 01:27.850
+ln x, x cubed, and e to the x.
+
+01:27.850 --> 01:29.633
+Who wins when x gets huge?
+
+01:29.933 --> 01:31.652
+At first x cubed goes ahead.
+
+01:31.652 --> 01:33.188
+It looks like the winner.
+
+01:33.188 --> 01:33.986
+Now zoom out.
+
+01:39.266 --> 01:42.744
+Once x is large, e to the x leaves everything behind.
+
+01:42.744 --> 01:44.057
+The ln hardly moves.
+
+01:44.057 --> 01:47.010
+This order never changes, whatever the power.
+
+01:47.300 --> 01:49.425
+So look for the winner in a fraction.
+
+01:49.425 --> 01:51.665
+If it is on top, the limit is infinity.
+
+01:51.665 --> 01:54.020
+If it is underneath, the limit is nought.
+
+01:54.300 --> 01:55.116
+One warning.
+
+01:55.116 --> 01:57.294
+This is a race to plus infinity.
+
+01:57.294 --> 02:01.105
+As x goes to minus infinity, e to the x tends to nought.
+
+02:02.500 --> 02:03.805
+A cup of coffee cools.
+
+02:03.805 --> 02:09.860
+Its temperature after t minutes is twenty, plus sixty five e to the minus nought point nought eight t.
+
+02:10.133 --> 02:13.177
+At the start, t is nought, and e to the nought is one.
+
+02:13.177 --> 02:15.658
+So the coffee starts at eighty five degrees.
+
+02:15.933 --> 02:18.864
+After a very long time, the exponential dies away.
+
+02:18.864 --> 02:21.033
+The coffee settles at twenty degrees.
+
+02:21.033 --> 02:23.144
+That is the temperature of the room.
+
+02:23.433 --> 02:25.609
+When is it at thirty five degrees?
+
+02:25.609 --> 02:27.657
+Get the exponential alone first.
+
+02:27.657 --> 02:28.809
+Only then take ln.
+
+02:29.100 --> 02:31.604
+That gives about eighteen point three minutes.
+
+02:31.604 --> 02:32.748
+Finish with the unit.
+
+02:34.133 --> 02:38.531
+Anything that changes in proportion to its size follows this model.
+
+02:38.531 --> 02:40.041
+Capital A is the start.
+
+02:40.041 --> 02:41.747
+If k is positive it grows.
+
+02:41.747 --> 02:43.520
+If k is negative it decays.
+
+02:43.800 --> 02:47.182
+The time to double is always the same, wherever you start.
+
+02:47.182 --> 02:48.990
+One step across, twice as high.
+
+02:48.990 --> 02:51.032
+One more step, twice as high again.
+
+02:51.300 --> 02:54.314
+To find it, set e to the k t equal to two.
+
+02:54.314 --> 02:55.678
+t is ln two over k.
+
+02:55.678 --> 02:58.190
+For a half life, use the size of k.
+
+02:58.466 --> 03:00.198
+Percentages are the same idea.
+
+03:00.198 --> 03:04.930
+Falling by eighteen percent each year means multiplying by nought point eight two.
+
+03:06.300 --> 03:06.900
+Remember.
+
+03:06.900 --> 03:09.435
+e to the u keeps itself, times u dash.
+
+03:09.435 --> 03:11.103
+ln u gives u dash over u.
+
+03:11.103 --> 03:14.172
+e beats every power, and every power beats ln.
+
+03:14.172 --> 03:17.308
+And isolate the exponential before you take ln.

@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00.000 --> 00:02.617
+Integration is differentiation run backwards.
+
+00:02.617 --> 00:03.838
+It also adds up area.
+
+00:03.838 --> 00:09.770
+In this video you will see why those two are the same thing, and learn the patterns you need by heart.
+
+00:11.166 --> 00:13.755
+Differentiate x squared and you get two x.
+
+00:13.755 --> 00:14.495
+Now go back.
+
+00:14.495 --> 00:17.578
+A function whose derivative is two x is x squared.
+
+00:17.578 --> 00:18.996
+We call it a primitive.
+
+00:19.266 --> 00:21.241
+But x squared plus one works too.
+
+00:21.241 --> 00:22.976
+So does x squared minus five.
+
+00:22.976 --> 00:26.328
+Slide the curve up or down, and the slopes don't change.
+
+00:26.600 --> 00:28.311
+That is why you write plus c.
+
+00:28.311 --> 00:30.141
+It stands for the whole family.
+
+00:30.433 --> 00:33.464
+If the question gives you a point, use it to find c.
+
+00:33.464 --> 00:37.254
+The curve through one, four has one squared plus c equal to four.
+
+00:37.254 --> 00:38.070
+So c is three.
+
+00:39.466 --> 00:43.392
+For a power of x, add one to the power, then divide by the new power.
+
+00:43.666 --> 00:46.112
+Write roots and fractions as powers first.
+
+00:46.112 --> 00:48.324
+The square root of x is x to the half.
+
+00:48.324 --> 00:51.410
+So its primitive is two thirds x to the three halves.
+
+00:52.100 --> 00:54.142
+The power minus one is special.
+
+00:54.142 --> 00:56.580
+One over x gives ln of the size of x.
+
+00:56.866 --> 00:58.582
+e to the x stays the same.
+
+00:58.582 --> 00:59.572
+Cos gives sine.
+
+00:59.572 --> 01:00.958
+Sine gives minus cos.
+
+01:00.958 --> 01:03.202
+Check the sign by differentiating.
+
+01:04.600 --> 01:07.842
+Let the area under this curve grow, as the right edge moves.
+
+01:11.133 --> 01:13.103
+Move the edge a tiny step, d x.
+
+01:13.103 --> 01:14.437
+You add a thin strip.
+
+01:14.437 --> 01:17.170
+Its height is f of x, and its width is d x.
+
+01:17.466 --> 01:19.876
+So the area grows at the speed f of x.
+
+01:19.876 --> 01:22.920
+In other words, the derivative of the area is f.
+
+01:22.920 --> 01:24.442
+The area is a primitive.
+
+01:24.733 --> 01:26.123
+That gives the main rule.
+
+01:26.123 --> 01:27.068
+Find a primitive.
+
+01:27.068 --> 01:30.514
+Put in the top number, put in the bottom number, and subtract.
+
+01:31.900 --> 01:36.614
+For example, integrate three x squared minus four x plus one, from nought to two.
+
+01:36.900 --> 01:39.673
+Find a primitive, then substitute the two limits.
+
+01:45.466 --> 01:48.483
+A primitive is x cubed, minus two x squared, plus x.
+
+01:48.483 --> 01:50.107
+Put in two, and you get two.
+
+01:50.107 --> 01:52.080
+Put in nought, and you get nought.
+
+01:52.366 --> 01:55.172
+Always put brackets round F of b and F of a.
+
+01:55.172 --> 01:58.361
+Lost minus signs are the most common mistake here.
+
+01:59.733 --> 02:01.337
+What about e to the three x?
+
+02:01.337 --> 02:03.916
+Guess e to the three x, and differentiate it.
+
+02:03.916 --> 02:05.578
+You get three times too much.
+
+02:05.866 --> 02:07.207
+So divide by three.
+
+02:07.207 --> 02:12.288
+Whenever the inside is a x plus b, integrate as usual, then divide by a.
+
+02:12.566 --> 02:14.551
+The same idea gives these three.
+
+02:14.551 --> 02:15.233
+Learn them.
+
+02:15.566 --> 02:18.507
+This works only when the inside is a straight line.
+
+02:18.507 --> 02:19.833
+It fails for x squared.
+
+02:21.233 --> 02:22.650
+Look closely at this one.
+
+02:22.650 --> 02:25.372
+The top is exactly the derivative of the bottom.
+
+02:25.666 --> 02:26.701
+Call the bottom u.
+
+02:26.701 --> 02:29.805
+Then you have u dash over u, and that comes from ln u.
+
+02:30.500 --> 02:34.210
+In the same way, u dash times e to the u comes from e to the u.
+
+02:34.210 --> 02:37.156
+Here, two x would be perfect, but there is only x.
+
+02:37.433 --> 02:40.889
+So write the two that you need, and balance it with a half in front.
+
+02:42.266 --> 02:43.454
+Keep these in mind.
+
+02:43.454 --> 02:46.267
+Always write plus c when there are no limits.
+
+02:46.267 --> 02:48.454
+F of b minus F of a, with brackets.
+
+02:48.454 --> 02:50.892
+Divide by a for a straight line inside.
+
+02:50.892 --> 02:51.892
+Look for u dash.
+
+02:51.892 --> 02:54.768
+And check any primitive by differentiating it.
