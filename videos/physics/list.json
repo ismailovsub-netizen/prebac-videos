@@ -1,0 +1,67 @@
+[
+ {
+  "file": "01.mp4",
+  "title": "The toolkit: units, vectors, circles",
+  "section": "Toolkit"
+ },
+ {
+  "file": "02.mp4",
+  "title": "Gravitation 1: force, field and orbits",
+  "section": "Gravitation"
+ },
+ {
+  "file": "03.mp4",
+  "title": "Gravitation 2: energy, escape and potential",
+  "section": "Gravitation"
+ },
+ {
+  "file": "04.mp4",
+  "title": "E fields 1: charge, field and potential",
+  "section": "E fields"
+ },
+ {
+  "file": "05.mp4",
+  "title": "E fields 2: accelerating and deflecting charges",
+  "section": "E fields"
+ },
+ {
+  "file": "06.mp4",
+  "title": "B fields 1: magnetic force and circular paths",
+  "section": "B fields"
+ },
+ {
+  "file": "07.mp4",
+  "title": "B fields 2: machines and forces on wires",
+  "section": "B fields"
+ },
+ {
+  "file": "08.mp4",
+  "title": "Induction 1: flux, Faraday and Lenz",
+  "section": "Induction"
+ },
+ {
+  "file": "09.mp4",
+  "title": "Induction 2: graphs and applications",
+  "section": "Induction"
+ },
+ {
+  "file": "10.mp4",
+  "title": "Waves 1: basics and diffraction",
+  "section": "Waves"
+ },
+ {
+  "file": "11.mp4",
+  "title": "Waves 2: interference and beats",
+  "section": "Waves"
+ },
+ {
+  "file": "12.mp4",
+  "title": "Waves 3: standing waves",
+  "section": "Waves"
+ },
+ {
+  "file": "13.mp4",
+  "title": "Exam technique: turn knowing into marks",
+  "section": "Exam technique"
+ }
+]

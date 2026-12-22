@@ -1,0 +1,298 @@
+WEBVTT
+
+00:00.000 --> 00:00.736
+Video twelve:
+
+00:00.756 --> 00:01.608
+standing waves.
+
+00:01.628 --> 00:04.168
+This is how every guitar and flute makes its
+
+00:04.188 --> 00:06.727
+notes, and it appears in almost every paper.
+
+00:08.097 --> 00:09.757
+Send a wave along a string.
+
+00:09.777 --> 00:12.185
+It reflects at the end, and comes back.
+
+00:12.205 --> 00:15.484
+So two identical waves travel in opposite directions.
+
+00:15.954 --> 00:17.081
+Add them together.
+
+00:17.101 --> 00:18.612
+The sum does not travel.
+
+00:18.632 --> 00:20.908
+It just swells up and down in place.
+
+00:20.928 --> 00:22.438
+That is a standing wave.
+
+00:22.908 --> 00:24.359
+Some points never move.
+
+00:24.379 --> 00:25.381
+These are nodes.
+
+00:25.401 --> 00:28.513
+Halfway between them, the string swings the most.
+
+00:28.533 --> 00:29.792
+These are antinodes.
+
+00:30.262 --> 00:33.386
+The distance from node to node is half a wavelength.
+
+00:33.406 --> 00:34.353
+Not a whole one.
+
+00:34.373 --> 00:36.167
+Node to antinode is a quarter.
+
+00:36.637 --> 00:39.032
+A standing wave does not carry energy along.
+
+00:39.052 --> 00:43.095
+All points in one loop move together, and the next loop does the opposite.
+
+00:44.465 --> 00:48.240
+A string is fixed at both ends, so there must be a node at each end.
+
+00:48.260 --> 00:49.523
+Only certain waves fit.
+
+00:49.993 --> 00:51.513
+The simplest is one loop.
+
+00:51.533 --> 00:55.023
+The string is half a wavelength long, so lambda is two L.
+
+00:55.043 --> 00:57.671
+This is the fundamental, or first harmonic.
+
+00:58.141 --> 00:59.971
+Next, two loops, then three.
+
+00:59.991 --> 01:02.020
+Each loop is half a wavelength.
+
+01:02.490 --> 01:07.119
+So with n loops, lambda is two L over n, and the frequency is n v over two L.
+
+01:07.589 --> 01:08.843
+Careful with names.
+
+01:08.863 --> 01:11.659
+The first overtone is the second harmonic.
+
+01:13.029 --> 01:14.669
+The speed depends on two things:
+
+01:14.689 --> 01:16.797
+the tension, and how heavy the string is.
+
+01:17.267 --> 01:19.008
+T is the tension in newtons.
+
+01:19.028 --> 01:22.469
+Mu is the mass per unit length, in kilograms per metre.
+
+01:22.939 --> 01:25.264
+Tighter means faster, so a higher note.
+
+01:25.284 --> 01:27.548
+Heavier means slower, so a lower note.
+
+01:27.568 --> 01:30.734
+Shorter means a smaller wavelength, so a higher note.
+
+01:31.204 --> 01:31.663
+Example:
+
+01:31.683 --> 01:34.238
+a guitar string, zero point six five metres
+
+01:34.258 --> 01:36.513
+long, plays one hundred and ten hertz.
+
+01:36.533 --> 01:38.909
+Mu is five times ten to the minus three.
+
+01:38.929 --> 01:39.927
+Find the tension.
+
+01:40.397 --> 01:42.756
+Lambda is two L, one point three metres.
+
+01:42.776 --> 01:45.968
+So v is one hundred and forty three metres per second.
+
+01:46.438 --> 01:49.920
+Then T is mu v squared, which is one hundred and two newtons.
+
+01:50.390 --> 01:53.551
+That one hundred and forty three is the speed on the string.
+
+01:53.571 --> 01:55.460
+It is not the speed of sound in air.
+
+01:55.480 --> 01:59.013
+The frequency is the same in both, but the wavelength is different.
+
+02:00.383 --> 02:02.039
+In a pipe, the air vibrates.
+
+02:02.059 --> 02:05.692
+At an open end the air is free to move, so it is an antinode.
+
+02:05.712 --> 02:08.865
+At a closed end the air cannot move, so it is a node.
+
+02:09.335 --> 02:12.395
+A pipe open at both ends has an antinode at each end.
+
+02:12.415 --> 02:14.661
+It gives the same formulas as a string.
+
+02:15.131 --> 02:17.502
+A pipe closed at one end is different.
+
+02:17.522 --> 02:20.961
+The simplest pattern is only a quarter of a wavelength.
+
+02:20.981 --> 02:22.219
+So lambda is four L.
+
+02:22.689 --> 02:26.749
+The next pattern that fits is three quarters, then five quarters.
+
+02:26.769 --> 02:28.506
+So only odd harmonics exist.
+
+02:28.976 --> 02:32.729
+To identify a pipe from its frequencies, look at the ratio.
+
+02:32.749 --> 02:34.456
+One, two, three means open.
+
+02:34.476 --> 02:36.374
+One, three, five means closed.
+
+02:36.844 --> 02:39.533
+The closed pipe's fundamental is half the frequency
+
+02:39.553 --> 02:41.498
+of an open pipe with the same length.
+
+02:41.968 --> 02:46.193
+We draw these as sideways curves, but remember that sound is longitudinal.
+
+02:46.213 --> 02:48.258
+The air really moves along the pipe.
+
+02:49.628 --> 02:51.952
+Hold a tuning fork over a tube, and change
+
+02:51.972 --> 02:54.297
+the length of the air by moving the water.
+
+02:54.317 --> 02:57.033
+At certain lengths, the sound suddenly gets loud.
+
+02:57.053 --> 02:58.038
+That is resonance.
+
+02:58.508 --> 03:00.574
+Each time you pass from one resonance to
+
+03:00.594 --> 03:02.816
+the next, you add one more half wavelength.
+
+03:03.286 --> 03:06.352
+So if it is loud at fifty centimetres and next at sixty
+
+03:06.372 --> 03:10.391
+six, half a wavelength is sixteen centimetres, and lambda is thirty two.
+
+03:10.861 --> 03:14.333
+The same trick works for microwaves reflecting from a metal plate.
+
+03:14.353 --> 03:17.825
+Nodes one and a half centimetres apart mean a wavelength of three.
+
+03:17.845 --> 03:20.364
+At ten gigahertz, that gives the speed of light.
+
+03:20.834 --> 03:24.024
+And for an echo, remember that the sound goes there and back.
+
+03:25.394 --> 03:27.485
+Three words about musical sound.
+
+03:27.505 --> 03:29.002
+Pitch is the frequency.
+
+03:29.022 --> 03:31.377
+A higher frequency is a higher note.
+
+03:31.847 --> 03:33.889
+Loudness goes with the amplitude.
+
+03:34.359 --> 03:37.922
+Timbre is why a violin and a flute sound different on the same note.
+
+03:37.942 --> 03:41.558
+They have the same fundamental, but a different mixture of harmonics.
+
+03:42.928 --> 03:46.211
+A pipe closed at one end is twenty five centimetres long.
+
+03:46.231 --> 03:48.877
+The speed of sound is three hundred and forty.
+
+03:48.897 --> 03:50.731
+Find its two lowest frequencies.
+
+03:57.201 --> 04:00.120
+v over four L is three hundred and forty hertz.
+
+04:00.140 --> 04:03.308
+Only odd harmonics, so next comes three times that:
+
+04:03.328 --> 04:05.184
+one thousand and twenty hertz.
+
+04:05.654 --> 04:09.081
+You press a guitar string so that it has two thirds of its length.
+
+04:09.101 --> 04:10.648
+What happens to the frequency?
+
+04:17.118 --> 04:20.229
+The speed is the same, and the wavelength is two thirds.
+
+04:20.249 --> 04:22.521
+So the frequency goes up to three halves.
+
+04:22.991 --> 04:25.796
+Explain how a standing wave forms on a string.
+
+04:25.816 --> 04:26.964
+Pause and write it.
+
+04:33.434 --> 04:36.826
+A wave travels along the string and reflects at the fixed end.
+
+04:36.846 --> 04:38.863
+The two waves have the same frequency
+
+04:38.883 --> 04:41.559
+and amplitude, and travel in opposite directions.
+
+04:41.579 --> 04:44.367
+They superpose, and make fixed nodes and antinodes.

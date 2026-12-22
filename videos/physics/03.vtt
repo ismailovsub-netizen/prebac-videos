@@ -1,0 +1,340 @@
+WEBVTT
+
+00:00.000 --> 00:00.754
+Video three:
+
+00:00.774 --> 00:02.173
+gravitation, part two.
+
+00:02.193 --> 00:04.045
+This one is all about energy.
+
+00:04.065 --> 00:07.658
+One picture, the gravity well, explains the whole topic.
+
+00:09.028 --> 00:11.794
+Lift something up, and you store energy in it.
+
+00:11.814 --> 00:16.094
+Near the ground, g is constant, so the change in energy is m g delta h.
+
+00:16.564 --> 00:20.718
+Close to the ground you may choose any level as zero, the floor or the table.
+
+00:20.738 --> 00:21.802
+Only changes matter.
+
+00:22.272 --> 00:26.008
+But far from the Earth, g gets weaker, so that formula fails.
+
+00:26.028 --> 00:28.102
+We need one that works everywhere:
+
+00:28.122 --> 00:29.272
+minus G M m over r.
+
+00:29.742 --> 00:30.914
+Why the minus sign?
+
+00:30.934 --> 00:34.239
+We say an object infinitely far away has zero energy.
+
+00:34.259 --> 00:38.568
+Everywhere closer, it is down in a well, so its energy is below zero.
+
+00:39.938 --> 00:41.938
+To move from radius r one up to r
+
+00:41.958 --> 00:45.122
+two, take the final energy minus the initial energy.
+
+00:45.592 --> 00:49.423
+That gives G M m, times one over r one minus one over r two.
+
+00:49.893 --> 00:50.322
+Example.
+
+00:50.342 --> 00:53.071
+Lift an eight hundred kilogram satellite from the
+
+00:53.091 --> 00:55.595
+ground to a height of six hundred kilometres.
+
+00:55.615 --> 00:58.062
+The radii are six point three seven, and six
+
+00:58.082 --> 01:00.642
+point nine seven, times ten to the six metres.
+
+01:01.112 --> 01:04.352
+The answer is four point three times ten to the nine joules.
+
+01:04.822 --> 01:08.635
+Going up always costs energy, so your answer must be positive.
+
+01:08.655 --> 01:11.169
+If it is negative, you lost a minus sign.
+
+01:11.639 --> 01:12.864
+And that only lifts it.
+
+01:12.884 --> 01:16.976
+To put it into orbit, you must also give it the kinetic energy of the orbit.
+
+01:18.346 --> 01:22.056
+A satellite in orbit has both kinetic and potential energy.
+
+01:22.076 --> 01:25.407
+From the orbit equation, m v squared is G M m over r.
+
+01:25.427 --> 01:27.810
+So the kinetic energy is half of that.
+
+01:28.280 --> 01:31.213
+Add the potential energy, minus G M m over r.
+
+01:31.233 --> 01:33.773
+Half, minus one whole, is minus a half.
+
+01:34.243 --> 01:36.616
+So the total mechanical energy is negative.
+
+01:36.636 --> 01:38.620
+That means the satellite is trapped:
+
+01:38.640 --> 01:40.067
+it is bound to the planet.
+
+01:40.537 --> 01:41.743
+Now the strange part.
+
+01:41.763 --> 01:44.021
+Go to a higher orbit, and the satellite
+
+01:44.041 --> 01:46.591
+moves slower, so it has less kinetic energy.
+
+01:46.611 --> 01:49.395
+But the potential energy rises by twice as much.
+
+01:49.415 --> 01:52.432
+So the total goes up, and the engine must supply it.
+
+01:52.902 --> 01:54.749
+Air resistance does the reverse.
+
+01:54.769 --> 01:59.123
+It takes energy away, the satellite sinks lower, and it actually speeds up.
+
+02:00.493 --> 02:02.464
+Real orbits are often ellipses.
+
+02:02.484 --> 02:05.677
+The total energy stays constant all the way round.
+
+02:06.147 --> 02:09.411
+Moving away from the star, the planet climbs out of the well.
+
+02:09.431 --> 02:12.750
+Kinetic energy turns into potential energy, and it slows down.
+
+02:13.220 --> 02:16.879
+Falling back in, potential energy turns into kinetic energy.
+
+02:16.899 --> 02:19.209
+So it is fastest at its closest point.
+
+02:20.579 --> 02:23.754
+How fast must you throw a ball so that it never comes back?
+
+02:23.774 --> 02:27.328
+Fast enough for its kinetic energy to climb right out of the well.
+
+02:27.798 --> 02:32.601
+At infinity, the potential energy is zero, and it just arrives with zero speed.
+
+02:32.621 --> 02:34.311
+So the total energy is zero.
+
+02:34.781 --> 02:38.724
+Energy is conserved, so at the surface the total must also be zero.
+
+02:39.194 --> 02:40.584
+The mass m cancels.
+
+02:40.604 --> 02:44.071
+Rearrange, and v is the root of two G M over R.
+
+02:44.541 --> 02:47.867
+For the Earth, that is eleven point two kilometres per second.
+
+02:47.887 --> 02:50.295
+It is the same for a pebble and for a rocket.
+
+02:51.665 --> 02:54.107
+Potential energy depends on the object.
+
+02:54.127 --> 02:56.000
+Potential describes the place.
+
+02:56.020 --> 02:57.894
+It is the energy per kilogram.
+
+02:58.364 --> 02:59.743
+Definition, word for word:
+
+02:59.763 --> 03:03.939
+the work done per unit mass to bring a small mass from infinity to that point.
+
+03:04.409 --> 03:07.372
+V is minus G M over r, in joules per kilogram.
+
+03:07.392 --> 03:10.874
+It is a scalar, always negative, and zero at infinity.
+
+03:11.344 --> 03:12.417
+Plot V against r.
+
+03:12.437 --> 03:16.722
+It starts deep and negative at the surface, and rises towards zero.
+
+03:17.192 --> 03:20.412
+The gradient of this graph gives the field strength.
+
+03:20.432 --> 03:23.029
+Steep near the surface, so a strong field.
+
+03:23.049 --> 03:24.960
+Flat far away, so a weak field.
+
+03:25.430 --> 03:27.708
+To read a value of g from the graph, draw a
+
+03:27.728 --> 03:30.486
+tangent, and use a big triangle to get its gradient.
+
+03:31.856 --> 03:35.711
+Join up all the points with the same potential, and you get an equipotential.
+
+03:35.731 --> 03:38.076
+It is just like a contour line on a hiking map.
+
+03:38.546 --> 03:40.459
+Around a planet they are circles.
+
+03:40.479 --> 03:44.501
+Equal steps in potential get further and further apart as you go out.
+
+03:44.971 --> 03:47.332
+Moving along an equipotential takes no work,
+
+03:47.352 --> 03:49.388
+because the potential does not change.
+
+03:49.858 --> 03:51.877
+Field lines always cross them at ninety
+
+03:51.897 --> 03:54.124
+degrees, and point towards lower potential.
+
+03:54.594 --> 03:56.937
+Lines close together mean a steep slope:
+
+03:56.957 --> 03:57.823
+a strong field.
+
+03:57.843 --> 04:00.777
+In a 3D picture, it is the steep part of the well.
+
+04:02.147 --> 04:05.496
+Somewhere between the Earth and the Moon, the two pulls cancel.
+
+04:05.516 --> 04:07.795
+This neutral point is a favourite question.
+
+04:08.265 --> 04:10.394
+Call the distance from the Earth x.
+
+04:10.414 --> 04:13.035
+Then the distance to the Moon is d minus x.
+
+04:13.055 --> 04:15.123
+Set the two field strengths equal.
+
+04:15.593 --> 04:17.237
+Now a trick that saves time:
+
+04:17.257 --> 04:19.318
+take the square root of both sides.
+
+04:19.338 --> 04:21.399
+x over d minus x equals the root of
+
+04:21.419 --> 04:24.075
+the mass ratio, which is nine point zero one.
+
+04:24.545 --> 04:28.033
+So x is nine point zero one over ten point zero one, times d.
+
+04:28.053 --> 04:31.426
+That is three point four six times ten to the eight metres.
+
+04:31.446 --> 04:33.956
+About ninety percent of the way to the Moon.
+
+04:34.426 --> 04:37.169
+The field is zero there, but the potential is not.
+
+04:37.189 --> 04:40.541
+Potentials are scalars, so just add the two negative numbers.
+
+04:40.561 --> 04:44.686
+You get minus one point two eight times ten to the six joules per kilogram.
+
+04:45.156 --> 04:47.411
+Fields cancel, because they are arrows.
+
+04:47.431 --> 04:51.144
+Potentials never cancel here, because both are negative numbers.
+
+04:52.514 --> 04:55.584
+Why is gravitational potential energy negative?
+
+05:02.054 --> 05:05.414
+Because zero is chosen at infinity, and gravity attracts.
+
+05:05.434 --> 05:08.734
+You must add energy to bring the object back up to zero.
+
+05:09.204 --> 05:11.379
+A satellite moves to a higher orbit.
+
+05:11.399 --> 05:14.794
+What happens to its kinetic, potential and total energy?
+
+05:21.264 --> 05:22.366
+Kinetic goes down.
+
+05:22.386 --> 05:23.488
+Potential goes up.
+
+05:23.508 --> 05:26.666
+The total goes up, which means it is less negative.
+
+05:27.136 --> 05:30.618
+Derive the escape velocity from the surface of a planet.
+
+05:30.638 --> 05:31.806
+Pause and write it.
+
+05:38.276 --> 05:43.064
+Total energy at the surface equals total energy at infinity, which is zero.
+
+05:43.084 --> 05:44.410
+Then rearrange for v.
+
+05:44.430 --> 05:46.140
+That completes gravitation.
+
+05:46.160 --> 05:46.781
+Well done.

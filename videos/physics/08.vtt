@@ -1,0 +1,331 @@
+WEBVTT
+
+00:00.000 --> 00:00.689
+Video eight:
+
+00:00.709 --> 00:02.226
+electromagnetic induction.
+
+00:02.246 --> 00:05.182
+Last time, moving charges in a field felt a force.
+
+00:05.202 --> 00:06.601
+Now we run it backwards:
+
+00:06.621 --> 00:09.735
+move something in a field, and electricity comes out.
+
+00:11.105 --> 00:13.358
+A magnet and a coil, joined to a meter.
+
+00:13.378 --> 00:15.748
+Push the magnet in, and the needle moves.
+
+00:15.768 --> 00:18.080
+Pull it out, and it moves the other way.
+
+00:18.550 --> 00:20.841
+Now hold the magnet still inside the coil.
+
+00:20.861 --> 00:24.363
+The field through the coil is strong, but the needle reads zero.
+
+00:24.833 --> 00:27.119
+That is the whole topic in one sentence.
+
+00:27.139 --> 00:30.001
+You only get an emf while something is changing.
+
+00:30.471 --> 00:33.461
+You can move the magnet, move the coil, rotate the coil,
+
+00:33.481 --> 00:36.363
+change its area, or switch a nearby current on or off.
+
+00:36.833 --> 00:39.529
+Move faster, use a stronger magnet, or add more
+
+00:39.549 --> 00:41.435
+turns, and the emf gets bigger.
+
+00:42.805 --> 00:44.679
+To measure this we need flux.
+
+00:44.699 --> 00:47.094
+Think of rain falling through a hoop.
+
+00:47.114 --> 00:48.922
+Face on, a lot goes through.
+
+00:48.942 --> 00:50.946
+Tilt it, and less goes through.
+
+00:50.966 --> 00:52.056
+Edge on, nothing.
+
+00:52.526 --> 00:54.546
+Flux, phi, equals B A cos theta.
+
+00:54.566 --> 00:59.137
+Its unit is the weber, which is a tesla metre squared, or a volt second.
+
+00:59.607 --> 01:02.282
+Theta is the angle between the field and the normal,
+
+01:02.302 --> 01:04.666
+which is the line at right angles to the coil.
+
+01:04.686 --> 01:06.376
+Not the angle to the coil itself.
+
+01:06.396 --> 01:09.745
+If they give you the angle to the plane, subtract it from ninety.
+
+01:10.215 --> 01:13.644
+For a coil of N turns, every turn catches the flux.
+
+01:13.664 --> 01:15.741
+So flux linkage is N times phi.
+
+01:16.211 --> 01:16.674
+Example.
+
+01:16.694 --> 01:19.751
+Zero point three tesla, an area of two times ten to
+
+01:19.771 --> 01:23.250
+the minus three square metres, and theta of sixty degrees.
+
+01:23.270 --> 01:26.448
+The flux is three times ten to the minus four webers.
+
+01:27.818 --> 01:28.712
+Faraday's law.
+
+01:28.732 --> 01:32.952
+The induced emf is equal to the rate of change of flux linkage.
+
+01:33.422 --> 01:34.158
+In symbols:
+
+01:34.178 --> 01:36.356
+minus N, delta phi over delta t.
+
+01:36.376 --> 01:40.135
+In the exam papers you may see it written as U induced.
+
+01:40.605 --> 01:41.072
+Example.
+
+01:41.092 --> 01:44.483
+A coil of three hundred turns, eight centimetres by six,
+
+01:44.503 --> 01:47.041
+sits face on in zero point two five tesla.
+
+01:47.061 --> 01:49.599
+We pull it out in zero point four seconds.
+
+01:50.069 --> 01:54.193
+The area is four point eight times ten to the minus three square metres.
+
+01:54.213 --> 01:57.646
+So the flux linkage falls from zero point three six to zero.
+
+01:58.116 --> 02:00.390
+Divide by zero point four seconds.
+
+02:00.410 --> 02:03.291
+The average emf is zero point nine volts.
+
+02:03.761 --> 02:06.266
+Induced emf and current are different.
+
+02:06.286 --> 02:08.790
+The changing flux always makes an emf.
+
+02:08.810 --> 02:11.693
+A current only flows if the circuit is closed:
+
+02:11.713 --> 02:13.145
+then I is emf over R.
+
+02:14.515 --> 02:16.226
+That minus sign is Lenz's law.
+
+02:16.246 --> 02:18.649
+The induced current flows in the direction
+
+02:18.669 --> 02:21.014
+that opposes the change that produced it.
+
+02:21.484 --> 02:23.316
+Push a north pole towards a coil.
+
+02:23.336 --> 02:26.796
+The coil makes its own north pole facing you, and pushes back.
+
+02:27.266 --> 02:28.655
+Pull the north pole away.
+
+02:28.675 --> 02:31.700
+Now the coil makes a south pole, and tries to hold on.
+
+02:32.170 --> 02:33.420
+Why must this be true?
+
+02:33.440 --> 02:34.460
+Because of energy.
+
+02:34.480 --> 02:36.712
+You have to do work against that force,
+
+02:36.732 --> 02:39.252
+and that work becomes the electrical energy.
+
+02:39.722 --> 02:43.341
+If the coil helped you instead, you would get energy from nothing.
+
+02:43.361 --> 02:44.388
+That is impossible.
+
+02:45.758 --> 02:49.250
+Explain questions on induction always want the same four steps.
+
+02:49.270 --> 02:51.647
+Take a magnet falling towards a metal ring.
+
+02:51.667 --> 02:52.148
+Step one:
+
+02:52.168 --> 02:55.827
+the flux through the ring changes, because the magnet gets closer.
+
+02:56.297 --> 02:56.808
+Step two:
+
+02:56.828 --> 02:59.051
+by Faraday's law, an emf is induced,
+
+02:59.071 --> 03:01.647
+equal to the rate of change of flux linkage.
+
+03:02.117 --> 03:02.694
+Step three:
+
+03:02.714 --> 03:05.354
+the ring is a closed circuit, so a current flows.
+
+03:05.824 --> 03:06.390
+Step four:
+
+03:06.410 --> 03:10.433
+by Lenz's law, the magnetic field of that current opposes the change.
+
+03:10.453 --> 03:13.012
+So it repels the magnet, and slows its fall.
+
+03:13.482 --> 03:15.399
+What if the ring has a cut in it?
+
+03:15.419 --> 03:17.746
+There is still an emf, but no current.
+
+03:17.766 --> 03:20.681
+So no opposing force, and the magnet falls freely.
+
+03:22.051 --> 03:25.497
+Slide a metal rod along two rails, through a magnetic field.
+
+03:25.517 --> 03:28.096
+The circuit gets bigger, so its flux changes.
+
+03:28.566 --> 03:32.575
+In a time delta t the rod sweeps out an area L v delta t.
+
+03:33.045 --> 03:35.831
+So the flux it cuts is B L v delta t.
+
+03:35.851 --> 03:39.016
+Divide by delta t, and the emf is B L v.
+
+03:39.486 --> 03:42.037
+For the direction, use the right hand.
+
+03:42.057 --> 03:42.985
+Thumb, motion.
+
+03:43.005 --> 03:44.338
+First finger, field.
+
+03:44.358 --> 03:46.436
+Second finger, induced current.
+
+03:46.456 --> 03:49.684
+Left hand for motors, right hand for generators.
+
+03:50.154 --> 03:50.649
+Example.
+
+03:50.669 --> 03:55.280
+Zero point four tesla, a twenty centimetre rod, three metres per second.
+
+03:55.300 --> 03:57.788
+The emf is zero point two four volts.
+
+03:57.808 --> 04:01.261
+With two ohms, the current is zero point one two amps.
+
+04:01.731 --> 04:03.926
+Now that the rod carries a current, the
+
+04:03.946 --> 04:06.424
+field pushes back on it, against its motion.
+
+04:06.444 --> 04:07.503
+That is Lenz again.
+
+04:07.523 --> 04:11.136
+To keep constant speed you must pull with the same force, B I L.
+
+04:12.506 --> 04:14.595
+A magnet sits still inside a coil.
+
+04:14.615 --> 04:16.704
+What does the meter read, and why?
+
+04:23.174 --> 04:23.448
+Zero.
+
+04:23.468 --> 04:26.504
+There is plenty of flux, but it is not changing, and
+
+04:26.524 --> 04:28.855
+the emf depends on the rate of change.
+
+04:29.325 --> 04:31.648
+State Lenz's law in one sentence.
+
+04:38.118 --> 04:40.316
+The induced current flows in the direction
+
+04:40.336 --> 04:42.482
+that opposes the change that produced it.
+
+04:42.952 --> 04:46.171
+Prove that the emf of a moving rod is B L v.
+
+04:46.191 --> 04:47.508
+Pause and write it.
+
+04:53.978 --> 04:56.552
+The area swept is L v delta t.
+
+04:56.572 --> 04:59.145
+The flux cut is B L v delta t.
+
+04:59.165 --> 04:59.837
+Faraday:
+
+04:59.857 --> 05:01.393
+divide by delta t.

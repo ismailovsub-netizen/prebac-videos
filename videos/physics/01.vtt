@@ -1,0 +1,319 @@
+WEBVTT
+
+00:00.000 --> 00:00.467
+Welcome.
+
+00:00.487 --> 00:01.562
+This is video one:
+
+00:01.582 --> 00:02.293
+the toolkit.
+
+00:02.313 --> 00:05.946
+Almost every question in the Prebac uses the same few tools.
+
+00:05.966 --> 00:08.259
+Get these solid, and each new topic is
+
+00:08.279 --> 00:10.998
+just the same tools pointed at something new.
+
+00:12.368 --> 00:15.083
+Every formula in physics expects base units:
+
+00:15.103 --> 00:17.943
+metres, kilograms, seconds, amps and coulombs.
+
+00:17.963 --> 00:20.553
+So before you calculate anything, convert.
+
+00:21.023 --> 00:23.076
+Each prefix is a power of ten.
+
+00:23.096 --> 00:24.804
+Kilo is ten to the three.
+
+00:24.824 --> 00:27.015
+Milli is ten to the minus three.
+
+00:27.035 --> 00:29.088
+Micro is ten to the minus six.
+
+00:29.558 --> 00:31.134
+Areas are the classic trap.
+
+00:31.154 --> 00:33.736
+A centimetre is ten to the minus two metres.
+
+00:33.756 --> 00:36.929
+A square centimetre has two sides, so you square that:
+
+00:36.949 --> 00:39.057
+ten to the minus four square metres.
+
+00:39.527 --> 00:41.681
+So a coil of seven centimetres by five
+
+00:41.701 --> 00:44.255
+centimetres is not thirty five square metres.
+
+00:44.275 --> 00:47.745
+It is zero point zero seven times zero point zero five, which
+
+00:47.765 --> 00:51.349
+is three point five times ten to the minus three square metres.
+
+00:51.819 --> 00:53.242
+The other trap is time.
+
+00:53.262 --> 00:56.503
+One day is eighty six thousand four hundred seconds.
+
+00:56.523 --> 00:58.824
+Kepler's law only works with seconds.
+
+01:00.194 --> 01:01.886
+A scalar is just how much.
+
+01:01.906 --> 01:04.981
+Energy, charge, time and potential are scalars.
+
+01:05.001 --> 01:07.352
+A vector is how much, and which way.
+
+01:07.372 --> 01:10.446
+Force, velocity and field strength are vectors.
+
+01:10.916 --> 01:14.142
+Watch two five newton forces acting on the same block.
+
+01:14.162 --> 01:16.846
+Pointing the same way, they give ten newtons.
+
+01:17.316 --> 01:18.910
+Now turn one of them round.
+
+01:18.930 --> 01:21.242
+Pointing opposite ways, they give zero.
+
+01:21.262 --> 01:25.248
+Same sizes, completely different answer, because direction matters.
+
+01:25.718 --> 01:27.633
+At right angles, use Pythagoras.
+
+01:27.653 --> 01:31.684
+The resultant is the square root of five squared plus five squared:
+
+01:31.704 --> 01:33.136
+seven point one newtons.
+
+01:33.606 --> 01:34.708
+This matters later.
+
+01:34.728 --> 01:38.252
+To combine potentials you just add numbers with their signs.
+
+01:38.272 --> 01:40.497
+To combine fields you must add arrows.
+
+01:41.867 --> 01:46.361
+Newton's second law says the resultant force equals mass times acceleration.
+
+01:46.831 --> 01:49.334
+If the forces cancel, there is no acceleration.
+
+01:49.354 --> 01:53.467
+The object stays still, or keeps moving at constant speed in a straight line.
+
+01:53.937 --> 01:56.390
+If they do not cancel, the object accelerates
+
+01:56.410 --> 01:58.589
+in the direction of the resultant force.
+
+01:59.059 --> 02:01.331
+That balance idea is worth many marks.
+
+02:01.351 --> 02:05.010
+It solves the oil drop experiment, and the velocity selector.
+
+02:05.480 --> 02:06.565
+Weight is a force:
+
+02:06.585 --> 02:07.363
+mass times g.
+
+02:07.383 --> 02:10.310
+Mass is in kilograms and is the same everywhere.
+
+02:10.330 --> 02:13.380
+Weight is in newtons and depends on where you are.
+
+02:14.750 --> 02:18.721
+Energy is never made or lost, only changed from one kind to another.
+
+02:18.741 --> 02:22.125
+About a third of all Prebac calculations are one sentence:
+
+02:22.145 --> 02:24.121
+energy before equals energy after.
+
+02:24.591 --> 02:26.953
+Kinetic energy is a half m v squared.
+
+02:26.973 --> 02:30.238
+Double the speed and you get four times the energy.
+
+02:30.708 --> 02:34.184
+Work done is force times the distance moved along the force.
+
+02:34.204 --> 02:35.874
+It is the energy transferred.
+
+02:36.344 --> 02:37.971
+Watch the ball on the ramp.
+
+02:37.991 --> 02:40.168
+High up, it is all potential energy.
+
+02:40.188 --> 02:42.181
+At the bottom, it is all kinetic.
+
+02:42.201 --> 02:43.646
+The total never changes.
+
+02:43.666 --> 02:45.843
+We will use exactly this picture for
+
+02:45.863 --> 02:48.588
+escape velocity, and for charges speeding up.
+
+02:49.058 --> 02:50.232
+One more useful fact.
+
+02:50.252 --> 02:52.961
+If the force is at ninety degrees to the motion,
+
+02:52.981 --> 02:55.463
+it does no work, so the speed cannot change.
+
+02:56.833 --> 02:58.198
+Swing a ball on a string.
+
+02:58.218 --> 03:01.024
+Even at steady speed, its direction keeps changing.
+
+03:01.044 --> 03:03.407
+So its velocity is changing, which means it
+
+03:03.427 --> 03:05.623
+is accelerating, and that needs a force.
+
+03:06.093 --> 03:07.976
+That force points to the centre.
+
+03:07.996 --> 03:09.938
+We call it the centripetal force.
+
+03:10.408 --> 03:13.073
+Centripetal is a job, not a new kind of force.
+
+03:13.093 --> 03:14.765
+The string does the job here.
+
+03:14.785 --> 03:16.633
+Gravity does it for a satellite.
+
+03:16.653 --> 03:20.310
+The magnetic force does it for an electron in a magnetic field.
+
+03:20.780 --> 03:23.915
+If the force disappears, the ball does not fly outwards.
+
+03:23.935 --> 03:26.844
+It carries on in a straight line, along the tangent.
+
+03:27.314 --> 03:30.556
+One lap is two pi r, and it takes one period T.
+
+03:30.576 --> 03:32.776
+So the speed is two pi r over T.
+
+03:34.146 --> 03:35.368
+Imagine a spray can.
+
+03:35.388 --> 03:38.533
+Close to the wall, it paints a small, thick square.
+
+03:39.003 --> 03:41.318
+Twice as far away, the same paint covers a
+
+03:41.338 --> 03:43.486
+square twice as wide and twice as tall.
+
+03:43.506 --> 03:47.044
+That is four times the area, so the paint is four times thinner.
+
+03:47.514 --> 03:51.162
+Three times as far, nine times the area, nine times thinner.
+
+03:51.632 --> 03:54.687
+Gravity and electric force both spread out like this.
+
+03:54.707 --> 03:57.414
+So they are proportional to one over r squared.
+
+03:57.884 --> 03:59.254
+Potential is different.
+
+03:59.274 --> 04:01.791
+It goes as one over r, without the square.
+
+04:01.811 --> 04:04.147
+Twice the distance, half the potential.
+
+04:05.517 --> 04:06.111
+Your turn.
+
+04:06.131 --> 04:09.305
+The force between two objects is thirty six newtons.
+
+04:09.325 --> 04:12.438
+What is it when the distance is three times bigger?
+
+04:18.908 --> 04:19.844
+Inverse square.
+
+04:19.864 --> 04:24.307
+Three squared is nine, and thirty six divided by nine is four newtons.
+
+04:24.777 --> 04:27.466
+A ball moves in a circle at constant speed.
+
+04:27.486 --> 04:29.545
+Is there a resultant force on it?
+
+04:36.015 --> 04:36.238
+Yes.
+
+04:36.258 --> 04:40.356
+Its direction is changing, so it is accelerating towards the centre.
+
+04:40.376 --> 04:43.263
+That needs a resultant force towards the centre.
+
+04:43.733 --> 04:44.273
+Last one.
+
+04:44.293 --> 04:47.757
+Convert two hundred square centimetres to square metres.
+
+04:54.227 --> 04:56.457
+Two hundred times ten to the minus four.
+
+04:56.477 --> 04:59.439
+That is two times ten to the minus two square metres.
+
+04:59.459 --> 05:02.364
+If all of that felt easy, you are ready for gravity.

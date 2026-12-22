@@ -1,0 +1,307 @@
+WEBVTT
+
+00:00.000 --> 00:00.614
+Video four:
+
+00:00.634 --> 00:02.114
+electric fields, part one.
+
+00:02.134 --> 00:05.403
+If you understood gravity, you already know half of this.
+
+00:05.423 --> 00:08.577
+The new thing is that charges can push as well as pull.
+
+00:09.947 --> 00:13.237
+There are two kinds of charge, positive and negative.
+
+00:13.257 --> 00:14.423
+Like charges repel.
+
+00:14.893 --> 00:16.553
+Opposite charges attract.
+
+00:17.023 --> 00:20.229
+The size of the force has the same shape as Newton's law.
+
+00:20.249 --> 00:23.511
+It is k, times the two charges, over the distance squared.
+
+00:23.981 --> 00:26.959
+k is eight point nine nine times ten to the nine.
+
+00:26.979 --> 00:29.284
+That is enormous, compared with big G.
+
+00:29.304 --> 00:32.098
+Electric forces are far stronger than gravity.
+
+00:32.568 --> 00:33.051
+Example.
+
+00:33.071 --> 00:37.138
+Two microcoulombs and three microcoulombs, ten centimetres apart.
+
+00:37.158 --> 00:39.528
+Remember to square the zero point one.
+
+00:39.548 --> 00:42.546
+The force is five point four newtons, repulsive.
+
+00:43.016 --> 00:44.637
+The law is for point charges.
+
+00:44.657 --> 00:47.070
+Real metal spheres close together measure a
+
+00:47.090 --> 00:49.843
+smaller force, because their charges shift apart.
+
+00:51.213 --> 00:54.470
+A charge fills the space around it with an electric field.
+
+00:54.490 --> 00:58.819
+Field strength is the force per unit positive charge, on a small test charge.
+
+00:59.289 --> 01:02.485
+The direction is the way a positive charge is pushed.
+
+01:02.505 --> 01:04.367
+So arrows point away from plus.
+
+01:04.837 --> 01:06.140
+And towards minus.
+
+01:06.610 --> 01:09.561
+For a point charge, E is k Q over r squared.
+
+01:09.581 --> 01:10.979
+Inverse square again.
+
+01:11.449 --> 01:13.784
+Between parallel plates it is different.
+
+01:13.804 --> 01:15.020
+The field is uniform:
+
+01:15.040 --> 01:17.552
+the same strength and direction everywhere.
+
+01:17.572 --> 01:19.966
+E is the voltage U, divided by the gap d.
+
+01:20.436 --> 01:23.952
+An electron is negative, so its force is opposite to the field.
+
+01:23.972 --> 01:26.197
+It is pulled towards the positive plate.
+
+01:27.567 --> 01:31.564
+Here are the field lines of a plus and a minus charge, side by side.
+
+01:31.584 --> 01:33.691
+They start on plus and end on minus.
+
+01:34.161 --> 01:35.726
+Now two equal positive charges.
+
+01:35.746 --> 01:38.078
+The lines push each other away, and there is a
+
+01:38.098 --> 01:40.327
+point in the middle where the field is zero.
+
+01:40.797 --> 01:42.635
+When you sketch, use these rules.
+
+01:42.655 --> 01:46.013
+Arrows on every line, lines never touch, they leave at right
+
+01:46.033 --> 01:49.503
+angles to the surface, and closer lines mean a stronger field.
+
+01:50.873 --> 01:52.157
+Think of a landscape.
+
+01:52.177 --> 01:55.385
+For a positive test charge, a plus charge is a hill:
+
+01:55.405 --> 01:56.255
+it rolls away.
+
+01:56.275 --> 01:57.931
+A minus charge is a valley:
+
+01:57.951 --> 01:58.676
+it rolls in.
+
+01:59.146 --> 02:01.318
+Potential is the height of that landscape.
+
+02:01.338 --> 02:01.893
+Definition:
+
+02:01.913 --> 02:04.398
+the work done per unit positive charge, to bring
+
+02:04.418 --> 02:06.642
+a small charge from infinity to that point.
+
+02:07.112 --> 02:10.415
+For a point charge, V is k Q over r, in volts.
+
+02:10.435 --> 02:11.282
+Not squared.
+
+02:11.302 --> 02:13.088
+And put the sign of Q in.
+
+02:13.558 --> 02:15.376
+Potential energy is q times V.
+
+02:15.396 --> 02:20.217
+The work done in moving between two points is q times the potential difference.
+
+02:20.237 --> 02:22.117
+It does not depend on the path.
+
+02:22.587 --> 02:24.970
+The field is the slope of the potential.
+
+02:24.990 --> 02:28.334
+Field lines always point downhill, from high V to low V.
+
+02:29.704 --> 02:32.247
+Equipotentials join points at the same voltage.
+
+02:32.267 --> 02:36.500
+Around a point charge they are circles, spreading further apart as you go out.
+
+02:36.970 --> 02:39.397
+Between parallel plates they are straight lines,
+
+02:39.417 --> 02:41.487
+parallel to the plates and evenly spaced.
+
+02:41.957 --> 02:44.977
+With one hundred volts across the plates, a quarter of the way
+
+02:44.997 --> 02:47.821
+up you read twenty five volts, and halfway you read fifty.
+
+02:48.291 --> 02:50.795
+In the lab you plot these on conducting paper.
+
+02:50.815 --> 02:54.855
+Move a voltmeter probe around, and mark every place with the same reading.
+
+02:55.325 --> 02:58.197
+Moving a charge along an equipotential needs no work.
+
+02:58.217 --> 03:01.199
+And they always meet the field lines at ninety degrees.
+
+03:02.569 --> 03:04.034
+Now combine two charges.
+
+03:04.054 --> 03:08.796
+Plus four nanocoulombs and minus four nanocoulombs, twenty centimetres apart.
+
+03:08.816 --> 03:10.467
+What happens in the middle?
+
+03:10.937 --> 03:11.870
+The field first.
+
+03:11.890 --> 03:14.851
+The plus charge pushes a test charge to the right.
+
+03:15.321 --> 03:17.857
+The minus charge pulls it to the right as well.
+
+03:17.877 --> 03:20.250
+Both arrows point the same way, so they add.
+
+03:20.720 --> 03:22.899
+The total is seven point two times ten to
+
+03:22.919 --> 03:25.688
+the three volts per metre, towards the minus charge.
+
+03:26.158 --> 03:27.252
+Now the potential.
+
+03:27.272 --> 03:28.798
+Just numbers, with signs.
+
+03:28.818 --> 03:32.755
+Plus three hundred and sixty, and minus three hundred and sixty.
+
+03:32.775 --> 03:33.869
+The total is zero.
+
+03:34.339 --> 03:37.416
+So here the potential is zero, but the field is not.
+
+03:37.436 --> 03:39.263
+In gravity we saw the opposite:
+
+03:39.283 --> 03:41.348
+zero field, but potential not zero.
+
+03:41.368 --> 03:43.255
+Never assume one from the other.
+
+03:44.625 --> 03:46.749
+Put the two topics side by side.
+
+03:46.769 --> 03:49.094
+The force laws have the same shape.
+
+03:49.114 --> 03:51.841
+Charges replace masses, and k replaces G.
+
+03:52.311 --> 03:53.164
+Field strength:
+
+03:53.184 --> 03:55.843
+force per unit mass, or force per unit charge.
+
+03:56.313 --> 03:56.861
+Potential:
+
+03:56.881 --> 04:00.727
+always negative for gravity, but it can be plus or minus for charge.
+
+04:01.197 --> 04:02.353
+The big differences:
+
+04:02.373 --> 04:04.647
+gravity only attracts and is very weak.
+
+04:04.667 --> 04:08.117
+Electric force can attract or repel, and it is very strong.
+
+04:09.487 --> 04:11.507
+Define electric field strength.
+
+04:17.977 --> 04:22.219
+The force per unit positive charge, on a small test charge placed at that point.
+
+04:22.689 --> 04:26.833
+Two plates are two centimetres apart, with five hundred volts across them.
+
+04:26.853 --> 04:27.677
+Find the field.
+
+04:34.147 --> 04:36.743
+Five hundred divided by zero point zero two.
+
+04:36.763 --> 04:40.369
+That is two point five times ten to the four volts per metre.
+
+04:40.839 --> 04:43.856
+What angle do field lines make with equipotentials?
+
+04:50.326 --> 04:51.897
+Always ninety degrees.

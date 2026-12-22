@@ -1,0 +1,277 @@
+WEBVTT
+
+00:00.000 --> 00:00.684
+Video five:
+
+00:00.704 --> 00:02.350
+electric fields, part two.
+
+00:02.370 --> 00:04.015
+Here we make charges move.
+
+00:04.035 --> 00:07.346
+Speed them up, hold them still, and bend their path.
+
+00:08.716 --> 00:11.718
+A charge between two plates is like a ball on a slope.
+
+00:11.738 --> 00:13.901
+The voltage is the height of the slope.
+
+00:13.921 --> 00:17.819
+As it falls through the voltage, its potential energy becomes kinetic.
+
+00:18.289 --> 00:19.886
+Start the proof with words.
+
+00:19.906 --> 00:23.540
+The work done by the field equals the gain in kinetic energy.
+
+00:24.010 --> 00:26.375
+q U equals a half m v squared.
+
+00:26.845 --> 00:28.261
+Rearrange for v.
+
+00:28.731 --> 00:32.035
+For an electron through two thousand volts, this gives two point
+
+00:32.055 --> 00:34.631
+six five times ten to the seven metres per second.
+
+00:35.101 --> 00:35.879
+Sense check:
+
+00:35.899 --> 00:38.338
+that is less than the speed of light.
+
+00:38.358 --> 00:38.671
+Good.
+
+00:40.041 --> 00:42.370
+Joules are far too big for one electron.
+
+00:42.390 --> 00:43.956
+So we use the electronvolt:
+
+00:43.976 --> 00:47.186
+the energy one electron gains when it crosses one volt.
+
+00:47.656 --> 00:51.957
+One electronvolt is one point six times ten to the minus nineteen joules.
+
+00:52.427 --> 00:56.714
+So an electron through two thousand volts gains two thousand electronvolts.
+
+00:56.734 --> 00:57.977
+No calculation needed.
+
+00:57.997 --> 01:01.652
+In joules, it is three point two times ten to the minus sixteen.
+
+01:02.122 --> 01:06.274
+A particle with charge two e, through the same voltage, gains twice as much:
+
+01:06.294 --> 01:07.811
+four thousand electronvolts.
+
+01:08.281 --> 01:11.855
+Before you use a half m v squared, always change back to joules.
+
+01:13.225 --> 01:17.070
+To reach very high energies, you do not need one giant voltage.
+
+01:17.090 --> 01:19.095
+You reuse a small one many times.
+
+01:19.565 --> 01:22.105
+Particles pass through a line of metal tubes.
+
+01:22.125 --> 01:24.950
+In each gap, the electric field gives them a kick.
+
+01:24.970 --> 01:27.909
+Inside a tube there is no field, so they just coast.
+
+01:28.379 --> 01:32.116
+While a particle is hidden in a tube, the alternating voltage flips.
+
+01:32.136 --> 01:34.326
+So the next gap also pushes it forwards.
+
+01:34.796 --> 01:37.338
+The particles get faster, so the tubes must get
+
+01:37.358 --> 01:39.900
+longer, to keep each trip taking the same time.
+
+01:41.270 --> 01:44.789
+Millikan sprayed tiny charged oil drops between two plates, and
+
+01:44.809 --> 01:48.047
+turned up the voltage until one drop hung perfectly still.
+
+01:48.517 --> 01:49.774
+Still means balanced.
+
+01:49.794 --> 01:52.512
+The electric force up equals the weight down.
+
+01:52.982 --> 01:54.532
+q E equals m g.
+
+01:54.552 --> 01:56.417
+And E is U over d.
+
+01:56.887 --> 01:59.281
+So q equals m g d over U.
+
+01:59.751 --> 02:00.180
+Example.
+
+02:00.200 --> 02:03.430
+A drop of three point three times ten to the minus fifteen
+
+02:03.450 --> 02:07.352
+kilograms, a gap of five millimetres, and five hundred and five volts.
+
+02:07.372 --> 02:11.162
+That gives three point two times ten to the minus nineteen coulombs.
+
+02:11.632 --> 02:13.907
+That is exactly two electron charges.
+
+02:13.927 --> 02:16.822
+Every drop he measured had a whole number of e.
+
+02:16.842 --> 02:18.311
+Charge comes in packets:
+
+02:18.331 --> 02:19.304
+it is quantised.
+
+02:20.674 --> 02:24.116
+Now fire an electron sideways between two charged plates.
+
+02:24.136 --> 02:27.215
+It is just like a ball thrown sideways off a cliff.
+
+02:27.685 --> 02:31.914
+Across the plates there is no force, so the horizontal speed stays constant.
+
+02:31.934 --> 02:34.821
+The time inside is the plate length over that speed.
+
+02:35.291 --> 02:37.457
+Towards the positive plate, the force is
+
+02:37.477 --> 02:39.970
+constant, so there is a constant acceleration.
+
+02:40.440 --> 02:44.384
+Starting from zero vertical speed, the deflection is a half a t squared.
+
+02:44.854 --> 02:47.374
+y depends on t squared, and x depends on t.
+
+02:47.394 --> 02:48.910
+So the path is a parabola.
+
+02:48.930 --> 02:53.400
+Once it leaves the plates there is no force, and it goes in a straight line.
+
+02:54.770 --> 02:58.516
+Our two thousand volt electron enters plates that are five centimetres
+
+02:58.536 --> 03:02.120
+long and two centimetres apart, with one hundred volts across them.
+
+03:02.140 --> 03:04.219
+Find the deflection and the exit angle.
+
+03:04.689 --> 03:05.469
+Time inside:
+
+03:05.489 --> 03:07.670
+one point eight nine nanoseconds.
+
+03:08.140 --> 03:08.846
+Acceleration:
+
+03:08.866 --> 03:11.193
+q U over m d gives eight point seven eight
+
+03:11.213 --> 03:14.099
+times ten to the fourteen metres per second squared.
+
+03:14.569 --> 03:15.194
+Deflection:
+
+03:15.214 --> 03:18.008
+a half a t squared is one point six millimetres.
+
+03:18.478 --> 03:19.217
+Exit angle.
+
+03:19.237 --> 03:23.154
+The vertical speed is a t, and tan theta is v y over v x.
+
+03:23.174 --> 03:25.572
+That gives three point six degrees.
+
+03:26.042 --> 03:28.796
+Two voltages appear in this kind of question.
+
+03:28.816 --> 03:31.263
+The accelerating voltage sets the speed.
+
+03:31.283 --> 03:33.236
+The plate voltage sets the bend.
+
+03:33.256 --> 03:34.222
+Do not mix them.
+
+03:34.692 --> 03:37.737
+And if an electron enters on the centre line and just touches
+
+03:37.757 --> 03:40.199
+the edge of a plate, it has moved only half of d.
+
+03:41.569 --> 03:44.982
+Why is the path between the plates a parabola, and not a circle?
+
+03:51.452 --> 03:54.417
+The force has a constant size and a constant direction.
+
+03:54.437 --> 03:57.619
+So there is constant speed across and constant acceleration
+
+03:57.639 --> 04:00.115
+towards the plate, exactly like a thrown ball.
+
+04:00.135 --> 04:02.883
+For a circle, the force would have to keep turning.
+
+04:03.353 --> 04:05.665
+A proton crosses three thousand volts.
+
+04:05.685 --> 04:08.489
+How much energy does it gain in electronvolts?
+
+04:14.959 --> 04:18.024
+Its charge is one e, so three thousand electronvolts.
+
+04:18.494 --> 04:21.191
+Derive the charge on a stationary oil drop.
+
+04:21.211 --> 04:22.391
+Pause and write it.
+
+04:28.861 --> 04:29.977
+Forces balance.
+
+04:29.997 --> 04:31.113
+q E equals m g.
+
+04:31.133 --> 04:33.916
+Put in U over d for E, and rearrange.

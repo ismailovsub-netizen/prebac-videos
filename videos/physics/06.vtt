@@ -1,0 +1,229 @@
+WEBVTT
+
+00:00.000 --> 00:00.590
+Video six:
+
+00:00.610 --> 00:02.178
+magnetic fields, part one.
+
+00:02.198 --> 00:04.072
+Magnetism has one strange rule:
+
+00:04.092 --> 00:07.920
+it only pushes things that move, and it always pushes sideways.
+
+00:09.290 --> 00:09.962
+A bar magnet.
+
+00:09.982 --> 00:13.690
+The lines leave the north pole, curve round, and enter the south pole.
+
+00:13.710 --> 00:17.046
+They are most dense at the poles, where the field is strongest.
+
+00:17.516 --> 00:19.263
+A straight wire carrying a current.
+
+00:19.283 --> 00:22.646
+The field lines are circles around the wire, getting further apart.
+
+00:22.666 --> 00:23.707
+Right hand grip rule:
+
+00:23.727 --> 00:25.928
+point your thumb along the current, and your
+
+00:25.948 --> 00:27.746
+fingers curl the way the field goes.
+
+00:28.216 --> 00:30.285
+A solenoid, which is a long coil.
+
+00:30.305 --> 00:32.120
+Inside, the field is uniform:
+
+00:32.140 --> 00:34.019
+parallel, evenly spaced lines.
+
+00:34.039 --> 00:36.614
+Outside, it looks just like a bar magnet.
+
+00:37.084 --> 00:40.170
+A cross means into the page, like the tail of an arrow.
+
+00:40.190 --> 00:42.542
+A dot means out of the page, like its tip.
+
+00:42.562 --> 00:45.365
+The strength of the field is B, measured in tesla.
+
+00:46.735 --> 00:50.418
+A charge moving across a magnetic field feels a force.
+
+00:50.438 --> 00:52.613
+Its size is B, times q, times v.
+
+00:53.083 --> 00:55.416
+If the charge is at rest, there is no force.
+
+00:55.436 --> 00:58.624
+If it moves along the field lines, there is no force either.
+
+00:59.094 --> 01:02.972
+At an angle theta to the field, the force is B q v sine theta.
+
+01:03.442 --> 01:06.537
+For the direction, use Fleming's left hand rule.
+
+01:06.557 --> 01:07.835
+First finger, field.
+
+01:07.855 --> 01:09.327
+Second finger, current.
+
+01:09.347 --> 01:10.236
+Thumb, motion:
+
+01:10.256 --> 01:11.404
+that is the force.
+
+01:11.874 --> 01:14.169
+Current means the way positive charge flows.
+
+01:14.189 --> 01:18.064
+So for an electron, point your second finger opposite to the way it moves.
+
+01:19.434 --> 01:22.447
+The force is always at ninety degrees to the velocity.
+
+01:22.467 --> 01:25.817
+So it never speeds the particle up, and never slows it down.
+
+01:25.837 --> 01:26.772
+It only turns it.
+
+01:27.242 --> 01:30.770
+Turn, and turn, and turn by the same amount, and you get a circle.
+
+01:30.790 --> 01:33.136
+The magnetic force does the centripetal job.
+
+01:33.606 --> 01:34.711
+So write it.
+
+01:34.731 --> 01:37.713
+B q v equals m v squared over r.
+
+01:38.183 --> 01:40.322
+Cancel one v, and rearrange.
+
+01:40.342 --> 01:41.709
+r is m v over B q.
+
+01:42.179 --> 01:43.297
+Faster or heavier:
+
+01:43.317 --> 01:44.308
+a bigger circle.
+
+01:44.328 --> 01:46.204
+Stronger field or more charge:
+
+01:46.224 --> 01:47.278
+a smaller circle.
+
+01:47.748 --> 01:48.193
+Compare.
+
+01:48.213 --> 01:52.666
+In an electric field the force direction is fixed, so the path is a parabola.
+
+01:52.686 --> 01:56.906
+In a magnetic field the force turns with the particle, so it is a circle.
+
+01:58.276 --> 02:00.428
+How long does one lap take?
+
+02:00.448 --> 02:01.716
+Two pi r over v.
+
+02:01.736 --> 02:04.371
+Now put in r equals m v over B q.
+
+02:04.841 --> 02:06.109
+The v cancels.
+
+02:06.579 --> 02:07.675
+That is a surprise.
+
+02:07.695 --> 02:10.258
+Two identical particles, one fast, one slow.
+
+02:10.278 --> 02:12.549
+The fast one makes a bigger circle, but
+
+02:12.569 --> 02:14.957
+both finish their lap at the same moment.
+
+02:15.427 --> 02:18.902
+That fact is what makes the cyclotron work, in the next video.
+
+02:19.372 --> 02:23.224
+Our electron, at two point six five times ten to the seven metres per
+
+02:23.244 --> 02:27.658
+second, in a five millitesla field, makes a circle of radius three centimetres.
+
+02:29.028 --> 02:32.953
+If the charge enters at an angle, split its velocity into two parts.
+
+02:33.423 --> 02:36.793
+The part along the field, v cos theta, feels no force.
+
+02:36.813 --> 02:39.870
+So it just carries on forwards at constant speed.
+
+02:40.340 --> 02:43.817
+The part across the field, v sine theta, makes a circle.
+
+02:44.287 --> 02:48.295
+Going forwards and round at the same time gives a spiral, like a spring.
+
+02:48.315 --> 02:49.470
+It is called a helix.
+
+02:49.940 --> 02:53.215
+In the radius, use v sine theta, not the whole v.
+
+02:54.585 --> 02:57.809
+Why does a magnetic field never change the speed of a charge?
+
+03:04.279 --> 03:08.394
+The force is always perpendicular to the velocity, so it does no work.
+
+03:08.414 --> 03:10.875
+No work means no change in kinetic energy.
+
+03:11.345 --> 03:15.252
+A proton and an electron enter the same field at the same speed.
+
+03:15.272 --> 03:16.479
+Compare their paths.
+
+03:22.949 --> 03:25.952
+They curve in opposite directions, and the proton's circle is
+
+03:25.972 --> 03:28.777
+about eighteen hundred times bigger, because its mass is.
+
+03:29.247 --> 03:32.105
+Prove that the period does not depend on speed.
+
+03:32.125 --> 03:33.268
+Pause and write it.
+
+03:39.738 --> 03:42.279
+B q v equals m v squared over r.
+
+03:42.299 --> 03:46.121
+Get r, put it in two pi r over v, and v cancels.

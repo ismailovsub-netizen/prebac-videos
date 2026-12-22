@@ -1,0 +1,244 @@
+WEBVTT
+
+00:00.000 --> 00:00.663
+Video nine:
+
+00:00.683 --> 00:01.905
+induction, part two.
+
+00:01.925 --> 00:06.441
+Graphs, and the famous exam question about a coil moving through a field.
+
+00:07.811 --> 00:10.205
+One rule solves every graph question.
+
+00:10.225 --> 00:13.990
+The emf is minus N times the gradient of the flux graph.
+
+00:14.460 --> 00:16.227
+Flux rising in a straight line:
+
+00:16.247 --> 00:18.474
+constant gradient, so a constant emf.
+
+00:18.494 --> 00:20.894
+It is negative, because of the minus sign.
+
+00:21.364 --> 00:21.993
+Flux flat:
+
+00:22.013 --> 00:24.783
+the gradient is zero, so the emf is zero.
+
+00:24.803 --> 00:27.313
+Even though the flux is at its maximum.
+
+00:27.783 --> 00:28.519
+Flux falling:
+
+00:28.539 --> 00:31.542
+the emf is constant again, with the opposite sign.
+
+00:32.012 --> 00:35.939
+The biggest mistake in this topic is copying the shape of the flux graph.
+
+00:35.959 --> 00:37.778
+Look at the slope, not the height.
+
+00:39.148 --> 00:40.511
+Here is an exam classic.
+
+00:40.531 --> 00:43.392
+A coil of two hundred turns, six centimetres long,
+
+00:43.412 --> 00:46.273
+moves at five millimetres per second into a field.
+
+00:46.743 --> 00:49.422
+While it is entering, the flux rises steadily.
+
+00:49.442 --> 00:52.238
+That takes six centimetres divided by the speed:
+
+00:52.258 --> 00:53.118
+twelve seconds.
+
+00:53.588 --> 00:57.900
+The rate of change of flux is B, times the four centimetre side, times v.
+
+00:57.920 --> 01:01.282
+Multiply by the turns, and the voltage is ten millivolts.
+
+01:01.752 --> 01:04.163
+Fully inside, the flux is constant, so there is
+
+01:04.183 --> 01:06.696
+no voltage, even though the coil is still moving.
+
+01:07.166 --> 01:10.029
+Leaving, the flux falls at the same rate.
+
+01:10.049 --> 01:11.786
+Same size, opposite sign.
+
+01:12.256 --> 01:13.804
+If they ask about the force:
+
+01:13.824 --> 01:16.996
+while a current flows, Lenz's law gives a backward force.
+
+01:17.016 --> 01:19.460
+So you must push to keep the speed constant.
+
+01:19.480 --> 01:22.148
+Fully inside, no current, so no force is needed.
+
+01:23.518 --> 01:27.081
+Drop a magnet through a coil, and the voltage makes two pulses.
+
+01:27.101 --> 01:29.811
+The first as it enters, the second as it leaves.
+
+01:30.281 --> 01:32.531
+They have opposite signs, because first the
+
+01:32.551 --> 01:34.538
+flux increases, and then it decreases.
+
+01:35.008 --> 01:37.376
+The second pulse is taller and narrower.
+
+01:37.396 --> 01:40.660
+The magnet has accelerated, so the flux changes faster.
+
+01:41.130 --> 01:44.332
+But both pulses have the same area, because the area is the
+
+01:44.352 --> 01:47.718
+total change in flux linkage, and that is the same both times.
+
+01:49.088 --> 01:50.901
+Spin a coil in a magnetic field.
+
+01:50.921 --> 01:53.936
+The angle keeps changing, so the flux keeps changing,
+
+01:53.956 --> 01:55.825
+and you get an alternating emf.
+
+01:56.295 --> 01:58.684
+When the coil is face on, the flux is
+
+01:58.704 --> 02:01.744
+maximum, but for an instant it is not changing.
+
+02:01.764 --> 02:03.111
+So the emf is zero.
+
+02:03.581 --> 02:08.022
+When the coil is edge on, the flux is zero, but it is changing fastest.
+
+02:08.042 --> 02:09.781
+So the emf is at its peak.
+
+02:10.251 --> 02:15.059
+The emf is N times B times A times omega, times the sine of omega t.
+
+02:15.529 --> 02:18.025
+Spin twice as fast and two things happen.
+
+02:18.045 --> 02:20.971
+The peak doubles, and the frequency doubles too.
+
+02:22.341 --> 02:24.817
+A transformer is two coils on one iron core.
+
+02:24.837 --> 02:29.072
+An alternating current in the first coil makes a changing flux in the core.
+
+02:29.542 --> 02:33.773
+That changing flux passes through the second coil, and induces an emf there.
+
+02:34.243 --> 02:36.902
+The voltage ratio equals the turns ratio.
+
+02:37.372 --> 02:41.080
+Two hundred and thirty volts, one thousand turns, fifty turns.
+
+02:41.100 --> 02:43.365
+The output is eleven point five volts.
+
+02:43.835 --> 02:46.027
+It cannot work on steady DC.
+
+02:46.047 --> 02:48.391
+No change in flux, so no emf.
+
+02:49.761 --> 02:51.722
+Drop a magnet down a copper pipe.
+
+02:51.742 --> 02:55.144
+Copper is not magnetic, yet the magnet falls very slowly.
+
+02:55.614 --> 02:58.468
+The moving magnet changes the flux in the copper.
+
+02:58.488 --> 03:00.696
+Currents flow in circles in the metal.
+
+03:00.716 --> 03:02.279
+We call them eddy currents.
+
+03:02.299 --> 03:04.097
+Their field opposes the motion.
+
+03:04.567 --> 03:08.455
+The same idea stops trains and roller coasters without any friction.
+
+03:08.475 --> 03:11.098
+Magnets pass a metal plate, and kinetic energy
+
+03:11.118 --> 03:13.914
+turns into electrical energy, and then into heat.
+
+03:14.384 --> 03:16.632
+And a magnet bouncing on a spring inside a
+
+03:16.652 --> 03:19.332
+coil dies down quickly when the circuit is closed.
+
+03:19.352 --> 03:22.843
+When the switch is open, no current flows, so nothing opposes it.
+
+03:24.213 --> 03:27.841
+The flux through a coil is at its maximum and constant.
+
+03:27.861 --> 03:29.035
+What is the emf?
+
+03:35.505 --> 03:35.879
+Zero.
+
+03:35.899 --> 03:38.955
+The gradient of the flux graph is zero.
+
+03:39.425 --> 03:40.985
+A magnet falls through a coil.
+
+03:41.005 --> 03:45.093
+Give two differences between the first pulse and the second, and explain them.
+
+03:51.563 --> 03:55.637
+The signs are opposite, because the flux first increases and then decreases.
+
+03:55.657 --> 03:59.676
+And the second is taller and narrower, because the magnet is moving faster.
+
+04:00.146 --> 04:02.772
+Why does a transformer need alternating current?
+
+04:09.242 --> 04:12.713
+An alternating current gives a changing flux in the core.
+
+04:12.733 --> 04:16.142
+By Faraday's law, only a changing flux induces an emf.

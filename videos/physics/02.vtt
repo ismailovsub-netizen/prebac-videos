@@ -1,0 +1,337 @@
+WEBVTT
+
+00:00.000 --> 00:00.622
+Video two:
+
+00:00.642 --> 00:02.035
+gravitation, part one.
+
+00:02.055 --> 00:05.439
+We go from why things fall, to why satellites do not.
+
+00:06.809 --> 00:09.655
+Everything with mass pulls on everything else with mass.
+
+00:09.675 --> 00:12.112
+The Earth pulls the Moon, and the Moon pulls the
+
+00:12.132 --> 00:14.518
+Earth back with exactly the same size of force.
+
+00:14.988 --> 00:15.697
+Newton's law:
+
+00:15.717 --> 00:19.848
+the force is big G, times the two masses, divided by the distance squared.
+
+00:20.318 --> 00:22.763
+As they move apart, the force drops quickly.
+
+00:22.783 --> 00:24.331
+It is an inverse square law:
+
+00:24.351 --> 00:26.515
+double the distance, quarter the force.
+
+00:26.985 --> 00:29.382
+Here is the mark that most students lose.
+
+00:29.402 --> 00:31.858
+The distance r goes from centre to centre.
+
+00:31.878 --> 00:35.748
+For a satellite at height h, r is the radius of the planet plus h.
+
+00:37.118 --> 00:39.721
+Around any mass there is a gravitational field:
+
+00:39.741 --> 00:42.065
+a region where another mass feels a force.
+
+00:42.085 --> 00:45.470
+The field lines point inwards, because gravity only attracts.
+
+00:45.940 --> 00:49.894
+Field strength, g, is the force per unit mass on a small test mass.
+
+00:49.914 --> 00:51.911
+Learn that sentence word for word.
+
+00:52.381 --> 00:54.755
+Put Newton's law into that definition.
+
+00:54.775 --> 00:58.346
+The small m cancels, and g equals big G M over r squared.
+
+00:58.816 --> 01:02.387
+At the surface, r is big R, and g is nine point eight one.
+
+01:02.407 --> 01:04.431
+So G M equals g nought R squared.
+
+01:04.451 --> 01:08.022
+That is a very handy swap when you are not given the mass.
+
+01:08.492 --> 01:10.753
+Lines close together mean a strong field.
+
+01:10.773 --> 01:13.090
+As they spread out, the field gets weaker.
+
+01:13.110 --> 01:17.374
+Close to the ground the lines look parallel, so there we treat g as constant.
+
+01:18.744 --> 01:21.677
+Let us plot g against the distance from the centre.
+
+01:21.697 --> 01:24.977
+At the surface, at distance R, g is nine point eight one.
+
+01:25.447 --> 01:27.984
+At two R, it is a quarter of that.
+
+01:28.004 --> 01:29.488
+At three R, a ninth.
+
+01:29.958 --> 01:32.087
+The curve drops steeply at first and then
+
+01:32.107 --> 01:34.290
+flattens, but it never quite reaches zero.
+
+01:34.760 --> 01:37.619
+So at a height of one Earth radius, be careful.
+
+01:37.639 --> 01:39.640
+The distance is two R, not one R.
+
+01:39.660 --> 01:42.029
+So g is nine point eight one over four:
+
+01:42.049 --> 01:44.540
+two point four five newtons per kilogram.
+
+01:45.910 --> 01:48.650
+Newton imagined a cannon on a very high mountain.
+
+01:48.670 --> 01:51.410
+Fire the ball slowly, and it falls to the ground.
+
+01:51.880 --> 01:54.301
+Fire it faster, and it lands further away.
+
+01:54.771 --> 01:57.314
+At just the right speed, the ground curves
+
+01:57.334 --> 01:59.694
+away exactly as fast as the ball falls.
+
+01:59.714 --> 02:00.610
+It never lands.
+
+02:00.630 --> 02:01.647
+That is an orbit.
+
+02:02.117 --> 02:03.923
+So a satellite is not floating.
+
+02:03.943 --> 02:05.512
+It is falling all the time.
+
+02:05.532 --> 02:09.633
+Gravity is the only force on it, and gravity does the centripetal job.
+
+02:11.003 --> 02:13.181
+This proof comes up almost every year.
+
+02:13.201 --> 02:15.032
+Start with the physics in words:
+
+02:15.052 --> 02:17.287
+gravity provides the centripetal force.
+
+02:17.757 --> 02:18.925
+Write both sides.
+
+02:18.945 --> 02:22.281
+m v squared over r, equals G M m over r squared.
+
+02:22.751 --> 02:26.533
+The satellite's mass, m, is on both sides, so it cancels.
+
+02:26.553 --> 02:27.733
+One r cancels too.
+
+02:28.203 --> 02:30.315
+Take the square root, and you are done.
+
+02:30.785 --> 02:32.130
+Look at what is missing.
+
+02:32.150 --> 02:34.291
+The satellite's own mass is not there.
+
+02:34.311 --> 02:38.500
+A heavy satellite and a light one, in the same orbit, have the same speed.
+
+02:38.520 --> 02:40.376
+And a bigger r gives a smaller v:
+
+02:40.396 --> 02:41.798
+higher orbits are slower.
+
+02:43.168 --> 02:44.117
+Now replace v.
+
+02:44.137 --> 02:48.064
+In one period T, the satellite travels one circumference,
+
+02:48.084 --> 02:49.725
+so v is two pi r over T.
+
+02:50.195 --> 02:53.108
+Put that into v squared equals G M over r.
+
+02:53.578 --> 02:55.590
+Rearrange, with r on one side.
+
+02:55.610 --> 02:59.317
+r cubed over T squared equals G M over four pi squared.
+
+02:59.787 --> 03:01.983
+Everything on the right is constant.
+
+03:02.003 --> 03:05.061
+So every object orbiting the same central body has
+
+03:05.081 --> 03:07.584
+the same value of r cubed over T squared.
+
+03:07.604 --> 03:09.246
+That is Kepler's third law.
+
+03:09.716 --> 03:13.968
+To verify the law with a table of data, calculate r cubed over T squared for
+
+03:13.988 --> 03:18.071
+at least three rows, show that they agree, and then say so in a sentence.
+
+03:18.541 --> 03:21.077
+And T must be in seconds when you use G.
+
+03:22.447 --> 03:26.309
+A weather satellite orbits eight hundred kilometres above the Earth.
+
+03:26.329 --> 03:28.021
+Find its speed and its period.
+
+03:28.491 --> 03:30.548
+Step one, the radius from the centre.
+
+03:30.568 --> 03:33.748
+Six point three seven, plus zero point eight, gives seven
+
+03:33.768 --> 03:36.218
+point one seven times ten to the six metres.
+
+03:36.688 --> 03:39.223
+Step two, state the physics and the formula:
+
+03:39.243 --> 03:42.996
+the centripetal force is gravity, so v is the root of G M over r.
+
+03:43.466 --> 03:46.916
+That gives seven thousand four hundred and fifty metres per second.
+
+03:47.386 --> 03:48.784
+Step three, the period.
+
+03:48.804 --> 03:52.297
+Two pi r over v, which is six thousand and fifty seconds.
+
+03:52.317 --> 03:54.392
+About one hundred and one minutes.
+
+03:54.862 --> 03:55.880
+Notice the layout:
+
+03:55.900 --> 03:58.764
+physics statement, substitution, answer with unit.
+
+03:58.784 --> 04:00.321
+Those are your three marks.
+
+04:01.691 --> 04:05.487
+A geostationary satellite stays above the same point on the Earth.
+
+04:05.507 --> 04:07.858
+TV dishes can point at it without moving.
+
+04:08.328 --> 04:09.358
+Three conditions.
+
+04:09.378 --> 04:11.087
+It orbits above the equator.
+
+04:11.107 --> 04:15.040
+It moves in the same direction as the Earth spins, west to east.
+
+04:15.060 --> 04:17.263
+And its period is twenty four hours.
+
+04:17.733 --> 04:19.607
+The period fixes the radius.
+
+04:19.627 --> 04:23.597
+From Kepler, r cubed is G M T squared over four pi squared.
+
+04:24.067 --> 04:27.563
+That gives r as four point two two times ten to the seven metres.
+
+04:27.583 --> 04:29.781
+Subtract the radius of the Earth, and the
+
+04:29.801 --> 04:32.323
+height is about thirty six thousand kilometres.
+
+04:32.793 --> 04:34.736
+The Earth's spin also helps at launch.
+
+04:34.756 --> 04:38.713
+Rockets are launched eastwards, near the equator, because the ground there is
+
+04:38.733 --> 04:42.328
+already moving east at about four hundred and sixty metres per second.
+
+04:43.698 --> 04:46.660
+Why does the mass of a satellite not affect its speed?
+
+04:53.130 --> 04:55.338
+Because m appears on both sides when you
+
+04:55.358 --> 04:57.734
+set the centripetal force equal to gravity.
+
+04:57.754 --> 05:01.466
+It cancels, and v depends only on the planet's mass and the radius.
+
+05:01.936 --> 05:04.038
+A satellite moves to a higher orbit.
+
+05:04.058 --> 05:06.689
+What happens to its speed, and to its period?
+
+05:13.159 --> 05:15.956
+The speed gets smaller, and the period gets longer.
+
+05:16.426 --> 05:19.545
+Without looking back, write the proof of Kepler's third law.
+
+05:19.565 --> 05:21.533
+Pause the video if you need more time.
+
+05:28.003 --> 05:32.551
+Force statement, cancel to v squared, put in two pi r over T, and rearrange.
+
+05:32.571 --> 05:35.436
+If you wrote all four lines, that is full marks.

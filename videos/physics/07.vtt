@@ -1,0 +1,220 @@
+WEBVTT
+
+00:00.000 --> 00:00.703
+Video seven:
+
+00:00.723 --> 00:02.270
+magnetic fields, part two.
+
+00:02.290 --> 00:06.430
+We put electric and magnetic fields together, to build real machines.
+
+00:07.800 --> 00:10.514
+Cross an electric field with a magnetic field.
+
+00:10.534 --> 00:12.593
+An electron flies in from the left.
+
+00:12.613 --> 00:15.802
+The plus plate is on top, so the electric force is up.
+
+00:16.271 --> 00:19.190
+To go straight, the magnetic force must be down.
+
+00:19.660 --> 00:23.373
+Left hand rule, with the current to the left because it is an electron.
+
+00:23.393 --> 00:25.214
+The field must point into the page.
+
+00:25.684 --> 00:28.643
+When the forces balance, q E equals B q v.
+
+00:28.663 --> 00:31.338
+The charge cancels, and v is E over B.
+
+00:31.808 --> 00:34.198
+Only that exact speed goes straight through.
+
+00:34.218 --> 00:37.483
+Faster ones have a bigger magnetic force, so they bend down.
+
+00:37.503 --> 00:39.947
+Slower ones have a smaller magnetic force, so
+
+00:39.967 --> 00:42.191
+the electric force wins and they bend up.
+
+00:42.661 --> 00:46.550
+It works for any charge and any mass, because both q and m have disappeared.
+
+00:47.921 --> 00:49.337
+Now sort atoms by mass.
+
+00:49.357 --> 00:53.835
+First, a velocity selector makes sure that every ion has the same speed.
+
+00:54.305 --> 00:58.217
+Then they enter a magnetic field, and each one travels round a semicircle.
+
+00:58.687 --> 01:01.231
+Same speed, same charge, same field.
+
+01:01.251 --> 01:03.724
+So the radius depends only on mass.
+
+01:03.744 --> 01:06.074
+Heavier ions make bigger circles.
+
+01:06.544 --> 01:10.270
+For example, carbon twelve and carbon fourteen, at one times ten
+
+01:10.290 --> 01:13.490
+to the five metres per second, in zero point two tesla.
+
+01:13.510 --> 01:17.177
+The radii are six point two, and seven point three centimetres.
+
+01:17.647 --> 01:20.288
+They land at the end of a diameter, not a radius.
+
+01:20.308 --> 01:23.437
+So the gap between them is twice the difference in radius:
+
+01:23.457 --> 01:24.849
+two point one centimetres.
+
+01:26.219 --> 01:28.637
+A cyclotron is two hollow metal D shapes in
+
+01:28.657 --> 01:31.359
+a magnetic field, with a small gap between them.
+
+01:31.829 --> 01:34.596
+The electric field in the gap speeds the particle up.
+
+01:34.616 --> 01:38.383
+The magnetic field inside the dees only bends it round, back to the gap.
+
+01:38.853 --> 01:43.306
+After each half turn the voltage has flipped, so it gets another kick forwards.
+
+01:43.326 --> 01:45.571
+It is faster, so the circle gets bigger.
+
+01:45.591 --> 01:46.703
+It spirals outwards.
+
+01:47.173 --> 01:50.553
+Each half turn takes pi m over B q, whatever the speed.
+
+01:50.573 --> 01:53.273
+So one fixed frequency always stays in step.
+
+01:53.743 --> 01:55.336
+Each crossing adds q U.
+
+01:55.356 --> 01:58.631
+After N crossings, the kinetic energy is N q U.
+
+01:59.101 --> 01:59.558
+Careful:
+
+01:59.578 --> 02:01.465
+one full loop has two crossings.
+
+02:01.485 --> 02:03.789
+So ten loops with ten kilovolts gives a
+
+02:03.809 --> 02:07.007
+proton two hundred kiloelectronvolts, not one hundred.
+
+02:08.377 --> 02:10.616
+A current is a crowd of moving charges.
+
+02:10.636 --> 02:14.495
+So a wire carrying a current in a magnetic field feels a force too.
+
+02:14.965 --> 02:16.144
+F equals B, I, L.
+
+02:16.164 --> 02:19.389
+L is only the length that is inside the field.
+
+02:19.859 --> 02:21.718
+Use the left hand rule again.
+
+02:21.738 --> 02:24.050
+At an angle, multiply by sine theta.
+
+02:24.070 --> 02:26.706
+Parallel to the field, there is no force.
+
+02:27.176 --> 02:30.176
+For the side of a coil with N turns, multiply by N.
+
+02:30.646 --> 02:31.097
+Example:
+
+02:31.117 --> 02:34.572
+three amps, in twenty centimetres of wire, in half a tesla.
+
+02:34.592 --> 02:36.810
+The force is zero point three newtons.
+
+02:38.180 --> 02:39.589
+Two wires side by side.
+
+02:39.609 --> 02:44.000
+Each one sits in the other one's magnetic field, so each feels a force.
+
+02:44.470 --> 02:46.244
+Currents in the same direction:
+
+02:46.264 --> 02:47.285
+the wires attract.
+
+02:47.755 --> 02:49.527
+Currents in opposite directions:
+
+02:49.547 --> 02:50.142
+they repel.
+
+02:50.162 --> 02:53.669
+It is the reverse of what you expect from charges, so learn it.
+
+02:55.039 --> 02:58.099
+Electrons at two point six five times ten to the seven
+
+02:58.119 --> 03:02.033
+metres per second must pass straight through a five millitesla field.
+
+03:02.053 --> 03:03.744
+What electric field is needed?
+
+03:10.214 --> 03:11.773
+The field E is v times B.
+
+03:11.793 --> 03:15.688
+That is one point three times ten to the five volts per metre.
+
+03:16.158 --> 03:20.162
+In a cyclotron, which field speeds the particle up, and which one bends it?
+
+03:26.632 --> 03:28.950
+The electric field in the gap speeds it up.
+
+03:28.970 --> 03:31.125
+The magnetic field in the dees bends it.
+
+03:31.595 --> 03:34.394
+A particle makes six full loops in a cyclotron.
+
+03:34.414 --> 03:36.434
+How many times was it accelerated?
+
+03:42.904 --> 03:43.428
+Twelve.
+
+03:43.448 --> 03:45.836
+Two gap crossings in each loop.

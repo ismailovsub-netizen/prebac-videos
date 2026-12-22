@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00.000 --> 00:00.833
+Video eleven:
+
+00:00.853 --> 00:01.882
+waves, part two.
+
+00:01.902 --> 00:04.048
+What happens when two waves meet?
+
+00:04.068 --> 00:05.295
+They simply add up.
+
+00:05.315 --> 00:07.854
+That one rule explains everything here.
+
+00:09.224 --> 00:12.458
+When two waves meet, their displacements add at every point.
+
+00:12.478 --> 00:14.573
+This is the principle of superposition.
+
+00:15.043 --> 00:16.826
+In phase, crest meets crest.
+
+00:16.846 --> 00:18.822
+They build a wave twice as big.
+
+00:18.842 --> 00:21.012
+That is constructive interference.
+
+00:21.482 --> 00:23.657
+In antiphase, crest meets trough.
+
+00:23.677 --> 00:24.456
+They cancel.
+
+00:24.476 --> 00:26.651
+That is destructive interference.
+
+00:28.021 --> 00:30.675
+Put two sources in water, vibrating together.
+
+00:30.695 --> 00:34.239
+You see beams of big waves, and between them, lines of calm.
+
+00:34.709 --> 00:37.960
+To get a pattern that stays still, the sources must be coherent:
+
+00:37.980 --> 00:40.617
+the same frequency, and a constant phase difference.
+
+00:41.087 --> 00:43.914
+What decides the result at a point is the path difference:
+
+00:43.934 --> 00:46.811
+how much further it is from one source than from the other.
+
+00:47.281 --> 00:49.434
+If the path difference is a whole number
+
+00:49.454 --> 00:51.662
+of wavelengths, the waves arrive in step.
+
+00:51.682 --> 00:52.639
+You get a maximum.
+
+00:53.109 --> 00:56.552
+If it is a whole number plus a half, they arrive in antiphase.
+
+00:56.572 --> 00:57.558
+You get a minimum.
+
+00:58.028 --> 01:00.350
+That is for sources that start in phase.
+
+01:00.370 --> 01:03.103
+If they start in antiphase, the two rules swap.
+
+01:04.473 --> 01:07.079
+Two speakers are one metre apart, and in phase.
+
+01:07.099 --> 01:10.989
+A point P is two point four metres straight in front of the first one.
+
+01:11.009 --> 01:13.559
+The speed of sound is three hundred and forty.
+
+01:13.579 --> 01:16.240
+What is the lowest frequency that is quiet at P?
+
+01:16.710 --> 01:18.807
+Path one is two point four metres.
+
+01:18.827 --> 01:23.290
+Path two is the long side of a right angled triangle, so use Pythagoras.
+
+01:23.310 --> 01:24.971
+It is two point six metres.
+
+01:25.441 --> 01:27.878
+The path difference is zero point two metres.
+
+01:28.348 --> 01:31.451
+For the first minimum, that must be half a wavelength.
+
+01:31.471 --> 01:33.534
+So lambda is zero point four metres.
+
+01:34.004 --> 01:35.991
+And the frequency is v over lambda:
+
+01:36.011 --> 01:37.712
+eight hundred and fifty hertz.
+
+01:38.182 --> 01:42.159
+The path difference can never be bigger than the distance between the speakers.
+
+01:42.179 --> 01:43.929
+So if the wavelength is longer than
+
+01:43.949 --> 01:46.307
+that distance, only the central maximum exists.
+
+01:47.677 --> 01:50.239
+Now play two notes that are nearly the same.
+
+01:50.259 --> 01:52.352
+They slowly slip in and out of step.
+
+01:52.822 --> 01:54.708
+In step, the sound is loud.
+
+01:54.728 --> 01:56.473
+Out of step, it is quiet.
+
+01:56.493 --> 01:58.096
+You hear wah, wah, wah.
+
+01:58.116 --> 01:59.720
+These are called beats.
+
+02:00.190 --> 02:03.665
+The beat frequency is the difference between the two frequencies.
+
+02:04.135 --> 02:06.238
+A four hundred and forty hertz fork gives
+
+02:06.258 --> 02:08.517
+three beats per second with a guitar string.
+
+02:08.537 --> 02:12.505
+The string is four hundred and thirty seven, or four hundred and forty three.
+
+02:12.525 --> 02:14.939
+You cannot tell which without more information.
+
+02:15.409 --> 02:18.647
+Musicians tighten the string, which raises its frequency.
+
+02:18.667 --> 02:21.333
+If the beats slow down, the string was too low.
+
+02:22.703 --> 02:25.908
+Two speakers in phase play six hundred and eighty hertz.
+
+02:25.928 --> 02:30.457
+A point is four metres from one, and four point two five metres from the other.
+
+02:30.477 --> 02:33.106
+The speed of sound is three hundred and forty.
+
+02:33.126 --> 02:33.912
+Loud or quiet?
+
+02:40.382 --> 02:42.413
+Lambda is zero point five metres.
+
+02:42.433 --> 02:46.827
+The path difference is zero point two five, which is half a wavelength.
+
+02:46.847 --> 02:47.759
+So it is quiet.
+
+02:48.229 --> 02:49.793
+What does coherent mean?
+
+02:56.263 --> 02:59.216
+The same frequency, and a constant phase difference.
+
+02:59.686 --> 03:03.776
+Two flutes play at two hundred and fifty six, and two hundred and sixty hertz.
+
+03:03.796 --> 03:05.831
+How many beats do you hear each second?
+
+03:12.301 --> 03:13.873
+Four beats per second.
